@@ -12,12 +12,17 @@
   /* Finds today's puzzle. The number is its position in the schedule, so it never shifts. */
   function today(schedule, now) {
     const date = dateOf(now), days = schedule.days, i = days.findIndex(d => d.date === date);
-    const live = (n, extra) => ({ state: 'live', number: n + 1, id: days[n].puzzle, date, tease: (days[n + 1] || {}).tease || '', ...extra });
+    const live = (n, extra) => ({ state: 'live', number: n + 1, id: (days[n] || {}).puzzle, date, tease: (days[n + 1] || {}).tease || '', ...extra });
     if (i >= 0) return live(i);
     /* Before launch, "previewFrom" runs the same puzzles early for testers. Their scores are kept apart. */
     const early = schedule.previewFrom ? Math.round((Date.parse(date) - Date.parse(schedule.previewFrom)) / DAY) : -1;
     if (date < days[0].date && early >= 0 && early < days.length) return live(early, { preview: true });
     if (date < days[0].date) return { state: 'soon', date, opens: days[0].date };
+    /* After the last day it starts over from "loopFrom", so there is always a name tag. The numbers keep counting up. */
+    if (Number.isInteger(schedule.loopFrom) && date > days[days.length - 1].date) {
+      const from = schedule.loopFrom, n = Math.round((Date.parse(date) - Date.parse(days[0].date)) / DAY), at = k => days[k < days.length ? k : from + (k - days.length) % (days.length - from)];
+      return live(n, { id: at(n).puzzle, tease: at(n + 1).tease || '' });
+    }
     const past = days.filter(d => d.date < date);
     return { state: 'empty', date, past: past.map(d => d.puzzle), hasMore: past.length < days.length };
   }

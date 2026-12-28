@@ -1,15 +1,170 @@
 {
-  "siteUrl": "",
+  "siteUrl": "https://jolie-png.github.io/shtick/",
   "feedbackUrl": "",
   "statsUrl": "",
   "previewFrom": "",
+  "loopFrom": 1,
   "days": [
     {
-      "date": "2027-01-11",
+      "date": "2026-12-28",
       "puzzle": "formula-1-superfan",
       "tease": "Tomorrow, be quick."
+    },
+    {
+      "date": "2026-12-29",
+      "puzzle": "formula-1-superfan",
+      "tease": "Tomorrow, be quick."
+    },
+    {
+      "date": "2026-12-30",
+      "puzzle": "coffee-snob",
+      "tease": "Tomorrow, don't bother sleeping."
+    },
+    {
+      "date": "2026-12-31",
+      "puzzle": "dad-at-a-barbecue",
+      "tease": "Tomorrow, wear an apron with something on it."
+    },
+    {
+      "date": "2027-01-01",
+      "puzzle": "arsenal-fan",
+      "tease": "Tomorrow, pick a side."
+    },
+    {
+      "date": "2027-01-02",
+      "puzzle": "astrology-girl",
+      "tease": "Tomorrow, find out what time you were born."
+    },
+    {
+      "date": "2027-01-03",
+      "puzzle": "film-bro",
+      "tease": "Tomorrow, silence your phone."
+    },
+    {
+      "date": "2027-01-04",
+      "puzzle": "horse-girl",
+      "tease": "Tomorrow, bring boots."
+    },
+    {
+      "date": "2027-01-05",
+      "puzzle": "fashion-enthusiast",
+      "tease": "Tomorrow, wear something else."
+    },
+    {
+      "date": "2027-01-06",
+      "puzzle": "pirate",
+      "tease": "Tomorrow, bring someone you don't trust."
+    },
+    {
+      "date": "2027-01-07",
+      "puzzle": "back-from-europe",
+      "tease": "Tomorrow, bring your passport and nine stories about it."
+    },
+    {
+      "date": "2027-01-08",
+      "puzzle": "gym-bro",
+      "tease": "Tomorrow, eat something first."
+    },
+    {
+      "date": "2027-01-09",
+      "puzzle": "reality-tv-expert",
+      "tease": "Tomorrow, don't expect to make friends."
+    },
+    {
+      "date": "2027-01-10",
+      "puzzle": "book-snob",
+      "tease": "Tomorrow, bring glasses. They can be fake."
+    },
+    {
+      "date": "2027-01-11",
+      "puzzle": "skincare-enthusiast",
+      "tease": "Tomorrow, wash your face."
+    },
+    {
+      "date": "2027-01-12",
+      "puzzle": "theater-kid",
+      "tease": "Tomorrow, warm up your voice."
+    },
+    {
+      "date": "2027-01-13",
+      "puzzle": "cat-person",
+      "tease": "Tomorrow, don't wear black."
+    },
+    {
+      "date": "2027-01-14",
+      "puzzle": "detective",
+      "tease": "Tomorrow, touch nothing."
+    },
+    {
+      "date": "2027-01-15",
+      "puzzle": "home-chef",
+      "tease": "Tomorrow, wash your hands."
+    },
+    {
+      "date": "2027-01-16",
+      "puzzle": "wizard",
+      "tease": "Tomorrow, bring something that glows."
+    },
+    {
+      "date": "2027-01-17",
+      "puzzle": "sneakerhead",
+      "tease": "Tomorrow, watch where you step."
+    },
+    {
+      "date": "2027-01-18",
+      "puzzle": "grandma",
+      "tease": "Tomorrow, come hungry."
+    },
+    {
+      "date": "2027-01-19",
+      "puzzle": "cowboy",
+      "tease": "Tomorrow, wear a belt."
+    },
+    {
+      "date": "2027-01-20",
+      "puzzle": "music-nerd",
+      "tease": "Tomorrow, try to keep time."
+    },
+    {
+      "date": "2027-01-21",
+      "puzzle": "plant-parent",
+      "tease": "Tomorrow, stand near a window."
+    },
+    {
+      "date": "2027-01-22",
+      "puzzle": "vampire",
+      "tease": "Tomorrow, come after dark."
+    },
+    {
+      "date": "2027-01-23",
+      "puzzle": "startup-founder",
+      "tease": "Tomorrow, have a deck ready."
+    },
+    {
+      "date": "2027-01-24",
+      "puzzle": "art-snob",
+      "tease": "Tomorrow, tilt your head a little."
+    },
+    {
+      "date": "2027-01-25",
+      "puzzle": "outdoorsy-guy",
+      "tease": "Tomorrow, tell someone where you're going."
+    },
+    {
+      "date": "2027-01-26",
+      "puzzle": "vinyl-collector",
+      "tease": "Tomorrow, handle things by the edges."
+    },
+    {
+      "date": "2027-01-27",
+      "puzzle": "wine-expert",
+      "tease": "Tomorrow, don't drive."
+    },
+    {
+      "date": "2027-01-28",
+      "puzzle": "astronaut",
+      "tease": "Tomorrow, hold on to something."
     }
   ],
-  "replay": true,
-  "pinned": "formula-1-superfan"
+  "replay": true
 }

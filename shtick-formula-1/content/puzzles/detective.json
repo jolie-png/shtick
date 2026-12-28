@@ -1,0 +1,616 @@
+{
+ "id": "detective",
+ "identity": "Detective",
+ "today": "a detective",
+ "host": {
+  "name": "Marcus",
+  "bio": "already knows what you had for lunch"
+ },
+ "setup": "You wore a trench coat and told everyone you \"notice things.\" Unfortunately, Marcus noticed you.",
+ "reactions": {
+  "niche": [
+   "The hat's earned.",
+   "You've sat in a parked car all night.",
+   "Good instincts. Bad coat.",
+   "You circled something in red when you said that.",
+   "I'd share my stakeout snacks with you.",
+   "That holds up under a lamp."
+  ],
+  "basic": [
+   "You bought that magnifying glass today.",
+   "That's in the opening credits.",
+   "The butler could've told me that.",
+   "A mall cop knows that.",
+   "That's a coloring-book clue."
+  ],
+  "wrong": [
+   "Case closed. It was you.",
+   "Hand over the notebook.",
+   "We've got it on tape.",
+   "You have the right to remain silent. Use it."
+  ],
+  "late": [
+   "The trail went cold.",
+   "I've solved two others while you stood there.",
+   "Is that your statement?"
+  ]
+ },
+ "questions": [
+  {
+   "lead": "Oh, you're a detective?",
+   "ask": "Name a famous detective, real or made up.",
+   "safe": [
+    "Columbo",
+    "Miss Marple",
+    "Veronica Mars"
+   ],
+   "niche": [
+    "columbo",
+    "miss marple | jane marple",
+    "hercule poirot | poirot",
+    "veronica mars",
+    "philip marlowe | marlowe",
+    "sam spade",
+    "benoit blanc",
+    "jessica fletcher",
+    "adrian monk | monk",
+    "inspector gadget",
+    "inspector clouseau | clouseau",
+    "dick tracy",
+    "magnum | magnum pi | thomas magnum",
+    "jim rockford | rockford",
+    "kojak",
+    "perry mason",
+    "matlock",
+    "shawn spencer | gus | psych",
+    "luther | john luther",
+    "olivia benson | benson",
+    "elliot stabler | stabler",
+    "lennie briscoe",
+    "jake peralta | peralta | amy santiago | rosa diaz | captain holt",
+    "rust cohle | marty hart",
+    "endeavour morse | inspector morse | morse",
+    "inspector lewis | rebus | john rebus",
+    "harry bosch | bosch",
+    "alex cross",
+    "auguste dupin | c auguste dupin | dupin",
+    "hardy boys | frank and joe hardy",
+    "encyclopedia brown",
+    "nate the great",
+    "harriet the spy",
+    "velma | velma dinkley | mystery inc | daphne | shaggy",
+    "ace ventura",
+    "sherlock hemlock",
+    "detective pikachu",
+    "l | light yagami",
+    "conan edogawa | case closed | detective conan",
+    "phoenix wright",
+    "professor layton | layton",
+    "precious ramotswe | mma ramotswe",
+    "father brown",
+    "lord peter wimsey | peter wimsey",
+    "nero wolfe",
+    "nick and nora charles | nick charles",
+    "mike hammer",
+    "jimmy mcnulty | mcnulty | bunk | kima greggs",
+    "dale cooper | agent cooper",
+    "mulder | fox mulder | dana scully | mulder and scully | scully",
+    "clarice starling",
+    "enola holmes",
+    "maisie dobbs",
+    "cormoran strike",
+    "temperance brennan | seeley booth",
+    "richard castle | kate beckett",
+    "patrick jane",
+    "poker face | charlie cale",
+    "lisbeth salander",
+    "harry hole",
+    "kurt wallander | wallander",
+    "sarah lund",
+    "jessica jones",
+    "john shaft | shaft",
+    "jj gittes | jake gittes",
+    "rick deckard | deckard",
+    "axel foley",
+    "frank drebin",
+    "eddie valiant",
+    "dirk gently",
+    "thursday next",
+    "allan pinkerton | pinkerton",
+    "frank serpico | serpico",
+    "eugene vidocq | vidocq",
+    "charlie chan",
+    "elijah baley",
+    "easy rawlins",
+    "vera stanhope | vera",
+    "jane tennison",
+    "jules maigret | maigret",
+    "gil grissom | horatio caine",
+    "eliot ness",
+    "mystery incorporated",
+    "basil of baker street | basil",
+    "robert goren",
+    "john watson | watson | dr watson",
+    "crockett and tubbs | cagney and lacey | starsky and hutch",
+    "jonathan creek",
+    "sonny crockett",
+    "mare of easttown | mare sheehan",
+    "saga noren",
+    "assane diop | harry dubois | kim kitsuragi"
+   ],
+   "basic": [
+    "sherlock holmes | sherlock | holmes",
+    "batman",
+    "nancy drew",
+    "scooby doo",
+    "detective",
+    "a cop | police officer",
+    "blues clues | steve from blues clues",
+    "paw patrol",
+    "james bond",
+    "fbi"
+   ],
+   "wrong": [
+    "moriarty | professor moriarty | jack the ripper | al capone",
+    "waldo",
+    "watson and crick",
+    "taylor swift",
+    "oscar the grouch",
+    "colonel mustard | professor plum",
+    "forrest gump",
+    "bigfoot"
+   ],
+   "lines": {
+    "sherlock holmes": "Elementary school, my dear.",
+    "batman": "World's greatest detective, worst-lit office.",
+    "nancy drew": "Eighteen, and she owned a convertible. How?",
+    "scooby doo": "He solved it for a cookie.",
+    "columbo": "Just one more thing: that was good.",
+    "miss marple": "She'd have you confessing over a scone.",
+    "poirot": "The mustache does half the interviews.",
+    "inspector gadget": "The niece did everything. The NIECE.",
+    "waldo": "You're supposed to FIND him.",
+    "benoit blanc": "You did the accent in your head. I heard it.",
+    "jessica fletcher": "Everywhere she goes, somebody dies. Nobody asks.",
+    "moriarty": "That's the OTHER guy.",
+    "blues clues": "Three paw prints. A chair. Airtight.",
+    "velma": "Lost her glasses at every crime scene."
+   },
+   "says": {
+    "niche": [
+     "They'd have noticed your shoes by now.",
+     "Great coat on that one."
+    ],
+    "basic": [
+     "That's the hat on the emoji."
+    ],
+    "unsure": [
+     "Did they ever close a case? One?",
+     "I checked my files. I'll check again."
+    ]
+   },
+   "fact": {
+    "text": "Agatha Christie created both Hercule Poirot and Miss Marple.",
+    "status": "needs review"
+   }
+  },
+  {
+   "lead": "What's in the coat?",
+   "ask": "Name something a detective would carry or use.",
+   "safe": [
+    "notebook",
+    "fingerprint kit",
+    "wiretap"
+   ],
+   "niche": [
+    "notebook | notepad | little notebook | pad of paper",
+    "fingerprint kit | fingerprint powder | fingerprint duster | fingerprint brush",
+    "wiretap | bug | hidden microphone | wire | listening device | microphone",
+    "binoculars",
+    "camera | hidden camera | telephoto lens",
+    "evidence bag | evidence bags | plastic bag | ziploc bag",
+    "tweezers",
+    "gloves | latex gloves | rubber gloves",
+    "handcuffs | cuffs",
+    "warrant | search warrant",
+    "tape recorder | recorder | voice recorder",
+    "lock picks | lockpick",
+    "disguise | fake mustache | fake beard | wig | glasses",
+    "newspaper | newspaper with holes | newspaper with eye holes",
+    "red string | corkboard | string | evidence board | pushpins | thumbtacks",
+    "whiskey | flask | cigarette | pipe | cigar | cigarettes",
+    "donut | donuts | coffee | sandwich",
+    "black light | uv light | luminol",
+    "business card | business cards | fake id | id",
+    "pen | pencil",
+    "map",
+    "phone | burner phone | cell phone",
+    "files | case file | folder | file | manila folder",
+    "walkie talkie | radio | police scanner",
+    "unmarked car | car",
+    "database | computer | laptop",
+    "umbrella",
+    "tracking device | gps tracker | tracker",
+    "dna swab | swabs | cotton swabs",
+    "measuring tape | ruler | chalk | caution tape | police tape | crime scene tape",
+    "police dog | dog | sidekick",
+    "instinct | gut feeling | intuition | brain",
+    "crowbar",
+    "desk lamp | lamp | bright light",
+    "periscope",
+    "polaroid | polaroids",
+    "money | bribe"
+   ],
+   "basic": [
+    "magnifying glass",
+    "badge",
+    "gun | pistol",
+    "hat | fedora | deerstalker",
+    "trench coat | coat | long coat",
+    "flashlight | torch",
+    "clues | clue | evidence",
+    "sunglasses"
+   ],
+   "wrong": [
+    "tuba | kazoo | accordion",
+    "surfboard | snowboard",
+    "chainsaw | lawn mower",
+    "clown shoes | clown nose",
+    "birthday cake",
+    "tennis racket",
+    "pogo stick",
+    "leaf blower",
+    "trampoline"
+   ],
+   "lines": {
+    "magnifying glass": "What are you, reading a stamp?",
+    "trench coat": "Two pockets. One of them has soup.",
+    "hat | fedora | deerstalker": "Tilt it. More. Too much.",
+    "badge": "Let me see it. That's a gym card.",
+    "gun | pistol": "Slow down, partner. We're looking for a cat.",
+    "notebook | notepad | pad of paper": "And it's blank. I can see that it's blank.",
+    "red string": "Your landlord's going to ask about that wall.",
+    "fake mustache": "I didn't recognize you. I still don't.",
+    "donut": "That's evidence. Was evidence.",
+    "flashlight | torch": "The lights WORK. Nobody ever tries the lights.",
+    "newspaper": "Upside down. It's upside down.",
+    "handcuffs": "For the bad guys. Sure.",
+    "clown shoes": "They'd hear you. Everyone would hear you.",
+    "tuba": "Subtle.",
+    "coffee": "Cold. Third cup. Same case.",
+    "dog": "He's got a better record than you."
+   },
+   "says": {
+    "niche": [
+     "That's in my glove box right now.",
+     "You've dusted for something."
+    ],
+    "basic": [
+     "That's in the plastic kit for kids."
+    ],
+    "unsure": [
+     "To solve it, or to cause it?",
+     "I'd have to explain that to the captain."
+    ]
+   },
+   "fact": {
+    "text": "Luminol glows blue when it reacts with traces of blood.",
+    "status": "needs review"
+   }
+  },
+  {
+   "lead": "Let's look at the scene.",
+   "ask": "Name a kind of evidence or clue.",
+   "safe": [
+    "shell casing",
+    "tire tracks",
+    "receipt"
+   ],
+   "niche": [
+    "shell casing | bullet casing | casing | shell casings | bullet | bullets | bullet hole | ballistics | gunshot residue",
+    "tire tracks | tire track | tire marks | skid marks | tire tread",
+    "receipt | receipts | paper trail | bank records | financial records | credit card statement",
+    "fibers | fiber | clothing fibers | thread | fabric | ripped fabric | torn clothing | button",
+    "hair | hair sample | hairs | strand of hair",
+    "cigarette butt | cigarette butts | cigarette | ashes",
+    "murder weapon | the weapon | the knife | the gun",
+    "handwriting | handwriting sample | note | ransom note | letter | diary | threatening letter",
+    "phone records | text messages | texts | call log | emails | cell phone records | phone | voicemail | search history | browser history",
+    "saliva | sweat | urine | bodily fluids | skin under the fingernails | skin cells | skin | fingernails | bite marks | bite mark | dental records | teeth",
+    "alibi | false alibi | motive",
+    "autopsy | autopsy report | toxicology report | time of death | cause of death | body | blood spatter | blood splatter",
+    "eyewitness | witness | eyewitness testimony | testimony | witness statement | witnesses",
+    "muddy boots | mud | dirt | soil | pollen",
+    "glass shards | broken glass | broken window | glass",
+    "circumstantial evidence | circumstantial | physical evidence | forensic evidence | hearsay | dna evidence",
+    "stopped watch | watch | clock",
+    "scuff marks | drag marks | scratches | tool marks | signs of a struggle | forced entry | broken lock",
+    "lipstick | lipstick stain | perfume | perfume smell",
+    "matchbook",
+    "photo | photograph | photos | picture | recording | audio recording",
+    "map",
+    "key",
+    "poison | poisoned glass | wine glass",
+    "stolen goods | missing jewelry",
+    "gps data | location data | license plate",
+    "palm print | ear print | glove",
+    "chalk outline"
+   ],
+   "basic": [
+    "fingerprint | fingerprints | prints",
+    "dna",
+    "blood | blood stain",
+    "footprint | footprints | footsteps | shoe print",
+    "video | security footage | camera footage | cctv | security camera",
+    "confession",
+    "smoking gun"
+   ],
+   "wrong": [
+    "vibes",
+    "horoscope",
+    "a rainbow",
+    "applause",
+    "group discount | coupon",
+    "gravity",
+    "tuesday",
+    "high five"
+   ],
+   "lines": {
+    "fingerprints": "On a glass. In the sink. Yours?",
+    "footprints": "Size eleven. What size are you? Just asking.",
+    "dna": "You watch the shows, don't you?",
+    "blood": "Hm. Could be ketchup. It's never ketchup.",
+    "confession": "That'd save me so much time. Do you have one?",
+    "receipt": "Undone by a coupon. Seen it a hundred times.",
+    "security footage | video | camera footage | cctv | security camera": "Blurry. Hat. Could be anyone. Could be a lamp.",
+    "hair": "From a wig? It's always from a wig.",
+    "vibes": "The judge asked me not to say that anymore.",
+    "ransom note": "All those magazines. The glue. The commitment.",
+    "horoscope": "The judge is a Virgo. She won't allow it.",
+    "smoking gun": "Still smoking? You were FAST.",
+    "alibi": "\"Home alone.\" Sure. With who?",
+    "muddy boots": "By the door. They always leave them by the door.",
+    "body": "Well, yes. That's a big one.",
+    "search history": "\"How to get blood out.\" At two a.m."
+   },
+   "says": {
+    "niche": [
+     "Bag it. Label it. Don't lick it.",
+     "You crouched down when you said that."
+    ],
+    "basic": [
+     "That's what the first episode's always about."
+    ],
+    "unsure": [
+     "Would that hold up in court? Would YOU?",
+     "I stepped over that. Was that important?"
+    ]
+   },
+   "fact": {
+    "text": "Identical twins have different fingerprints.",
+    "status": "needs review"
+   }
+  },
+  {
+   "lead": "Let's play a game.",
+   "ask": "Name a suspect, weapon or room from the board game Clue.",
+   "safe": [
+    "Professor Plum",
+    "the conservatory",
+    "the lead pipe"
+   ],
+   "niche": [
+    "professor plum | plum",
+    "mrs peacock | peacock",
+    "mr green | reverend green | green",
+    "mrs white | dr orchid | orchid",
+    "conservatory",
+    "lead pipe | pipe | lead piping",
+    "billiard room",
+    "ballroom",
+    "dining room",
+    "lounge",
+    "study",
+    "hall",
+    "mr boddy | dr black | mr body",
+    "revolver",
+    "wrench | spanner",
+    "secret passage",
+    "cellar",
+    "poison | trophy | axe | baseball bat | dumbbell",
+    "spa | theater | theatre | observatory | patio | guest house | living room"
+   ],
+   "basic": [
+    "colonel mustard | mustard | col mustard",
+    "candlestick",
+    "knife | dagger",
+    "rope",
+    "miss scarlet | miss scarlett | scarlet | scarlett",
+    "library",
+    "kitchen",
+    "gun",
+    "butler"
+   ],
+   "wrong": [
+    "park place | boardwalk | marvin gardens | go to jail | baltic avenue",
+    "king me",
+    "colonel sanders",
+    "bishop | rook | queen",
+    "gumdrop pass | lord licorice | candy land | queen frostine",
+    "blue shell | rainbow road",
+    "mr monopoly | the monopoly man | rich uncle pennybags",
+    "triple word score",
+    "professor oak | professor snape"
+   ],
+   "lines": {
+    "colonel mustard": "In a hurry, with an obvious answer.",
+    "candlestick": "Of all the things in the room, HE GRABBED THE CANDLESTICK.",
+    "miss scarlet": "Always goes first. Always looks guilty.",
+    "professor plum": "What's he a professor OF? Nobody's asked.",
+    "rope": "Tiny rope. You lost it in 1998.",
+    "conservatory": "You only know that word because of this. Same.",
+    "lead pipe": "Who has that lying around in a MANSION?",
+    "library": "Shh. Murder.",
+    "colonel sanders": "Eleven herbs and no alibi.",
+    "park place": "Wrong box. Wrong night.",
+    "wrench | spanner": "The plumber's innocent. Probably.",
+    "mrs peacock": "She knows something. She's always known something.",
+    "secret passage": "From the kitchen to the study. Convenient.",
+    "bishop": "Moves diagonally. Kills nobody at dinner.",
+    "butler": "There isn't even a butler in it. You just FEEL like there is.",
+    "kitchen": "With all those knives, and they used a candlestick."
+   },
+   "says": {
+    "niche": [
+     "You had the little pencil and everything.",
+     "You peeked in the envelope as a child. I know you did."
+    ],
+    "basic": [
+     "Everyone accuses that one first."
+    ],
+    "unsure": [
+     "Was that in the expansion pack?",
+     "I'm checking the envelope. It's not in the envelope."
+    ]
+   },
+   "fact": {
+    "text": "In Britain, Clue is called Cluedo.",
+    "status": "needs review"
+   }
+  },
+  {
+   "lead": "One more thing.",
+   "ask": "Name a term from detective work or mystery stories.",
+   "safe": [
+    "red herring",
+    "cold case",
+    "chain of custody"
+   ],
+   "niche": [
+    "red herring",
+    "cold case",
+    "chain of custody",
+    "stakeout",
+    "perp | perpetrator",
+    "tail | tailing | tailing someone",
+    "modus operandi | mo",
+    "person of interest",
+    "informant | snitch | ci | confidential informant | mole",
+    "inside job",
+    "whodunit | whodunnit",
+    "howdunit | howcatchem",
+    "locked room | locked room mystery",
+    "unreliable narrator",
+    "macguffin",
+    "femme fatale",
+    "hardboiled",
+    "cozy mystery | cozy",
+    "noir",
+    "gumshoe | shamus | private eye | private investigator | pi | sleuth | private dick",
+    "deduction | deduce | inference | induction",
+    "process of elimination",
+    "plot twist | twist | twist ending",
+    "denouement | parlor scene | drawing room scene | the big reveal",
+    "copycat | copycat killer",
+    "serial killer",
+    "john doe | jane doe",
+    "apb | bolo | all points bulletin",
+    "canvass | canvassing | canvass the area",
+    "cui bono",
+    "opportunity | means motive and opportunity | means motive opportunity | means",
+    "double cross",
+    "frame job | framed | set up",
+    "false confession",
+    "plea deal | plea bargain",
+    "accomplice | accessory | partner in crime",
+    "search warrant | warrant | probable cause | miranda rights",
+    "forensics | forensic science | ballistics | pathology | profiling | profiler",
+    "postmortem | autopsy | rigor mortis | coroner | medical examiner",
+    "undercover | going undercover | sting | sting operation",
+    "dead drop",
+    "chekhovs gun",
+    "foul play",
+    "corpus delicti",
+    "homicide | first degree | manslaughter | cause of death",
+    "last known address | next of kin",
+    "lineup | police lineup | mugshot",
+    "missing person | missing persons",
+    "dusting for prints | lifting prints",
+    "crime of passion",
+    "perfect crime",
+    "surveillance",
+    "persons unknown | unsub",
+    "hunch",
+    "tip | anonymous tip | tip line",
+    "the wire | wiretap",
+    "interrogation | good cop bad cop | bad cop | good cop | lawyer up",
+    "jurisdiction"
+   ],
+   "basic": [
+    "clue | clues",
+    "suspect | suspects",
+    "evidence",
+    "alibi",
+    "motive",
+    "witness",
+    "crime scene",
+    "murder | murderer | killer",
+    "victim",
+    "case closed | case",
+    "guilty",
+    "detective",
+    "the butler did it",
+    "elementary my dear watson",
+    "crime",
+    "interview",
+    "criminal"
+   ],
+   "wrong": [
+    "slam dunk | hat trick | home run",
+    "al dente | saute",
+    "downward dog | namaste",
+    "synergy | circle back",
+    "abracadabra",
+    "two for one special",
+    "free shipping",
+    "ctrl alt delete",
+    "bon voyage"
+   ],
+   "lines": {
+    "alibi": "You'd better have one for that answer.",
+    "clue": "You named the board game. I'll count it.",
+    "suspect": "I'm looking at one.",
+    "red herring": "A fish that wastes your afternoon.",
+    "cold case": "The box has dust on it. The guilt doesn't.",
+    "the butler did it": "In every movie you've never watched.",
+    "motive": "Everybody's got one. What's yours?",
+    "stakeout": "You fell asleep. You ALWAYS fall asleep.",
+    "murder": "I'd noticed that part.",
+    "person of interest": "That's a compliment anywhere else.",
+    "al dente": "The noodles are innocent.",
+    "slam dunk": "That's what they said about the last guy.",
+    "elementary my dear watson": "He never actually says that in the books. Good try.",
+    "gumshoe": "You said that out of the side of your mouth.",
+    "case closed": "Not yet. I'm still looking at you.",
+    "good cop bad cop": "Which one am I? Guess carefully."
+   },
+   "says": {
+    "niche": [
+     "You slid that across the table in a folder.",
+     "Someone at the precinct just looked up."
+    ],
+    "basic": [
+     "That's on the box of the kids' version."
+    ],
+    "unsure": [
+     "Is that a clue, or are you stalling?",
+     "I wrote it down. I underlined it. I don't know why."
+    ]
+   },
+   "fact": {
+    "text": "The phrase \"Elementary, my dear Watson\" never appears in Conan Doyle's stories.",
+    "status": "needs review"
+   }
+  }
+ ]
+}

@@ -1,0 +1,492 @@
+{
+ "id": "pirate",
+ "identity": "Pirate",
+ "today": "a pirate",
+ "host": {
+  "name": "Marcus",
+  "bio": "has a parrot, and it's judging you"
+ },
+ "setup": "You told everyone at this party you've sailed the seven seas. Unfortunately, Marcus is wearing a real eye patch.",
+ "reactions": {
+  "niche": [
+   "Aye. That'll do.",
+   "You've got salt in you.",
+   "Welcome aboard. Don't touch anything.",
+   "The parrot nodded.",
+   "I'd split a chest with you. Badly.",
+   "You've swabbed something."
+  ],
+  "basic": [
+   "That's off a cereal box.",
+   "You rented that costume.",
+   "The parrot rolled its eyes.",
+   "You've been on the RIDE.",
+   "Birthday party pirate."
+  ],
+  "wrong": [
+   "Walk the plank. It's short.",
+   "To the sharks with ye.",
+   "Mutiny. Immediate mutiny.",
+   "The parrot is laughing."
+  ],
+  "late": [
+   "The tide went out.",
+   "We've been boarded while you were thinking.",
+   "The rum's gone."
+  ]
+ },
+ "questions": [
+  {
+   "lead": "Oh, you're a pirate?",
+   "ask": "Name something a pirate wears or carries.",
+   "safe": [
+    "a spyglass",
+    "a cutlass",
+    "a bandana"
+   ],
+   "niche": [
+    "spyglass | telescope | compass | sextant | map | treasure map | chart",
+    "cutlass | dagger | knife | pistol | flintlock | flintlock pistol | musket | blunderbuss | rapier | boarding axe | axe",
+    "bandana | bandanna | headscarf | tricorn | tricorn hat | tricorne",
+    "earring | earrings | gold earring | gold tooth | gold teeth | rings | jewelry | necklace",
+    "peg leg | wooden leg",
+    "rum | bottle of rum | flask | barrel | keg",
+    "boots | belt | sash | vest | coat | long coat | striped shirt | puffy shirt | breeches | pantaloons | buckle | bandolier | cloak | tattoo | tattoos | beard | scarf",
+    "gold | coins | doubloons | treasure | treasure chest | chest | loot | booty | jewels | pouch | bag of coins",
+    "lantern | rope | shovel | hourglass | jolly roger | flag | monkey | cannonball | bullets | gunpowder | dice | key | keys"
+   ],
+   "basic": [
+    "eye patch | patch | eyepatches",
+    "hat | pirate hat",
+    "hook | hook hand",
+    "parrot | bird",
+    "sword | swords",
+    "a gun | weapon",
+    "clothes | costume | shirt | pants"
+   ],
+   "wrong": [
+    "laptop | iphone | phone | airpods | smartwatch | apple watch",
+    "briefcase | necktie | tie | business cards",
+    "snorkel | floaties | life vest | lifejacket",
+    "lightsaber | wand | taser",
+    "crocs | flip flops",
+    "car keys | bus pass | metrocard",
+    "tutu | wedding dress | scuba tank"
+   ],
+   "lines": {
+    "eye patch": "Can you see out of the other one? Try harder with that one.",
+    "hat": "With the little skull. From the party store.",
+    "hook": "Useful. Terrible at high fives.",
+    "parrot": "He's telling me you're lying.",
+    "sword": "That's what the others call it.",
+    "a gun": "Loud and vague.",
+    "clothes": "Glad to hear it.",
+    "laptop": "For the OTHER kind of pirate.",
+    "phone": "No signal past the reef.",
+    "briefcase": "You're with the East India Company. SEIZE HIM.",
+    "crocs": "Honestly good on a wet deck. No.",
+    "lightsaber": "Different kind of ship.",
+    "cutlass": "You used the proper name. I heard a sea shanty start.",
+    "spyglass": "You extended it with a flick of the wrist.",
+    "peg leg": "A classic. Bad on stairs.",
+    "rum": "You're not carrying it anymore, by the sound of you.",
+    "compass": "Does it point north, or at what you want?",
+    "treasure map": "You burned the edges yourself. With a lighter. At a sleepover.",
+    "bandana": "Practical. Sweaty. Correct.",
+    "gold tooth": "You could've bought a boat. You bought a TOOTH.",
+    "earring": "To pay for the funeral, they say. Cheerful.",
+    "puffy shirt": "But I don't WANT to be a pirate.",
+    "monkey": "He stole my rings. Good answer."
+   },
+   "fact": {
+    "text": "A cutlass is a short, broad sword that suited fighting in the cramped space aboard a ship.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "Does it jingle? Tell me it jingles.",
+     "The parrot wants one."
+    ],
+    "basic": [
+     "That comes in the costume bag."
+    ],
+    "unsure": [
+     "Does that float? You'll want it to float.",
+     "I'd wear it, but I'd want a mirror first."
+    ]
+   }
+  },
+  {
+   "lead": "Then talk like one.",
+   "ask": "Name something a pirate would say.",
+   "safe": [
+    "avast",
+    "batten down the hatches",
+    "dead men tell no tales"
+   ],
+   "niche": [
+    "avast | avast ye | belay | belay that | heave ho | heave to",
+    "batten down the hatches | all hands on deck | all hands | hoist the sails | hoist the colors | hoist the colours | raise the sails | raise the anchor | weigh anchor | anchors aweigh | man overboard | abandon ship | prepare to be boarded | fire in the hole | fire the cannons | man the cannons | drop anchor | set sail | swab the deck | swab the poop deck",
+    "dead men tell no tales | blow me down | blow the man down | thar she blows | there she blows",
+    "scallywag | scurvy dog | ye scurvy dog | scurvy dogs | landlubber | landlubbers | bilge rat | bilge rats | buccaneer | son of a biscuit eater | me hearties | hearties | lad | lass | wench | blimey | savvy | bucko",
+    "davy jones locker | davy jones | feed the fishes | the black spot | marooned | mutiny | parley | parlay | no quarter | cat o nine tails | keelhaul | keelhaul him | splice the mainbrace | three sheets to the wind | hornswoggle | crows nest | starboard | port side | pieces of eight | shark bait | here be dragons | here there be monsters | a pirates life for me | drink up me hearties"
+   ],
+   "basic": [
+    "arrr | arr | arrrr | ar | argh | yarr | yar | aargh | arg | arrgh | rrr | r",
+    "ahoy | ahoy matey | ahoy mateys | ahoy there",
+    "matey | mateys | mate",
+    "shiver me timbers | shiver my timbers",
+    "walk the plank",
+    "yo ho ho | yo ho | yo ho ho and a bottle of rum | yo ho yo ho",
+    "aye | aye aye | aye aye captain | aye matey | aye captain",
+    "land ho | land",
+    "booty | treasure | gold | x marks the spot",
+    "ye | me | rum | why is the rum gone | where's the rum | give me your gold | give me your treasure"
+   ],
+   "wrong": [
+    "per my last email | circle back | synergy | lets touch base | let's circle back | best regards",
+    "yeehaw | howdy partner | giddy up",
+    "namaste",
+    "to infinity and beyond | may the force be with you | beam me up",
+    "please hold | your call is important to us",
+    "bon appetit | cheerio | toodle oo",
+    "objection your honor | objection",
+    "can i speak to the manager | i'd like to speak to the manager"
+   ],
+   "lines": {
+    "arrr": "You put your whole face into it.",
+    "ahoy": "You waved, too. I saw.",
+    "matey": "We're not there yet.",
+    "shiver me timbers": "Nobody's timbers have ever shivered less.",
+    "walk the plank": "You first.",
+    "yo ho ho": "And a bottle of... go on. No? Okay.",
+    "aye": "Aye.",
+    "land ho": "We're indoors.",
+    "booty": "Settle down.",
+    "why is the rum gone": "You just did the hands. You did the hands!",
+    "treasure": "You said one noun with a lot of hope.",
+    "per my last email": "Pillage. Regards, Greg.",
+    "yeehaw": "Wrong hat.",
+    "circle back": "Around the CAPE?",
+    "to infinity and beyond": "He had a ship, sure.",
+    "can i speak to the manager": "I AM the captain.",
+    "avast": "It means stop. You KNEW it means stop.",
+    "batten down the hatches": "You've got weather and you've got a plan.",
+    "dead men tell no tales": "Is that... a threat? At a PARTY?",
+    "scallywag": "I've been called worse by better.",
+    "landlubber": "Projection.",
+    "savvy": "Close-talker. Lots of eyeliner. Got it.",
+    "keelhaul": "Let's keep this friendly.",
+    "bilge rat": "Rude! Accurate! Correct!",
+    "three sheets to the wind": "That's REAL sailor talk. And also you, by the end of tonight.",
+    "davy jones locker": "Don't be late for class.",
+    "parley": "You read the Code. Nobody reads the Code.",
+    "blow me down": "Your spinach is showing."
+   },
+   "fact": {
+    "text": "\"Avast\" is a real nautical command meaning stop.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You said that with one eye closed.",
+     "The whole tavern just went quiet."
+    ],
+    "basic": [
+     "That's on the kids' menu."
+    ],
+    "unsure": [
+     "Is that pirate, or did you swallow something?",
+     "I'd shout it back, but I don't know if it's rude."
+    ]
+   }
+  },
+  {
+   "lead": "Aye? Show me around, then.",
+   "ask": "Name a part of a ship.",
+   "safe": [
+    "crow's nest",
+    "forecastle",
+    "bilge"
+   ],
+   "niche": [
+    "crows nest",
+    "forecastle | focsle",
+    "bilge",
+    "hull | keel | bow | stern | prow | aft | port | starboard | port side | starboard side | transom",
+    "bowsprit | figurehead | mermaid on the front",
+    "rigging | ratlines | shrouds | halyard | jib | boom | yardarm | yard | spar | sheet | sheets | stays | topsail | mainsail | foresail | spinnaker | gaff",
+    "mainmast | foremast | mizzenmast | mizzen",
+    "poop deck | quarterdeck | main deck | gun deck | orlop | orlop deck | lower deck",
+    "galley | brig | hold | cargo hold | captains quarters | captains cabin | cabin | quarters | hammocks | hatch | hatches | porthole | portholes | gun port | gunports",
+    "rudder | tiller | helm | capstan | windlass | gangplank | gangway | gunwale | gunnel | cleat | bulkhead | berth | ballast | stem | scuppers | head | bridge | propeller | engine room | smokestack | funnel | lifeboat | dinghy | longboat | railing | rail"
+   ],
+   "basic": [
+    "sail | sails",
+    "mast | masts",
+    "deck",
+    "wheel | steering wheel | ships wheel",
+    "anchor",
+    "plank",
+    "flag | jolly roger | pirate flag",
+    "cannon | cannons",
+    "front | back | bottom | side | floor",
+    "rope | ropes | ladder | wood"
+   ],
+   "wrong": [
+    "glove box | airbag | sunroof | cup holder | seat belt",
+    "landing gear | tray table",
+    "warp core | holodeck | photon torpedoes",
+    "driveway | basement",
+    "handlebars | kickstand",
+    "hyperdrive"
+   ],
+   "lines": {
+    "sail": "The big sheet. Aye.",
+    "mast": "The stick. That's what you meant. The stick.",
+    "deck": "You're standing on it.",
+    "wheel": "You did the spin. In your head, you did the spin.",
+    "anchor": "Heavy. Obvious. Holding you back.",
+    "plank": "You keep bringing that up.",
+    "flag": "Skull? Bones? Yes, we've all seen it.",
+    "cannon": "Boom.",
+    "front": "It has a NAME.",
+    "rope": "There's no such thing as \"rope\" on a ship. Every one of them is offended.",
+    "sunroof": "It's ALL sunroof.",
+    "warp core": "Different captain.",
+    "handlebars": "That's a jet ski. You're a jet ski pirate.",
+    "crows nest": "You climbed it. You regretted it. You saw everything.",
+    "poop deck": "You've been waiting ALL NIGHT to say that.",
+    "bilge": "You named the smelly part. Honest. Correct.",
+    "forecastle": "And you didn't pronounce it like it's spelled, did you?",
+    "galley": "You're the cook. Never trust the cook.",
+    "brig": "You've been in there. For what? For WHAT?",
+    "rudder": "The bit that actually steers. Unlike the captain.",
+    "bow": "The pointy end. You did the \"king of the world\" thing.",
+    "starboard": "Your other left.",
+    "keel": "You don't want to see that up close.",
+    "figurehead": "The wooden lady. She's seen things.",
+    "head": "That's the toilet. You know that's the toilet.",
+    "yardarm": "The sun's over it somewhere."
+   },
+   "fact": {
+    "text": "On a ship, the \"head\" is the toilet, which was once located at the front of the vessel.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You've hit your head on that.",
+     "You've sent someone there as a punishment."
+    ],
+    "basic": [
+     "Even a bath toy has one of those."
+    ],
+    "unsure": [
+     "Is that ours, or did we steal it?",
+     "Go stand near it. I want to see where you go."
+    ]
+   }
+  },
+  {
+   "lead": "Who'd you sail with?",
+   "ask": "Name a famous pirate, real or made up.",
+   "safe": [
+    "Anne Bonny",
+    "Calico Jack",
+    "Ching Shih"
+   ],
+   "niche": [
+    "anne bonny | anne bonney | bonny",
+    "mary read",
+    "calico jack | jack rackham | calico jack rackham | john rackham",
+    "ching shih | zheng yi sao | cheng i sao | madame ching",
+    "captain kidd | william kidd | kidd",
+    "henry morgan | captain henry morgan | morgan",
+    "bartholomew roberts | black bart | bart roberts",
+    "stede bonnet | stede | the gentleman pirate",
+    "black sam bellamy | sam bellamy | samuel bellamy | black sam",
+    "charles vane | vane",
+    "henry every | henry avery | long ben",
+    "edward low | ned low",
+    "francis drake | sir francis drake | drake",
+    "jean lafitte | lafitte",
+    "grace omalley | granuaile",
+    "barbarossa | hayreddin barbarossa | redbeard",
+    "francois lolonnais | l'olonnais",
+    "benjamin hornigold | hornigold",
+    "thomas tew | john silver",
+    "sayyida al hurra | jacquotte delahaye | black caesar | israel hands",
+    "long john silver | billy bones | captain flint | flint",
+    "will turner | elizabeth swann | barbossa | hector barbossa | captain barbossa | davy jones | gibbs | mr gibbs | ragetti | pintel | angelica | bootstrap bill",
+    "dread pirate roberts | westley",
+    "smee | mr smee | captain harlock | captain pugwash | captain feathersword | captain mccallister | patchy the pirate | patchy | the flying dutchman | guybrush threepwood | guybrush | lechuck | captain syrup | captain shakespeare | captain ron | king k rool | risky boots",
+    "luffy | monkey d luffy | zoro | nami | sanji | shanks | usopp | nico robin | roronoa zoro | gol d roger",
+    "edward kenway",
+    "han solo | star lord | spike spiegel | yondu",
+    "captain jake | jake",
+    "roberto clemente"
+   ],
+   "basic": [
+    "blackbeard | edward teach | edward thatch",
+    "captain jack sparrow | jack sparrow | sparrow | johnny depp",
+    "captain hook | hook",
+    "captain morgan",
+    "one eyed willy | one eyed willie",
+    "captain crunch | capn crunch",
+    "bluebeard | yellowbeard",
+    "peg leg pete"
+   ],
+   "wrong": [
+    "captain america | captain marvel | captain planet | captain underpants | captain kirk | captain picard | captain obvious",
+    "christopher columbus | ferdinand magellan | leif erikson",
+    "captain ahab | ahab | moby dick | ishmael",
+    "popeye | gilligan | the skipper | spongebob",
+    "poseidon | neptune | aquaman",
+    "steve jobs | bill gates | napster | pirate bay",
+    "kate winslet | leonardo dicaprio",
+    "pittsburgh",
+    "captain d's"
+   ],
+   "lines": {
+    "blackbeard | edward teach | edward thatch": "He lit his own BEARD on fire. And you made him basic.",
+    "jack sparrow": "CAPTAIN. Captain Jack Sparrow.",
+    "captain hook": "The crocodile sends his love.",
+    "captain morgan": "One foot up on a barrel. That's all you know about him.",
+    "captain crunch": "He'll cut the roof of your mouth. Dangerous, actually.",
+    "bluebeard": "He's not a pirate. He's a warning about husbands. Close enough.",
+    "johnny depp": "He's IN it. He's not one. He might be one.",
+    "captain america": "He'd have turned you in.",
+    "captain kirk": "Final frontier. Wrong ocean.",
+    "captain ahab": "That's whaling. He had ONE hobby.",
+    "popeye": "Sailor man. It's in the song.",
+    "christopher columbus": "Boy, that's a conversation. No.",
+    "captain underpants": "Tra la LAAA. No.",
+    "spongebob": "He lives there. He's not robbing anyone.",
+    "aquaman": "He's the complaint department.",
+    "napster": "We wouldn't download a ship.",
+    "anne bonny": "She told her captain if he'd fought like a man, he needn't hang like a dog. LEGEND.",
+    "mary read": "Two of the best, on the same boat. You did the reading. The Read-ing.",
+    "calico jack | jack rackham | john rackham": "Great flag. Average pirate.",
+    "ching shih | zheng yi sao | cheng i sao | madame ching": "Eighteen hundred ships and she RETIRED. The greatest to ever do it.",
+    "captain kidd": "He buried ONE chest and now we all have shovels.",
+    "black bart | bartholomew roberts | bart roberts": "Four hundred ships, and he preferred tea.",
+    "stede bonnet | the gentleman pirate": "Rich man, midlife crisis, bought a boat. We all know one.",
+    "long john silver": "The original. Every \"arrr\" owes him money.",
+    "dread pirate roberts | westley": "Good night, Westley. Good work.",
+    "luffy": "He's going to be king. We've been told. A thousand episodes.",
+    "guybrush threepwood": "You fight like a dairy farmer! You've made me so happy!",
+    "davy jones": "He was playing an ORGAN. With his FACE.",
+    "francis drake": "A pirate, or a knight? Depends who you ask. Ask Spain.",
+    "han solo": "Smuggler. Scoundrel. Fine, you charmer.",
+    "captain mccallister": "Yarr, 'tis no man. 'Tis a remorseless answering machine.",
+    "roberto clemente": "A real Pirate. Right fielder. I have to give it to you."
+   },
+   "fact": {
+    "text": "Zheng Yi Sao, also called Ching Shih, commanded a huge pirate confederation off southern China in the early 1800s.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "They owe me a boat.",
+     "There was a reward for that one. A decent one."
+    ],
+    "basic": [
+     "That one's on the bottle, or the ride."
+    ],
+    "unsure": [
+     "Never sailed with them. Did they WANT to be found?",
+     "The parrot's never heard of them, and the parrot knows everyone."
+    ]
+   }
+  },
+  {
+   "lead": "Last one, ye old sea dog. What'd you sail?",
+   "ask": "Name a type of sailing ship.",
+   "safe": [
+    "sloop",
+    "brigantine",
+    "xebec"
+   ],
+   "niche": [
+    "sloop | bermuda sloop | sloop of war",
+    "brigantine | brig | snow | barquentine",
+    "xebec | felucca | dhow | galliot | polacca",
+    "schooner | baltimore clipper | clipper | clipper ship | pinnace | ketch | yawl | cutter | lugger | pink",
+    "frigate | corvette | man of war | man o war | ship of the line | privateer | east indiaman | indiaman | merchantman | fluyt | flute | barque | bark | full rigged ship | square rigger | windjammer | three master",
+    "caravel | carrack | nao | cog | hulk | caravelle",
+    "junk | chinese junk | sampan | treasure ship | proa | outrigger | catamaran | trimaran | perahu | pinisi",
+    "longship | viking longship | viking ship | knarr | dragon ship | drakkar",
+    "galleass | galley | trireme | bireme | quinquereme | war galley",
+    "dinghy | sunfish | laser | catboat | skiff | sailing dinghy | longboat | jolly boat | periagua | pirogue | dory | smack | barge | tartane | tartan | packet | whaler | bomb ketch | fireship"
+   ],
+   "basic": [
+    "galleon | spanish galleon",
+    "pirate ship | ship | boat | sailboat | sailing ship",
+    "yacht | sailing yacht",
+    "the black pearl | queen annes revenge | flying dutchman | jolly roger | the mayflower | santa maria",
+    "tall ship | wooden ship | warship | battleship | merchant ship",
+    "canoe | raft | kayak | rowboat"
+   ],
+   "wrong": [
+    "submarine | yellow submarine | u boat",
+    "jet ski | speedboat | motorboat | pontoon | pontoon boat | party boat | banana boat",
+    "titanic | cruise ship | carnival cruise | aircraft carrier | oil tanker",
+    "spaceship | starship enterprise | millennium falcon | the enterprise",
+    "gravy boat",
+    "paddle boat | swan boat | paddleboard | inner tube",
+    "friendship | relationship | situationship | internship | censorship",
+    "uss enterprise | rubber duck"
+   ],
+   "lines": {
+    "galleon": "That's the one you ROB.",
+    "pirate ship": "And the car you drive is \"car.\"",
+    "boat": "Aye. It floated.",
+    "yacht": "You're not a pirate. You're a donor.",
+    "black pearl": "That's its NAME. Not its type. Also yes, we love her.",
+    "queen annes revenge": "Great name. Still not a type. Blackbeard forgives you.",
+    "sailboat": "It's got a sail and it's a boat. Bulletproof.",
+    "canoe": "The least threatening raid in history.",
+    "titanic": "It didn't sail so much as... let's not.",
+    "jet ski": "Honestly, terrifying. Wrong century.",
+    "submarine": "You've already sunk.",
+    "gravy boat": "Thanksgiving's most feared vessel.",
+    "friendship": "That's the real treasure. It's also wrong.",
+    "situationship": "No anchor. No map. No label. No.",
+    "millennium falcon": "Fast. Smuggling. SO close to counting.",
+    "cruise ship": "The buffet closes at ten.",
+    "banana boat": "You fell off. There's a photo.",
+    "rubber duck": "Fearless. Unsinkable. No.",
+    "sloop": "Fast, small, shallow. The REAL pirate ship. You know.",
+    "brigantine": "Two masts and a bad reputation.",
+    "schooner": "It's a schooner! You see it! Not everyone can see it!",
+    "xebec": "That's a word for winning board games and naval battles.",
+    "frigate": "You said it with your chest.",
+    "man o war": "A hundred guns. Who did you ANGER?",
+    "junk": "Not an insult. A masterpiece. You knew.",
+    "dhow": "Triangular sail, thousand-year career.",
+    "caravel": "You were out there discovering things. Probably other people's things.",
+    "viking longship": "Earlier pirates. Better braids.",
+    "clipper": "Fast, pretty, full of tea.",
+    "corvette": "The boat came first! The CAR is named after the BOAT!",
+    "trireme": "Three rows of oars. You went ANCIENT."
+   },
+   "fact": {
+    "text": "Many pirates of the early 1700s favored sloops, which were quick and could hide in shallow water.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "That's fast. That's trouble.",
+     "I've been chased by one of those."
+    ],
+    "basic": [
+     "That's the one in the bottle."
+    ],
+    "unsure": [
+     "Does it have a front? Which end?",
+     "I'd board it. Carefully. With questions."
+    ]
+   }
+  }
+ ]
+}

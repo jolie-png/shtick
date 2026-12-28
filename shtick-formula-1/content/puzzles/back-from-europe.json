@@ -1,0 +1,497 @@
+{
+ "id": "back-from-europe",
+ "identity": "Guy Who Just Got Back From Europe",
+ "today": "a guy who just got back from Europe",
+ "host": {
+  "name": "Marcus",
+  "bio": "actually lived there"
+ },
+ "setup": "You've brought up your trip nine times. Unfortunately, Marcus lived there for six years.",
+ "reactions": {
+  "niche": [
+   "Okay. You left the hotel.",
+   "You said it with the accent. Of course you did.",
+   "Hm. That's off the tourist map.",
+   "You've got a stamp for that.",
+   "Fine. Tell me one story. ONE.",
+   "You walked there. You walked everywhere."
+  ],
+  "basic": [
+   "That's a fridge magnet.",
+   "You saw that from the bus.",
+   "It's on the front of the guidebook.",
+   "That's an airport souvenir.",
+   "You've been to the airport there."
+  ],
+  "wrong": [
+   "You went to Epcot.",
+   "Your passport is a library card.",
+   "Did you even land?",
+   "Go home. You ARE home. That's the problem."
+  ],
+  "late": [
+   "The train left. On time. Without you.",
+   "I've had a whole espresso standing up.",
+   "They close for lunch, you know."
+  ]
+ },
+ "questions": [
+  {
+   "lead": "Oh, you just got back from Europe?",
+   "ask": "Name a European city.",
+   "safe": [
+    "Ljubljana",
+    "Porto",
+    "Kraków"
+   ],
+   "niche": [
+    "ljubljana",
+    "porto",
+    "krakow | warsaw | gdansk | wroclaw",
+    "prague | brno | cesky krumlov",
+    "budapest",
+    "vienna | salzburg | innsbruck | graz | hallstatt",
+    "lisbon | sintra | lagos | faro",
+    "copenhagen | aarhus | stockholm | gothenburg | malmo | oslo | bergen | tromso | helsinki | reykjavik",
+    "amsterdam | rotterdam | utrecht | the hague | delft",
+    "brussels | bruges | ghent | antwerp",
+    "zurich | geneva | bern | lucerne | basel | lausanne | interlaken | zermatt",
+    "munich | hamburg | cologne | frankfurt | dresden | heidelberg | leipzig | stuttgart | nuremberg | dusseldorf",
+    "seville | granada | valencia | bilbao | san sebastian | malaga | toledo | cordoba | ibiza | mallorca | palma",
+    "nice | lyon | marseille | bordeaux | strasbourg | cannes | toulouse | avignon | annecy | lille | nantes | montpellier | monaco | monte carlo",
+    "florence | naples | bologna | turin | verona | pisa | siena | palermo | positano | amalfi | genoa | catania | bari | como | lecce | matera | trieste",
+    "edinburgh | glasgow | manchester | liverpool | bath | oxford | cambridge | bristol | york | brighton | cardiff | belfast | birmingham | leeds",
+    "galway | cork | limerick",
+    "thessaloniki | santorini | mykonos | crete | heraklion | corfu",
+    "dubrovnik | split | zagreb | zadar | sarajevo | mostar | belgrade | novi sad | kotor | podgorica | tirana | skopje | ohrid | pristina | sofia | plovdiv | bucharest | brasov | cluj | sibiu",
+    "tallinn | riga | vilnius | kaunas | tartu",
+    "kyiv | kiev | lviv | odessa | minsk | chisinau | moscow | saint petersburg | st petersburg | istanbul | valletta | bratislava | luxembourg | luxembourg city | andorra la vella | vaduz | san marino | nicosia"
+   ],
+   "basic": [
+    "paris",
+    "london",
+    "rome",
+    "barcelona",
+    "madrid",
+    "berlin",
+    "athens",
+    "milan",
+    "venice",
+    "dublin"
+   ],
+   "wrong": [
+    "new york | los angeles | chicago | miami | toronto | las vegas | orlando",
+    "tokyo | beijing | seoul | bangkok | singapore | hong kong",
+    "sydney | melbourne | auckland",
+    "rio | rio de janeiro | buenos aires | mexico city | cancun",
+    "epcot | disneyland | legoland",
+    "cairo | cape town | nairobi | dubai",
+    "atlantis | narnia | westeros | hogsmeade",
+    "paris texas | venice beach"
+   ],
+   "lines": {
+    "paris": "You're wearing the little scarf right now.",
+    "london": "You said \"queue\" when you landed.",
+    "rome": "When in Rome. You said it. You said it IN Rome.",
+    "barcelona": "And you pronounced it with the \"th.\"",
+    "madrid": "Dinner at eleven. You mentioned it. Twice.",
+    "berlin": "You didn't get into the club.",
+    "athens": "You saw the old thing on the hill.",
+    "milan": "You were there for ninety minutes between trains.",
+    "venice": "You paid eighteen euros for a coffee and a pigeon.",
+    "dublin": "You've been to one street.",
+    "amsterdam": "For the museums. Sure.",
+    "epcot": "You drank around the world and thought it WAS the world.",
+    "new york": "You flew the wrong way.",
+    "tokyo": "Wrong continent. Better trains.",
+    "paris texas": "Did they have the little hat on the tower?",
+    "lisbon": "Hills. Tiles. Custard. You're calves now.",
+    "prague": "You've said \"it's so cheap\" eleven times.",
+    "santorini": "You have one photo. It's THE photo.",
+    "budapest": "It's two cities, actually. You were about to say that.",
+    "positano": "You got limoncello poured on you and called it healing.",
+    "ljubljana": "You can SPELL it?!",
+    "edinburgh": "It rained sideways and you bought a tiny whisky.",
+    "krakow": "Pierogi. You've been dreaming of pierogi.",
+    "reykjavik": "Forty dollars for soup. Worth it."
+   },
+   "fact": {
+    "text": "Budapest was formed in 1873 by joining Buda, Óbuda and Pest.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You're about to tell me about a tiny restaurant.",
+     "You said the local pronunciation. I'm tired."
+    ],
+    "basic": [
+     "That's a snow globe."
+    ],
+    "unsure": [
+     "Is that a city or a stop on the way to one?",
+     "What's the airport code? Interesting. No?"
+    ]
+   }
+  },
+  {
+   "lead": "Let me guess, the food ruined you.",
+   "ask": "Name a European food.",
+   "safe": [
+    "pierogi",
+    "moussaka",
+    "pastel de nata"
+   ],
+   "niche": [
+    "pierogi | pierogies | bigos | borscht | goulash | chimney cake | langos | schnitzel | wiener schnitzel | spaetzle | currywurst | sauerkraut | pretzel | pretzels | black forest cake | strudel | apple strudel | sachertorte | knodel | dumplings",
+    "moussaka | souvlaki | spanakopita | dolmades | dolma | tzatziki | baklava | halloumi | feta | greek salad | saganaki | gyros | gyro | kebab | doner | doner kebab",
+    "pastel de nata | pasteis de nata | bacalhau | francesinha | piri piri | sardines",
+    "tapas | jamon | jamon iberico | patatas bravas | tortilla espanola | spanish tortilla | gazpacho | churros | pintxos | croquetas | manchego | chorizo | pan con tomate | fideua | calamari | gambas",
+    "carbonara | cacio e pepe | amatriciana | risotto | gnocchi | ravioli | tortellini | arancini | focaccia | prosciutto | bruschetta | caprese | osso buco | cannoli | panettone | supplì | polenta | parmigiana | bolognese | pesto | mortadella | burrata | mozzarella | parmesan",
+    "escargot | snails | frog legs | ratatouille | coq au vin | boeuf bourguignon | beef bourguignon | foie gras | quiche | bouillabaisse | cassoulet | steak frites | steak tartare | onion soup | french onion soup | croque monsieur | macaron | macarons | creme brulee | eclair | pain au chocolat | brie | camembert | souffle | duck confit | madeleine | raclette | fondue | rosti",
+    "stroopwafel | bitterballen | herring | poffertjes | mussels | moules frites | fries | belgian fries | chocolate | belgian chocolate",
+    "haggis | sunday roast | full english | full english breakfast | black pudding | bangers and mash | shepherds pie | cornish pasty | scones | sticky toffee pudding | mushy peas | scotch egg | soda bread | irish stew | crisps",
+    "gravlax | smorrebrod | lutefisk | surstromming | kanelbullar | cinnamon bun | reindeer | cevapi | burek | banitsa | ajvar | sarma | kottbullar | swedish meatballs | fermented shark | skyr | khachapuri"
+   ],
+   "basic": [
+    "pizza",
+    "pasta | spaghetti | lasagna | noodles",
+    "croissant | croissants",
+    "baguette | bread",
+    "gelato | ice cream",
+    "cheese",
+    "paella",
+    "crepe | crepes | waffle | waffles | belgian waffle",
+    "fish and chips | chips",
+    "sausage | bratwurst | sausages | bratwursts",
+    "meatballs | tiramisu"
+   ],
+   "wrong": [
+    "sushi | ramen | pad thai | dim sum | orange chicken",
+    "tacos | burrito | nachos | quesadilla",
+    "corn dog | deep dish pizza | buffalo wings | philly cheesesteak",
+    "twinkie | twinkies | pop tart | pop tarts | cheetos",
+    "poutine",
+    "kangaroo | vegemite",
+    "airplane food | airplane peanuts",
+    "bloomin onion"
+   ],
+   "lines": {
+    "pizza": "And now you can't eat ours. We KNOW.",
+    "pasta": "It was \"just simpler\" there. You've said \"simple\" six times.",
+    "croissant": "You said it. You did the accent. Kwah-SOHN.",
+    "baguette": "You carried it under your arm for a photo.",
+    "gelato": "Three times a day. It was hot. You were free.",
+    "cheese": "Which one? You ate forty.",
+    "paella": "You ate it at a place with photos on the menu.",
+    "crepe": "From a window. In the rain. You felt alive.",
+    "fish and chips": "Wrapped in paper. You're a local now.",
+    "sausage": "You pointed at it. That's how you ordered.",
+    "sushi": "You took a very wrong connection.",
+    "tacos": "That's the restaurant next to your house.",
+    "corn dog": "State fairs aren't states of Europe.",
+    "airplane food": "The real first meal of every trip. No.",
+    "pierogi": "Someone's grandmother fed you and you cried.",
+    "moussaka": "You've ordered that somewhere with a cat under the table.",
+    "pastel de nata": "You ate six. You're not sorry.",
+    "schnitzel": "Bigger than your head. Correct.",
+    "carbonara": "NO CREAM. You were about to say it. You were ABOUT to say it.",
+    "tapas": "You now make people share everything.",
+    "haggis": "You tried it for the story. This is the story.",
+    "stroopwafel": "On top of the mug! You know about the mug!",
+    "escargot": "It's just garlic butter with a passenger.",
+    "lutefisk": "You did that ON PURPOSE?",
+    "surstromming": "The fish in the angry can. Outside, I hope."
+   },
+   "fact": {
+    "text": "Traditional Roman carbonara contains no cream.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You ate that standing up at a market.",
+     "\"You can't get it like that here.\" I know. I KNOW."
+    ],
+    "basic": [
+     "They have that at the food court."
+    ],
+    "unsure": [
+     "Did you order it, or did it just arrive?",
+     "I'd point at it and hope."
+    ]
+   }
+  },
+  {
+   "lead": "And you saw everything, obviously.",
+   "ask": "Name a famous sight in Europe.",
+   "safe": [
+    "the Alhambra",
+    "Neuschwanstein",
+    "Hagia Sophia"
+   ],
+   "niche": [
+    "alhambra | alcazar | plaza de espana | park guell | la rambla | casa batllo",
+    "neuschwanstein | neuschwanstein castle | brandenburg gate | berlin wall | checkpoint charlie | cologne cathedral | reichstag | marienplatz",
+    "hagia sophia | blue mosque | topkapi | grand bazaar",
+    "st peters basilica | sistine chapel | the vatican | pantheon | trevi fountain | spanish steps | roman forum | the forum | duomo | florence cathedral | ponte vecchio | uffizi | statue of david | david | pompeii | mount vesuvius | grand canal | the canals | rialto bridge | st marks square | cinque terre | amalfi coast | lake como | mount etna | blue grotto",
+    "notre dame | arc de triomphe | sacre coeur | champs elysees | versailles | palace of versailles | mont saint michel | mont st michel | moulin rouge | catacombs | pont du gard | normandy | omaha beach | mona lisa",
+    "tower bridge | tower of london | westminster abbey | buckingham palace | london eye | edinburgh castle | loch ness | hadrians wall | white cliffs of dover | windsor castle | st pauls cathedral | abbey road | roman baths | giants causeway | cliffs of moher | blarney stone | blarney castle | trinity college | the shard | trafalgar square | piccadilly circus | stonehenge",
+    "parthenon | temple of zeus | delphi | meteora | knossos | mount olympus",
+    "charles bridge | prague castle | astronomical clock | buda castle | fishermans bastion | szechenyi baths | parliament | hungarian parliament | schonbrunn | schonbrunn palace | bran castle | draculas castle | auschwitz | wieliczka salt mine | diocletians palace | plitvice | plitvice lakes | lake bled",
+    "anne frank house | rijksmuseum | van gogh museum | red light district | windmills | kinderdijk | tulip fields | keukenhof | manneken pis | atomium | grand place",
+    "matterhorn | the alps | swiss alps | jungfrau | mont blanc | the fjords | northern lights | blue lagoon | little mermaid | nyhavn | tivoli | vasa museum | red square | the hermitage | winter palace | st basils | st basil's cathedral | belem tower | rock of gibraltar | oresund bridge"
+   ],
+   "basic": [
+    "eiffel tower",
+    "big ben",
+    "colosseum | coliseum",
+    "leaning tower of pisa | leaning tower | tower of pisa",
+    "louvre",
+    "sagrada familia | la sagrada familia",
+    "acropolis",
+    "a castle | a church | cathedral | a museum"
+   ],
+   "wrong": [
+    "statue of liberty | empire state building | golden gate bridge | mount rushmore | grand canyon | hollywood sign | the alamo | times square",
+    "great wall of china | taj mahal | machu picchu | petra | pyramids | sphinx | chichen itza | christ the redeemer | sydney opera house",
+    "hogwarts | the shire | minas tirith",
+    "the bean | space needle | gateway arch | niagara falls",
+    "buc ees | starbucks | hard rock cafe",
+    "area 51"
+   ],
+   "lines": {
+    "eiffel tower": "You pretended to hold it up. No, wait. That's the other one. You did both.",
+    "big ben": "That's the BELL, actually. You've been waiting to tell someone that.",
+    "colosseum": "You said \"are you not entertained\" under your breath.",
+    "leaning tower of pisa": "You did the pose. We've seen the pose.",
+    "louvre": "You saw the top of eleven phones and a tiny painting.",
+    "sagrada familia": "\"It's STILL not finished.\" Yes. We know.",
+    "acropolis": "You wore sandals. Your feet have not recovered.",
+    "a castle": "Just one? Any one?",
+    "a church": "You saw forty. They've merged.",
+    "statue of liberty": "From FRANCE. Nice try. She moved.",
+    "hogwarts": "You stood at the platform with half a cart.",
+    "times square": "You can't have flown home THAT confused.",
+    "the pyramids": "One continent down. Turn left.",
+    "buc ees": "A wonder. Not that kind.",
+    "stonehenge": "\"It's smaller than you'd think.\" Say it. SAY it.",
+    "trevi fountain": "You threw the coin. You're going back. You've told us.",
+    "neuschwanstein": "The Disney one. The original Disney one.",
+    "alhambra": "You booked three months ahead. You PLANNED.",
+    "berlin wall": "You touched it and got very quiet.",
+    "the alps": "You've started saying \"the mountains\" like you own them.",
+    "notre dame": "You remember exactly where you were when it burned.",
+    "loch ness": "Did you see her? You can tell me.",
+    "mona lisa": "She was not that into you.",
+    "windmills": "You ran toward one. Everyone runs toward one.",
+    "manneken pis": "You waited in a crowd to look at a tiny fountain peeing."
+   },
+   "fact": {
+    "text": "Strictly speaking, Big Ben is the name of the bell; the tower is the Elizabeth Tower.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You went at sunrise to beat the crowds.",
+     "You've got nine hundred photos of the ceiling."
+    ],
+    "basic": [
+     "That's on the front of the notebook."
+    ],
+    "unsure": [
+     "Was that open, or was there scaffolding?",
+     "Did it cost twelve euros to look at?"
+    ]
+   }
+  },
+  {
+   "lead": "And now you speak the language.",
+   "ask": "Name a way to say hello or thank you in another European language.",
+   "safe": [
+    "tack",
+    "obrigado",
+    "dziękuję"
+   ],
+   "niche": [
+    "tack | tack så mycket | hej | hej hej | hej då",
+    "takk | tusen takk | tak | hei | kiitos | moi | moikka | terve | takk fyrir | halló | godan daginn",
+    "obrigado | obrigada | ola | bom dia | boa tarde",
+    "dziękuję | cześć | dzień dobry",
+    "dekuji | ahoj | dobry den | dakujem | cau",
+    "köszönöm | szia | sziasztok | jo napot",
+    "hvala | zdravo | bok | dobar dan | zivjo | fala",
+    "efharisto | efcharisto | yassou | yasou | yassas | yasas | kalimera | kalispera",
+    "mulțumesc | bună | bună ziua | salut | merci mult | blagodarya | zdravei | zdraveyte",
+    "dank je | dank u | dank je wel | hoi | goedemorgen | goedendag | dag",
+    "grüß gott | servus | moin | moin moin | grüezi | grüß dich | tschuss | guten morgen | guten abend | vielen dank | bitte | merci vilmal",
+    "buenos dias | buenas tardes | buenas noches | buenas | muchas gracias | gràcies | bon dia | kaixo | eskerrik asko",
+    "buongiorno | buonasera | salve | grazie mille | prego | bonsoir | bonne journee | merci beaucoup | enchante | coucou",
+    "aitäh | tere | paldies | sveiki | labas | ačiū",
+    "spasibo | privet | zdravstvuyte | dyakuyu | pryvit | merhaba | teşekkürler | tesekkur ederim | grazzi | faleminderit | tungjatjeta | dia duit | go raibh maith agat | slainte | bore da | diolch | tapadh leat | madloba | gamarjoba"
+   ],
+   "basic": [
+    "hola",
+    "bonjour",
+    "ciao",
+    "gracias",
+    "merci",
+    "grazie",
+    "danke | danke schon",
+    "guten tag",
+    "cheers | hello | hi | thanks",
+    "adios | au revoir | arrivederci | auf wiedersehen | bye"
+   ],
+   "wrong": [
+    "konnichiwa | arigato | arigatou | sayonara",
+    "aloha | mahalo",
+    "namaste",
+    "howdy | yo | sup | whats up",
+    "ni hao | xie xie",
+    "g'day | good day mate",
+    "jambo",
+    "supercalifragilisticexpialidocious",
+    "ribbit | meow",
+    "live long and prosper"
+   ],
+   "lines": {
+    "hola": "Day one. App open. Owl watching.",
+    "bonjour": "And then they answered in English.",
+    "ciao": "You've been saying that since you landed. To the CASHIER.",
+    "gracias": "You've known that one since you were four.",
+    "merci": "You said it too loud.",
+    "grazie": "With the extra syllable. \"Grat-zee-YAY.\" We heard.",
+    "danke": "You felt very powerful.",
+    "hallo": "You're just saying hello in a hat.",
+    "cheers": "You held a door and became British.",
+    "adios": "That's goodbye. Are you leaving? Good.",
+    "aloha": "Wrong island.",
+    "konnichiwa": "You turned right at Norway.",
+    "howdy": "You brought THEM a little something.",
+    "namaste": "That's a yoga studio.",
+    "live long and prosper": "He's from another planet, not Portugal.",
+    "obrigado": "You got the ending right for your gender. Show-off.",
+    "tack": "One syllable, and you were so proud.",
+    "tusen takk": "A THOUSAND thanks! You're Norwegian now!",
+    "dziekuje": "You practiced that in a mirror.",
+    "koszonom": "Nobody just knows that. You WORKED for that.",
+    "efharisto": "An old man clapped you on the back, didn't he?",
+    "servus": "You've been to Bavaria. You own the shorts.",
+    "moin": "Any time of day! It works any time of day!",
+    "hvala": "You had grilled fish and learned one word. The right one.",
+    "kiitos": "They nodded once. In Finland, that's a hug.",
+    "buongiorno": "You sang it out a window.",
+    "go raibh maith agat": "You SPELLED it. I need to sit down.",
+    "dank je wel": "They replied in perfect English and you were crushed."
+   },
+   "fact": {
+    "text": "In northern Germany, \"moin\" is used as a greeting at any time of day.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You said that to a waiter, and he answered in English.",
+     "You did a small nod with it. Unbearable."
+    ],
+    "basic": [
+     "You learned that from a chef in a cartoon."
+    ],
+    "unsure": [
+     "Did you just order something?",
+     "I smiled and stepped back. That's what you do, right?"
+    ]
+   }
+  },
+  {
+   "lead": "Last one, world traveler. Empty your pockets.",
+   "ask": "Name a European currency that isn't the euro, past or present.",
+   "safe": [
+    "złoty",
+    "forint",
+    "Deutsche Mark"
+   ],
+   "niche": [
+    "zloty",
+    "forint",
+    "deutsche mark | deutschmark | german mark | mark | d mark | reichsmark | ostmark | finnish markka | markka",
+    "krona | swedish krona | icelandic krona | krone | danish krone | norwegian krone | kronor | kroner",
+    "koruna | czech koruna | slovak koruna | crown | czech crown",
+    "lev | bulgarian lev | leu | romanian leu | moldovan leu | lei",
+    "swiss franc | french franc | belgian franc | luxembourg franc",
+    "peseta | pesetas | spanish peseta | doubloon | escudo | portuguese escudo | real | maravedi",
+    "drachma | greek drachma",
+    "lira | italian lira | lire | turkish lira | maltese lira",
+    "guilder | dutch guilder | florin | gulden",
+    "schilling | austrian schilling",
+    "punt | irish pound | irish punt",
+    "kuna | croatian kuna | dinar | serbian dinar | yugoslav dinar | denar | macedonian denar | tolar | slovenian tolar | convertible mark | lek | albanian lek",
+    "kroon | estonian kroon | lats | latvian lats | litas | lithuanian litas",
+    "hryvnia | ukrainian hryvnia | belarusian ruble | lari | georgian lari | dram | manat",
+    "shilling | guinea | farthing | sixpence | half crown | sovereign | groat | ha'penny | halfpenny | bob | quid",
+    "ducat | thaler | denarius | solidus | sestertius | ecu | livre | louis d'or | sou | zecchino | groschen | kreuzer | heller"
+   ],
+   "basic": [
+    "pound | pounds | british pound | pound sterling | sterling | gbp | pence | penny",
+    "franc | francs",
+    "ruble | rubles | russian ruble | rouble",
+    "gold | gold coins | coins | silver"
+   ],
+   "wrong": [
+    "dollar | dollars | us dollar | canadian dollar | bucks",
+    "yen | yuan | won | rupee | baht | ringgit | dong",
+    "mexican peso | bolivar",
+    "bitcoin | crypto | dogecoin | ethereum | venmo",
+    "euro | euros",
+    "galleon | sickle | knut | rupees from zelda | v bucks | robux | septim",
+    "monopoly money | schrute bucks | chuck e cheese tokens",
+    "traveler's checks | credit card | visa | mastercard",
+    "rand | shekel"
+   ],
+   "lines": {
+    "pound": "You still have some. In a drawer. Worth four dollars now.",
+    "franc": "Which one? There were several. You didn't know that.",
+    "ruble": "Bold. Chilly.",
+    "euro": "I SAID not that one. It was the ONE rule.",
+    "dollar": "You tipped twenty percent everywhere, didn't you?",
+    "yen": "You keep ending up in Japan.",
+    "bitcoin": "It was worth something different when you started typing.",
+    "galleon": "The goblins send their regards.",
+    "monopoly money": "\"It looks like Monopoly money!\" You SAID that. To a WAITER.",
+    "schrute bucks": "Same exchange rate as this answer.",
+    "credit card": "Tapped it on everything. Bus. Pretzel. Church.",
+    "zloty": "You felt so rich in Poland.",
+    "forint": "Ten thousand for lunch. You nearly fainted. It was twenty-eight bucks.",
+    "deutsche mark": "You've got an uncle with a jar of these.",
+    "peseta": "Your Spanish teacher just looked up.",
+    "drachma": "Two and a half thousand years, and then a meeting in Brussels.",
+    "lira": "Everyone was a millionaire. Lunch was a million.",
+    "guilder": "The prettiest money anyone ever retired. Sunflowers!",
+    "krona": "And everything cost nine hundred of them.",
+    "koruna": "You still say \"crowns.\" Like a duke.",
+    "swiss franc": "You bought one sandwich. You're still paying for it.",
+    "schilling": "Austria, not Britain. You know the difference. Ugh.",
+    "escudo": "Portugal. Past tense. You're terrifying.",
+    "kuna": "Named after a weasel. A real weasel. You KNEW.",
+    "quid": "You've gone native.",
+    "hryvnia": "You can say it. I've tried. I can't.",
+    "denarius": "You went back two thousand years for that.",
+    "lev": "It means lion. Look at you, you lion."
+   },
+   "fact": {
+    "text": "The Croatian kuna, used until 2023, took its name from the marten, whose pelts were once used in trade.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You've still got one in a jar.",
+     "You found one of those in an old coat."
+    ],
+    "basic": [
+     "That's the one everybody remembers."
+    ],
+    "unsure": [
+     "How many of those for a coffee?",
+     "The exchange desk just closed its little window."
+    ]
+   }
+  }
+ ]
+}

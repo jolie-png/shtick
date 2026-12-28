@@ -1,0 +1,512 @@
+{
+ "id": "sneakerhead",
+ "identity": "Sneakerhead",
+ "today": "a sneakerhead",
+ "host": {
+  "name": "Marcus",
+  "bio": "walking weird so he doesn't crease them"
+ },
+ "setup": "You told everyone at this party you're into sneakers. Unfortunately, Marcus just looked down.",
+ "reactions": {
+  "niche": [
+   "Okay. Heat.",
+   "You keep the boxes. I can tell.",
+   "Hm. I'd let you hold one. One.",
+   "You've set alarms for this.",
+   "Cop.",
+   "You said that with the laces loose."
+  ],
+  "basic": [
+   "General release answer.",
+   "That's a clearance rack.",
+   "You bought those for a wedding.",
+   "My dad mows in that.",
+   "That sat on shelves."
+  ],
+  "wrong": [
+   "Fakes. Total fakes.",
+   "I'm throwing yours over a wire.",
+   "Big L.",
+   "You wear them in the rain, don't you?"
+  ],
+  "late": [
+   "Sold out while you were thinking.",
+   "You're still in the queue.",
+   "The drop was at ten. It's ten-oh-one."
+  ]
+ },
+ "questions": [
+  {
+   "lead": "Oh, you like sneakers?",
+   "ask": "Name a sneaker or athletic shoe brand.",
+   "safe": [
+    "Saucony",
+    "Diadora",
+    "Salomon"
+   ],
+   "niche": [
+    "saucony",
+    "diadora",
+    "salomon",
+    "hoka | hoka one one",
+    "on | on running | on cloud",
+    "mizuno",
+    "brooks",
+    "onitsuka tiger | onitsuka",
+    "karhu",
+    "le coq sportif",
+    "kappa",
+    "ellesse",
+    "lotto",
+    "k swiss",
+    "pf flyers",
+    "pro keds | keds",
+    "british knights | bk",
+    "la gear",
+    "ewing | ewing athletics",
+    "and1",
+    "starbury",
+    "big baller brand | bbb",
+    "etonic",
+    "avia",
+    "pony",
+    "spalding",
+    "patrick",
+    "gola",
+    "autry",
+    "veja",
+    "common projects",
+    "axel arigato",
+    "golden goose",
+    "novesta",
+    "good news",
+    "clae",
+    "greats",
+    "oliver cabell",
+    "koio",
+    "stepney workers club",
+    "superga",
+    "spring court",
+    "feiyue",
+    "warrior",
+    "li ning | way of wade",
+    "anta",
+    "peak",
+    "361 | 361 degrees",
+    "xtep",
+    "qiaodan",
+    "moncler",
+    "maison mihara yasuhiro | mihara yasuhiro | mihara",
+    "visvim",
+    "hender scheme",
+    "suicoke",
+    "rick owens | drkshdw",
+    "raf simons",
+    "y 3",
+    "maison margiela | margiela",
+    "balenciaga",
+    "bapesta | bape | a bathing ape",
+    "ice cream | billionaire boys club",
+    "dc | dc shoes",
+    "etnies",
+    "es | osiris | emerica | dvs | globe | lakai | supra | huf | nike sb | last resort | last resort ab",
+    "altra | topo | topo athletic | newton | merrell | keen | la sportiva | inov 8 | norda | craft | speedland | tracksmith | mount to coast | atreyu",
+    "danner | columbia | the north face",
+    "umbro | admiral | puma king | joma | kelme | penalty | hummel",
+    "moonstar | shoes like pottery | zespa",
+    "converse japan",
+    "holo | avre",
+    "ryka",
+    "champion | russell"
+   ],
+   "basic": [
+    "nike",
+    "adidas",
+    "jordan | jordans | air jordan | air jordans | jordan brand",
+    "new balance | nb",
+    "puma",
+    "reebok",
+    "converse | chucks",
+    "vans",
+    "asics",
+    "under armour",
+    "fila",
+    "skechers | sketchers",
+    "yeezy | yeezys",
+    "crocs",
+    "supreme | off white | gucci | louis vuitton",
+    "champion shoes",
+    "heelys",
+    "starter | shaq | payless",
+    "foot locker | finish line | stockx"
+   ],
+   "wrong": [
+    "lego",
+    "home depot",
+    "ikea",
+    "old spice",
+    "rolex",
+    "chick fil a",
+    "dyson"
+   ],
+   "lines": {
+    "nike": "Just do it. Better.",
+    "skechers": "They light up. You didn't.",
+    "foot locker": "That's the STORE.",
+    "salomon": "You've never hiked. That's the point. Correct.",
+    "heelys": "You rolled in here, didn't you?",
+    "onitsuka tiger": "You've seen the movie. The yellow tracksuit. Yes.",
+    "stockx": "That's where your money went.",
+    "la gear": "They had LIGHTS in them. In 1992. Yes.",
+    "crocs": "I'm looking away. Out of respect.",
+    "ikea": "Comes with one shoe and an Allen key.",
+    "new balance": "Dads and models. Nobody in between."
+   },
+   "fact": {
+    "text": "ASICS grew out of Onitsuka Co., founded in Kobe, Japan, in 1949.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You've got a pair in a drawer. A DRAWER.",
+     "I looked at your feet, and then I believed you."
+    ],
+    "basic": [
+     "That's the whole front window."
+    ],
+    "unsure": [
+     "Is that a shoe brand or a yogurt?",
+     "I've looked at a LOT of feet. Never those."
+    ]
+   }
+  },
+  {
+   "lead": "Flip it over. Show me.",
+   "ask": "Name a part of a sneaker.",
+   "safe": [
+    "vamp",
+    "aglet",
+    "heel counter"
+   ],
+   "niche": [
+    "vamp | quarter | foxing | foxing tape | saddle | collar | ankle collar | padded collar | heel counter | heel tab | pull tab | heel patch | heel cup | achilles notch | achilles tab | mudguard | toe guard | overlay | overlays | underlay | panel | panels | side panel | tip | toe cap",
+    "toe box | toe bumper | perforations | perforated toe box | perfs | vent | vents | ventilation holes",
+    "aglet | aglets | lace locks | lace lock | dubrae | dubraes | lace tips | lace keeper | lace loop | ghillie loop | d ring | d rings | lace jewel | lace jewels | eyestay | eyelet | eyelets | speed laces",
+    "midsole | outsole | insole | sockliner | footbed | strobel | shank | carbon plate | plate | tpu shank | tpu clip | heel clip | torsion bar | torsion system | rocker | heel drop | drop",
+    "air unit | airbag | air bubble | bubble | visible air | zoom unit | gel pod | shox column | pod | pods",
+    "upper | lining | inner lining | bootie | inner bootie | gusset | gusseted tongue | tongue tag | tongue label | size tag | size label | hang tag | wings logo | jumpman | nike air logo | branding | gum sole | gum outsole | traction | traction pattern | tread | herringbone | herringbone traction | waffle sole | pivot point | star pattern | flex grooves | lugs | crash pad",
+    "elephant print | cage | shroud | strap | ankle strap | flywire | flyknit | zipper shroud | stitching | welt | glue line | paint | midsole paint | stars | pump"
+   ],
+   "basic": [
+    "lace | laces | shoelace | shoelaces",
+    "sole | bottom | rubber | rubber sole",
+    "tongue",
+    "toe | front | toe part",
+    "heel | back | heel part",
+    "logo | swoosh | three stripes | stripes | check",
+    "side | top | inside",
+    "hole | holes | lace holes",
+    "leather | suede | mesh | material | fabric",
+    "box | shoebox | tag | price tag",
+    "cushion | cushioning | foam | padding"
+   ],
+   "wrong": [
+    "windshield | spoiler | tailpipe | cup holder | hubcap",
+    "crust | filling | topping | sesame seeds",
+    "usb port | charging port | sim tray",
+    "collarbone | elbow | kneecap | appendix",
+    "handle | knob | drawer",
+    "zipper pocket | inseam",
+    "chimney | garage",
+    "beak",
+    "fish | dover sole | sole survivor",
+    "antenna",
+    "turn signal | horn | sunroof"
+   ],
+   "lines": {
+    "laces": "The strings. Okay.",
+    "aglet": "The purpose is sinister. Correct.",
+    "vamp": "You've resold before.",
+    "sunroof": "For your toes?",
+    "heel counter": "You check it on every pair. Same.",
+    "tongue": "Stick yours back in.",
+    "appendix": "You don't need it. You also don't need to be here.",
+    "foxing": "You know Vans. Really know them.",
+    "lace | shoelace | shoelaces": "Loop, swoop, pull."
+   },
+   "fact": {
+    "text": "An aglet is the small sheath on the end of a shoelace.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You clean that with a toothbrush.",
+     "You know the parts. You're one of us."
+    ],
+    "basic": [
+     "You learned that tying them."
+    ],
+    "unsure": [
+     "I just looked at my own shoe. Now I'm worried.",
+     "Is that a part or a stain?"
+    ]
+   }
+  },
+  {
+   "lead": "So what's in the rotation?",
+   "ask": "Name a specific sneaker model.",
+   "safe": [
+    "Air Max 97",
+    "New Balance 990",
+    "Reebok Question"
+   ],
+   "niche": [
+    "air max 97 | 97 | 97s | air max 95 | 95 | 95s | air max 98 | air max 180 | air max 93 | air max light | air max plus | tn | tns | tuned | air max bw | air max classic bw | air max 1 | air max 90 | 90s | air max 270 | air max 720 | vapormax | air max 2090 | air max dn | air max day",
+    "jordan 3 | jordan 4 | jordan 5 | jordan 6 | jordan 7 | jordan 8 | jordan 9 | jordan 10 | jordan 12 | jordan 13 | jordan 14 | jordan 2 | air jordan 3 | air jordan 4 | air jordan 5 | air jordan 6 | air jordan 12 | air jordan 13 | jordan spizike | jordan 1 low | jordan 1 mid | aj3 | aj4 | aj5 | jordan 40",
+    "foamposite | foamposites | foams | air foamposite one | penny | penny 1 | penny 2 | air penny | uptempo | air more uptempo | more uptempo | lebron | lebron 8 | lebron 20 | kobe | kobe 6 | kobe 5 | kobe 4 | kobe 8 | kobe 9 | kobes | kd | kd 4 | kyrie | kyrie 4 | ja 1 | book 1 | sabrina | sabrina 1 | sabrina 2 | a one | gt cut | hyperdunk | flightposite | air flight | huarache | air huarache | flight 89 | air raid | air trainer | air trainer 1 | barkley | air force max | bo jackson | zoom rookie | air zoom generation",
+    "cortez | nike cortez | waffle | waffle trainer | waffle racer | blazer | blazers | daybreak | tailwind | pegasus | vaporfly | alphafly | vomero | vomero 5 | p 6000 | shox | shox r4 | shox tl | presto | air presto | free run | flyknit racer | flyknit trainer | roshe | roshe run | air rift | rift | spiridon | air zoom spiridon | kukini | mars yard | killshot | killshot 2 | dunk low | dunk high | sb dunk | dunk sb | mind 001 | field general | moon shoe | total 90 | acg mowabb | mowabb | air yeezy | red october | hyperadapt | air mag | mag | moon racer | astrograbber | initiator | zoom vomero",
+    "990 | 990v3 | 990v4 | 990v5 | 990v6 | new balance 990 | 991 | 992 | 993 | new balance 992 | new balance 993 | 998 | 997 | 997h | 999 | 1300 | 1500 | 2002r | new balance 2002r | 1906r | 1906 | 9060 | new balance 9060 | 550 | new balance 550 | 574 | new balance 574 | 327 | 650 | 740 | 860 | 860v2 | 1000 | 530 | new balance 530 | 1080 | 610 | 580 | m1500 | numeric 440 | two wxy | hesi | kawhi | 204l",
+    "question | reebok question | answer | answer iv | answer 4 | club c | reebok club c | classic leather | reebok classic | pump | reebok pump | insta pump fury | instapump | pump fury | shaq attaq | workout plus | freestyle | bb 4000 | ventilator | omni lite | premier road",
+    "samba og | gazelle | gazelles | spezial | handball spezial | campus | campus 00s | forum | forum low | forum high | sl 72 | tobacco | superstar pro | shell toe | zx 8000 | zx flux | zx 750 | eqt | nmd | ultra boost | futurecraft | micropacer | top ten | crazy 8 | crazy 1 | t mac | t mac 1 | harden | dame | ae 1 | anthony edwards 1 | adizero | adizero evo | adios | adios pro | country | taekwondo | tokyo | japan | bermuda | hamburg | london | marathon tr | pro model | top sala | predator | copa | yeezy boost 350 | yeezy 350 | 350 | 350 v2 | yeezy 700 | 700 | wave runner | yeezy 750 | yeezy 500 | yeezy slide | foam runner | foam rnnr | response cl | ozweego | torsion",
+    "gel lyte iii | gel lyte 3 | gel lyte | gel lyte v | gel kayano | gel kayano 14 | kayano | kayano 14 | gel nimbus | nimbus | gel 1130 | 1130 | gel nyc | gt 2160 | 2160 | gt 2000 | metaspeed | novablast | gel quantum | gel venture | mexico 66 | onitsuka mexico 66 | tiger corsair",
+    "suede | puma suede | clyde | puma clyde | speedcat | palermo | rs x | disc blaze | trinomic | blaze of glory | mb 01 | lamelo | r698 | mostro | avanti | roma | king",
+    "chuck 70 | chuck 70s | chuck taylor | one star | weapon | converse weapon | run star hike | run star | jack purcell | pro leather | fastbreak",
+    "old skool | old skools | sk8 hi | era | authentic | slip on | half cab | knu skool | ultrarange | lx vault",
+    "xt 6 | xt 4 | speedcross | acs pro | s lab | xt wings | xa pro | xa pro 3d",
+    "bondi | clifton | mach | mafate | speedgoat | cloudmonster | cloud 5 | cloudnova | cloudtilt | endorphin | endorphin speed | jazz | jazz original | grid azura | shadow | shadow 6000 | shadow 5000 | grid | kinvara | triumph | progrid omni 9 | progrid triumph 4 | wave rider | wave rider 10 | wave prophecy | ghost | beast | adrenaline",
+    "achilles | achilles low | triple s | speed trainer | track | 3xl | ramones | geobasket | tabi sneaker | replica | gat | stan smith mid | fila disruptor | disruptor | grant hill | grant hill 2 | fila mb | ewing 33 hi | ewing 33 | catapult | bapesta"
+   ],
+   "basic": [
+    "air force 1 | air force one | air force ones | af1 | air forces | forces",
+    "jordan 1 | jordan 1s | air jordan 1 | ones | chicago 1s",
+    "jordan 11 | air jordan 11 | jordan 11s | jordans | retro | jordan",
+    "air max | air maxes",
+    "dunk | dunks | nike dunk | panda | panda dunks | pandas",
+    "samba | sambas | adidas samba",
+    "stan smith | stan smiths",
+    "superstar | superstars | adidas superstar | shell toes",
+    "yeezy | yeezys | yeezy boost",
+    "chuck taylors | converse | chuck taylor all star | all star | all stars | high tops",
+    "vans | checkerboard vans | slip ons",
+    "monarch | air monarch | air monarchs | monarchs",
+    "running shoes | tennis shoes | basketball shoes",
+    "crocs",
+    "balenciagas",
+    "nikes | adidas | new balances | reeboks | pumas"
+   ],
+   "wrong": [
+    "model t | model 3 | model s | model y | f 150 | corvette | camry | civic",
+    "iphone | iphone 15 | galaxy s24",
+    "stiletto | oxford | loafer | loafers | cowboy boots",
+    "supermodel | kate moss | tyra banks",
+    "air fryer | air bud | air conditioner | air jordan peele",
+    "windows 95 | windows 98 | 747",
+    "ps5",
+    "moon boots",
+    "roller skates | ice skates",
+    "uno",
+    "cinderella slipper | glass slipper",
+    "heinz 57"
+   ],
+   "lines": {
+    "air force 1": "Everyone's roommate, freshman year.",
+    "air bud": "Ain't no rule. There IS a rule.",
+    "air monarch": "The official shoe of grilling. Honest.",
+    "model t": "Any color you like. As long as it's no.",
+    "red october": "You had to be there. You weren't. But you knew.",
+    "air mag": "Great Scott.",
+    "panda": "The bus stop called. It's full of them.",
+    "new balance 990": "Worn by supermodels in London and dads in Ohio.",
+    "bapesta": "Two thousand and SIX. Yes.",
+    "chuck taylors": "Flat as a plate. Forever cool.",
+    "glass slipper": "Limited release. One pair. Lost one."
+   },
+   "fact": {
+    "text": "Nike's Air Force 1 was designed by Bruce Kilgore and released in 1982.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You said the number. People who say the number scare me.",
+     "You've got those on ice."
+    ],
+    "basic": [
+     "Half of this party walked in wearing those."
+    ],
+    "unsure": [
+     "Are those shoes or a printer?",
+     "What box do they come in? What COLOR box?"
+    ]
+   }
+  },
+  {
+   "lead": "Now, whose name is on the box?",
+   "ask": "Name a famous sneaker athlete, designer or collaborator.",
+   "safe": [
+    "Tinker Hatfield",
+    "Salehe Bembury",
+    "A Ma Maniére"
+   ],
+   "niche": [
+    "tinker hatfield | hatfield",
+    "salehe bembury | bembury",
+    "a ma maniere",
+    "sean wotherspoon | wotherspoon",
+    "union | union la | union los angeles",
+    "undefeated | undftd",
+    "atmos",
+    "concepts | cncpts",
+    "kith | ronnie fieg",
+    "bodega",
+    "patta",
+    "parra",
+    "aime leon dore | ald | teddy santis",
+    "joe freshgoods | jfg",
+    "jjjjound | j jjjjound | jound",
+    "stussy",
+    "supreme | palace",
+    "fragment | fragment design | hiroshi fujiwara",
+    "sacai | chitose abe",
+    "comme des garcons | cdg",
+    "jacquemus",
+    "martine rose",
+    "ambush | yoon ahn",
+    "a cold wall | samuel ross",
+    "feature | social status | james whitner",
+    "slam jam",
+    "size | jd",
+    "solebox | sneakersnstuff | sns | end | end clothing | overkill | afew | hanon | footpatrol | 24 kilates | limited edition | extra butter | packer | packer shoes | ubiq | invincible | clot | edison chen | livestock | haven | bait | shoe gallery",
+    "jeff staple | staple | staple pigeon",
+    "eric avar | bruce kilgore | kilgore | steven smith | peter moore | mark smith | wilson smith | sergio lozano | marc dolce | dwayne edwards | jason mayden | nic galway | jacques chassaing | steve van doren | paul litchfield | christian tresser | bill bowerman | dr m | frank rudy | ian callum | james arizumi | sandy bodecker | chris severn | kihachiro onitsuka | charles perry",
+    "tom sachs | kaws | futura | futura 2000 | daniel arsham | arsham | takashi murakami | murakami | jun takahashi | undercover | cactus plant flea market | cpfm | john geiger | the shoe surgeon | mache | don c | just don | nigel sylvester | j balvin | bad bunny | billie eilish | drake | nocta | action bronson | joe la puma | dj khaled | eminem | wale | jay z | 50 cent | nelly | pusha t | pharrell | pharrell williams | tyler the creator | beyonce | ivy park | rihanna | fenty | wales bonner | grace wales bonner | jerry lorenzo | fear of god | jeremy scott | raf simons | rick owens | yohji yamamoto | stella mccartney | kid cudi | central cee | skepta | yg | kendrick | kendrick lamar | asap rocky | a$ap rocky | asap nast | tyga | big sean | missy elliott",
+    "penny hardaway | penny | scottie pippen | pippen | charles barkley | barkley | david robinson | dennis rodman | rodman | gary payton | jason kidd | allen iverson | iverson | grant hill | patrick ewing | ewing | shawn kemp | kemp | dee brown | dominique wilkins | stephon marbury | marbury | tracy mcgrady | t mac | vince carter | kevin garnett | tim duncan | dwyane wade | wade | carmelo anthony | melo | chris paul | derrick rose | james harden | harden | damian lillard | lillard | kyrie irving | kyrie | paul george | luka doncic | luka | jayson tatum | tatum | zion williamson | zion | ja morant | ja | devin booker | booker | anthony edwards | ant | lamelo ball | lamelo | trae young | donovan mitchell | giannis | giannis antetokounmpo | kawhi leonard | kawhi | nikola jokic | jokic | shai gilgeous alexander | sga | sabrina ionescu | sabrina | a'ja wilson | breanna stewart | candace parker | sheryl swoopes | swoopes | caitlin clark | elena delle donne | lisa leslie | diana taurasi",
+    "bo jackson | deion sanders | deion | ken griffey jr | ken griffey | griffey | andre agassi | agassi | john mcenroe | mcenroe | serena williams | serena | roger federer | federer | rafael nadal | stan smith | walt frazier | clyde frazier | chuck taylor | jack purcell | steve prefontaine | prefontaine | eliud kipchoge | kipchoge | moses malone",
+    "tony hawk | paul rodriguez | p rod | eric koston | koston | stefan janoski | janoski | nyjah huston | ishod wair | ishod | tyshawn jones | steve caballero | caballero | danny supa | reese forbes | gino iannucci | gino | omar salazar | lance mountain"
+   ],
+   "basic": [
+    "michael jordan | mj | jordan",
+    "kanye | kanye west | ye",
+    "travis scott | travis | cactus jack",
+    "virgil abloh | virgil | off white",
+    "lebron | lebron james",
+    "kobe | kobe bryant",
+    "kevin durant | kd",
+    "steph curry | stephen curry | curry",
+    "shaq | shaquille oneal",
+    "phil knight | nike | adidas | adi dassler",
+    "lil nas x",
+    "gucci | louis vuitton | dior | balenciaga | prada | tiffany | tiffany and co"
+   ],
+   "wrong": [
+    "michael scott | dwight schrute",
+    "cinderella | the old woman who lived in a shoe | puss in boots",
+    "thomas edison | albert einstein | abraham lincoln",
+    "tim cook | steve jobs | elon musk | jeff bezos",
+    "dr scholl | dr scholls",
+    "bob ross",
+    "carrie bradshaw",
+    "jordan belfort | jordan peele | jordan peterson",
+    "al bundy"
+   ],
+   "lines": {
+    "travis scott | cactus jack": "Backwards. We get it.",
+    "al bundy": "He SOLD them. He hated them.",
+    "cinderella": "Limited release. One size. Fair, but no.",
+    "tinker hatfield": "The architect. Literally.",
+    "michael jordan": "I think I've heard of him.",
+    "jordan peele": "Great director. Wrong party. That was day two.",
+    "dr scholl": "Comfort, though. Real comfort.",
+    "salehe bembury": "Fingerprints on everything. Correct.",
+    "stephon marbury": "Fifteen dollars. The people's champ.",
+    "kanye | ye": "I'm going to look over there for a minute.",
+    "bob ross": "Happy little soles."
+   },
+   "fact": {
+    "text": "Tinker Hatfield trained as an architect before designing the Air Max 1 and the Air Jordan 3.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "They sold out in the time it took you to say that.",
+     "You've refreshed a page for that name."
+    ],
+    "basic": [
+     "They've got a billboard and a building."
+    ],
+    "unsure": [
+     "Did they design a shoe or just wear one?",
+     "I'd need to see their feet."
+    ]
+   }
+  },
+  {
+   "lead": "Last one. You'll know it when you see it.",
+   "ask": "Name a famous sneaker colorway or nickname.",
+   "safe": [
+    "Shattered Backboard",
+    "Space Jam",
+    "Cement"
+   ],
+   "niche": [
+    "shattered backboard | sbb",
+    "space jam | space jams | concord | concords | cool grey | cool greys | wolf grey | wolf gray | cherry | jubilee | playoff | playoffs | flu game | flu games | taxi | gamma | gamma blue | legend blue | columbia | midnight navy | gratitude | win like 96 | win like 82",
+    "black cement | white cement | cement | fire red | true blue | infrared | carmine | military blue | military black | thunder | lightning | oreo | white oreo | cactus jack | toro bravo | red thunder | pure money | motorsport | bordeaux | hare | raptor | raptors | french blue | aqua | bugs bunny | grape | metallic | metallic silver | olympic | tokyo | dmp | varsity maize | he got game | bin 23 | sail | university blue | unc | powder blue | obsidian | pine green | court purple | royal | royal toe | black toe | shadow | banned | lost and found | reimagined | storm blue | homage to home | top 3 | rookie of the year | roty | gold toe | patent bred | turbo green | dark mocha | mocha | reverse mocha | black phantom | olive | fragment | a ma maniere | not for resale | tie dye | pinnacle",
+    "neon | volt | atmos | elephant | safari | animal pack | viotech | bacon | curry | parra | masterpiece | patta | silver bullet | silver bullets | gold bullet | sunset | hyper blue | voltage purple | undefeated | infrared 90 | homegrown | warhawk | big bubble | 80s bubble | city pack",
+    "pigeon | pigeons | what the | what the dunk | tiffany | heineken | supreme | paris | london | raygun | raygums | purple lobster | blue lobster | lobster | red lobster | orange lobster | yellow lobster | chunky dunky | stussy | cherry stussy | de la soul | de la | mf doom | doom | skunk | unlucky | send help | jedi | buck | avenger | hulk | jason | freddy krueger | freddy | bic | loon | reese forbes | diamond | wheat | flash | cheech and chong | cheech | homer | marge | ms pacman | sea crystal | forbes | strangelove | grateful dead | yellow bear | green bear | night of mischief | travis scott dunk | civilist | carhartt | ben and jerrys | syracuse | kentucky | michigan | brazil | be true to your school | goldenrod | wu tang | wu tang dunk | varsity green",
+    "zebra | beluga | turtle dove | pirate black | cream | cream white | triple white | butter | blue tint | frozen yellow | semi frozen yellow | static | moonrock | oxford tan | earth | cinder | bone | black red | core black red | salt | blush | utility black | mauve | inertia | analog | vanta | red october | solar red | platinum | net | zen grey | blink",
+    "galaxy | galaxies | royal foams | pewter | copper | paranorman | weatherman | doernbecher | eggplant | dr doom | usa | big bang | area 72 | big nose | grinch | reverse grinch | mambacita | protro | all star | draft day | bruce lee | chaos | prelude | joker | lakers | south beach | christmas | mvp | pre heat | miami nights | freegums | entourage | gucci | stewie griffin | stewie | akron | ohio state | fruity pebbles | cork | champagne | liverpool | watch the throne | nerf | aunt pearl",
+    "tiger camo | duck camo | safari pack | mars yard | overkill | consortium | cdg | sean wotherspoon | wotherspoon | vote forward | salmon toe | leatherback | volcano | cove | night owl | jfg | protection pack | rain cloud | sea salt | phantom | refined future | aime leon dore | teddy santis | grey day | made in usa | slime green | blue lagoon"
+   ],
+   "basic": [
+    "bred | breds | chicago | chicagos",
+    "panda | pandas",
+    "white | all white | triple white air force | white on white | white af1",
+    "black | all black | triple black | triple blacks | black air force | black air forces",
+    "red | blue | green | pink | red and black | black and white | black and red | grey | gray",
+    "gold | silver | orange | purple | navy",
+    "retro | og | original | vintage",
+    "limited edition | limited | special edition | exclusive",
+    "checkerboard | slime",
+    "tan | beige | gum",
+    "neon green"
+   ],
+   "wrong": [
+    "plaid pajamas",
+    "the refrigerator | the great one | air bud",
+    "left | right | size 10 | size 11",
+    "kevin | steve | bob",
+    "minivan"
+   ],
+   "lines": {
+    "panda": "They're outside right now. All of them.",
+    "black air force": "I'm giving you my wallet.",
+    "shattered backboard": "Orange. Tumbled. A moment.",
+    "kevin": "You named your SHOES?",
+    "space jam": "Holiday season. Lines around the mall.",
+    "pigeon": "They called the police for that one. True story.",
+    "heineken": "Cease and desist never looked so good.",
+    "size 10": "That's a size. I'm a size out-of-patience.",
+    "what the": "It's everything at once. Like you. Fine.",
+    "bred": "Black and red. It's not about bread. I thought it was bread.",
+    "left": "And what's the other one called?"
+   },
+   "fact": {
+    "text": "The 2005 Nike SB \"Pigeon\" Dunk, by Jeff Staple, drew a crowd so large in New York that police were called.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You didn't even need the year.",
+     "That's a colorway with a waiting list."
+    ],
+    "basic": [
+     "That's a crayon."
+    ],
+    "unsure": [
+     "Is that a colorway or a candle?",
+     "I'd wear them. I'd have questions, but I'd wear them."
+    ]
+   }
+  }
+ ]
+}

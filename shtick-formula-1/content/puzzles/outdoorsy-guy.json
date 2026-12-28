@@ -1,0 +1,587 @@
+{
+ "id": "outdoorsy-guy",
+ "identity": "Outdoorsy Guy",
+ "today": "an outdoorsy guy",
+ "host": {
+  "name": "Marcus",
+  "bio": "is wearing hiking boots to a dinner party"
+ },
+ "setup": "You clipped a carabiner to your bag and told everyone you \"just need to be outside.\" Unfortunately, Marcus slept in a tree last night.",
+ "reactions": {
+  "niche": [
+   "You've got a tan line from a backpack.",
+   "Leave no trace. Good answer.",
+   "You smell like campfire. In a good way.",
+   "That's off the trail map.",
+   "You filter your own water.",
+   "I'd follow you up a hill."
+  ],
+  "basic": [
+   "That's a parking-lot view.",
+   "You saw that from the visitor center.",
+   "That's on a hoodie at the airport.",
+   "Glamper.",
+   "You bought the jacket for the city."
+  ],
+  "wrong": [
+   "Somebody call the rangers.",
+   "You're lost. Officially.",
+   "I'm giving your tent to the raccoons.",
+   "The bear got you."
+  ],
+  "late": [
+   "The fire went out.",
+   "It's getting dark.",
+   "I've hiked out and back."
+  ]
+ },
+ "questions": [
+  {
+   "lead": "Oh, you're outdoorsy?",
+   "ask": "Name something you'd bring camping.",
+   "safe": [
+    "headlamp",
+    "bear canister",
+    "camp stove"
+   ],
+   "niche": [
+    "headlamp",
+    "bear canister | bear spray | bear bag | bear box",
+    "camp stove | jetboil | portable stove | stove | propane",
+    "water filter | life straw | iodine tablets | water purifier | purification tablets",
+    "sleeping pad | air mattress | sleeping mat | cot | pillow",
+    "tarp | rainfly | groundsheet | footprint",
+    "hammock",
+    "rope | paracord | bungee cords | carabiner | tent stakes | stakes | mallet",
+    "compass | map | gps | garmin",
+    "first aid kit | band aids | tweezers | moleskin | medicine",
+    "trekking poles | hiking poles | hiking boots | boots | wool socks | socks | rain jacket | raincoat | poncho | layers | jacket | fleece | hat | gloves | extra clothes | clothes | swimsuit | camp shoes",
+    "multi tool | swiss army knife | leatherman | knife | pocket knife | hatchet | axe | saw | shovel | trowel",
+    "duct tape | trash bags | ziploc bags",
+    "cooler | ice | canteen | thermos | mug | tin mug | cast iron skillet | skillet | mess kit | spork | pots | can opener | cooking pot | tin foil | foil",
+    "trail mix | gorp | granola bars | granola | jerky | beef jerky | beans | freeze dried meals | freeze dried food | coffee | bacon | whiskey | beer | s'mores ingredients",
+    "power bank | battery | batteries | radio | whistle | camera | binoculars | book | cards | deck of cards | guitar | fishing rod | fishing pole | kayak",
+    "backpack | dry bag | dog | friends",
+    "lawn chair | camp chair | folding chair | chair | table | string lights",
+    "tinder | kindling | firestarter | flint | flint and steel | ferro rod",
+    "baby wipes | wet wipes | hand sanitizer | toothbrush | soap | portable toilet"
+   ],
+   "basic": [
+    "tent",
+    "sleeping bag",
+    "flashlight | lantern",
+    "food | snacks",
+    "marshmallows | smores | hot dogs | graham crackers | chocolate",
+    "bug spray | insect repellent",
+    "sunscreen",
+    "water | water bottle",
+    "matches | lighter",
+    "firewood | wood",
+    "toilet paper",
+    "blanket | blankets",
+    "phone"
+   ],
+   "wrong": [
+    "chandelier | grand piano | wedding cake",
+    "stilettos | high heels | ball gown",
+    "desktop computer | printer | filing cabinet",
+    "washing machine | dishwasher | bathtub",
+    "tax documents",
+    "bowling ball"
+   ],
+   "lines": {
+    "tent": "You practiced in the living room. There's a pole left over.",
+    "sleeping bag": "It'll never go back in that little sack. Never.",
+    "flashlight": "Under your chin? To tell a story? Good.",
+    "marshmallows": "You brought four bags and no water.",
+    "bug spray | insect repellent": "They think it's a sauce.",
+    "headlamp": "You looked at me, and now I'm blind.",
+    "phone": "There's no signal. That's the POINT.",
+    "guitar": "Oh no.",
+    "toilet paper": "Good. GOOD. Guard it with your life.",
+    "lantern": "Moth party.",
+    "high heels": "The mud's going to keep those.",
+    "hammock": "You fell out. The hammock saw.",
+    "bear spray": "It's not like bug spray. Do NOT put it on yourself.",
+    "whiskey": "For warmth. And for the story to get better.",
+    "grand piano": "Who's carrying that?",
+    "dog": "He's the only one having a perfect day."
+   },
+   "says": {
+    "niche": [
+     "That's hanging off your bag right now, jingling.",
+     "You know exactly how many ounces that weighs."
+    ],
+    "basic": [
+     "That's in every trunk in the campground."
+    ],
+    "unsure": [
+     "Who's carrying that? Not me.",
+     "Will that keep a bear out or invite him in?"
+    ]
+   },
+   "fact": {
+    "text": "Bear spray is sprayed at a charging bear. It isn't a repellent you put on yourself.",
+    "status": "needs review"
+   }
+  },
+  {
+   "lead": "Quiet. Did you hear that?",
+   "ask": "Name an animal you might see on a hike.",
+   "safe": [
+    "marmot",
+    "pine marten",
+    "pika"
+   ],
+   "niche": [
+    "marmot | yellow bellied marmot | groundhog | woodchuck",
+    "pine marten | marten | fisher | mink | weasel | ermine | stoat | otter | river otter | wolverine",
+    "pika",
+    "chipmunk | ground squirrel | prairie dog | gopher | vole | mouse | field mouse | mole | shrew | rat | hedgehog",
+    "badger | porcupine | skunk | opossum | possum | armadillo | beaver | muskrat | raccoon | racoon",
+    "moose | elk | caribou | mule deer | white tailed deer | bison | buffalo | bighorn sheep | mountain goat | goat | sheep | pronghorn | antelope | javelina | wild boar | boar | pig | feral hog",
+    "coyote | bobcat | lynx | mountain lion | cougar | puma | grizzly bear | grizzly | black bear | brown bear",
+    "eagle | bald eagle | golden eagle | hawk | red tailed hawk | falcon | osprey | owl | vulture | turkey vulture | buzzard | condor | raven | crow | woodpecker | blue jay | jay | robin | cardinal | chickadee | hummingbird | turkey | wild turkey | grouse | quail | heron | goose | geese | duck | ducks | loon | pheasant",
+    "rattlesnake | garter snake | copperhead | lizard | gecko | salamander | newt | frog | toad | turtle | tortoise | banana slug | slug | snail | gila monster",
+    "tick | ticks | mosquito | mosquitoes | spider | tarantula | scorpion | ant | ants | butterfly | butterflies | bee | bees | grasshopper | beetle | dragonfly | caterpillar | centipede | millipede | cicada | cricket | wasp | fly",
+    "cow | cows | cattle | horse | horses | wild horse | dog | cat | llama | bat | bats | monkey | kangaroo | trout | fish | elephant | wallaby | koala | iguana | alligator | crocodile"
+   ],
+   "basic": [
+    "bear | bears",
+    "deer",
+    "squirrel | squirrels",
+    "bird | birds",
+    "snake | snakes",
+    "rabbit | bunny | hare",
+    "fox | foxes",
+    "wolf | wolves",
+    "bug | bugs | insects",
+    "bigfoot | sasquatch"
+   ],
+   "wrong": [
+    "great white shark | octopus",
+    "unicorn | dragon",
+    "velociraptor | t rex | woolly mammoth | dodo",
+    "mickey mouse | yogi bear | smokey bear",
+    "clownfish",
+    "chicken nugget",
+    "werewolf"
+   ],
+   "lines": {
+    "bear": "Slowly. Back up. SLOWLY.",
+    "deer": "You whispered it. We all whisper it.",
+    "squirrel": "You flinched. It was a squirrel.",
+    "snake": "It was a stick.",
+    "bigfoot | sasquatch": "You got one photo, and it's of your thumb.",
+    "chipmunk": "He took a whole almond. Straight out of your hand.",
+    "moose": "Bigger than you think. No, bigger.",
+    "marmot | groundhog | woodchuck": "A chubby little guy sunbathing on a rock. My hero.",
+    "yogi bear": "He's after the basket. No.",
+    "skunk": "That's the end of that trip.",
+    "mosquito": "You didn't see one. You saw nine thousand.",
+    "raccoon": "He's got a mask and a plan.",
+    "tick": "Check your socks. Check them NOW.",
+    "mountain goat": "Standing on nothing. Judging you.",
+    "turkey": "You forget they're enormous.",
+    "dog": "Everybody stops. \"Can I pet him?\" Best part of the hike."
+   },
+   "says": {
+    "niche": [
+     "You froze, held up a fist and mouthed it at everyone.",
+     "You logged that in an app."
+    ],
+    "basic": [
+     "That's on the sign at the trailhead."
+    ],
+    "unsure": [
+     "Did it see you first?",
+     "Fur, feathers, or a hallucination? You need water."
+    ]
+   },
+   "fact": {
+    "text": "Marmots are large ground squirrels.",
+    "status": "needs review"
+   }
+  },
+  {
+   "lead": "Where do you go?",
+   "ask": "Name a national park.",
+   "safe": [
+    "Zion",
+    "Acadia",
+    "Banff"
+   ],
+   "niche": [
+    "zion",
+    "acadia",
+    "banff",
+    "arches",
+    "bryce canyon | bryce",
+    "canyonlands",
+    "capitol reef",
+    "glacier | glacier national park",
+    "grand teton | the tetons",
+    "olympic",
+    "mount rainier | rainier | mt rainier",
+    "north cascades",
+    "crater lake",
+    "redwood | redwoods",
+    "sequoia | kings canyon | sequoia and kings canyon",
+    "joshua tree",
+    "death valley",
+    "pinnacles",
+    "channel islands",
+    "lassen volcanic | lassen",
+    "denali",
+    "glacier bay",
+    "katmai",
+    "kenai fjords",
+    "wrangell st elias | gates of the arctic | kobuk valley | lake clark",
+    "great smoky mountains | smoky mountains | the smokies | great smokies",
+    "shenandoah",
+    "mammoth cave",
+    "new river gorge",
+    "congaree",
+    "biscayne",
+    "dry tortugas",
+    "cuyahoga valley | cuyahoga",
+    "indiana dunes",
+    "isle royale",
+    "voyageurs",
+    "badlands",
+    "wind cave",
+    "theodore roosevelt",
+    "rocky mountain | rocky mountain national park",
+    "great sand dunes",
+    "black canyon of the gunnison | black canyon",
+    "mesa verde",
+    "saguaro",
+    "petrified forest",
+    "carlsbad caverns",
+    "white sands",
+    "big bend",
+    "guadalupe mountains",
+    "great basin",
+    "hot springs",
+    "gateway arch",
+    "haleakala",
+    "hawaii volcanoes | volcanoes",
+    "virgin islands",
+    "american samoa",
+    "jasper",
+    "yoho",
+    "kootenay",
+    "pacific rim",
+    "gros morne",
+    "waterton lakes",
+    "bruce peninsula",
+    "algonquin",
+    "serengeti",
+    "kruger",
+    "kilimanjaro",
+    "etosha",
+    "bwindi",
+    "volcanoes rwanda | masai mara",
+    "torres del paine",
+    "galapagos",
+    "iguazu | iguacu",
+    "manu",
+    "corcovado",
+    "manuel antonio",
+    "tikal",
+    "fiordland",
+    "tongariro | tongariro alpine crossing",
+    "abel tasman",
+    "mount cook | aoraki",
+    "kakadu",
+    "uluru",
+    "great barrier reef",
+    "daintree",
+    "komodo",
+    "sagarmatha",
+    "jim corbett",
+    "ranthambore",
+    "kaziranga",
+    "fuji hakone izu",
+    "plitvice lakes | plitvice",
+    "vatnajokull | thingvellir",
+    "lake district",
+    "peak district",
+    "snowdonia | eryri",
+    "cairngorms",
+    "dartmoor",
+    "brecon beacons | bannau brycheiniog",
+    "loch lomond",
+    "killarney",
+    "swiss national park",
+    "cinque terre",
+    "gran paradiso",
+    "picos de europa",
+    "teide",
+    "triglav",
+    "saxon switzerland",
+    "goreme",
+    "zhangjiajie",
+    "jiuzhaigou",
+    "khao yai",
+    "halong bay | phong nha",
+    "gunung mulu | kinabalu"
+   ],
+   "basic": [
+    "yellowstone",
+    "yosemite",
+    "grand canyon",
+    "everglades",
+    "jellystone"
+   ],
+   "wrong": [
+    "central park | jurassic park | south park | linkin park",
+    "disneyland | disney world | universal studios | six flags | busch gardens | dollywood",
+    "parking lot | trailer park | skate park | water park | dog park | ballpark",
+    "park avenue | park place",
+    "wrigley field | fenway park | citi field",
+    "rosa parks",
+    "parks and rec | parks and recreation",
+    "hyde park"
+   ],
+   "lines": {
+    "yellowstone": "Do NOT pet the fluffy cows.",
+    "yosemite": "You waited three hours in a car to see it. Worth it.",
+    "grand canyon": "You looked at it. You said \"wow.\" You got back in the car.",
+    "jurassic park": "The fences are a real problem there.",
+    "zion": "You did the one with the chains. Or you looked at it and had a sandwich.",
+    "arches": "They named it exactly right.",
+    "everglades": "On the boat with the giant fan?",
+    "joshua tree": "You were in a band for one weekend.",
+    "jellystone": "It's got a real bear problem. A TALKING one. Fine.",
+    "south park": "Different kind of ranger.",
+    "death valley": "You went in August. You're a lunatic.",
+    "glacier": "Go soon. I'm not kidding. Go soon.",
+    "banff": "The water looks fake. I checked. It's wet.",
+    "rosa parks": "An American hero. Not a place to pitch a tent.",
+    "acadia": "Sunrise and a lobster roll. That's a day.",
+    "great smoky mountains | the smokies | great smokies": "The most visited one. And you still thought you'd be alone."
+   },
+   "says": {
+    "niche": [
+     "You've got the stamp in the little book.",
+     "You were there before the parking filled up. Of course you were."
+    ],
+    "basic": [
+     "Everybody's got that magnet."
+    ],
+    "unsure": [
+     "Is there a gift shop? That's how I'll know.",
+     "I've got a map of all of them. I'm unfolding it. It won't refold."
+    ]
+   },
+   "fact": {
+    "text": "Yellowstone, created in 1872, is widely considered the world's first national park.",
+    "status": "needs review"
+   }
+  },
+  {
+   "lead": "Hand me that rope.",
+   "ask": "Name a knot.",
+   "safe": [
+    "bowline",
+    "clove hitch",
+    "sheet bend"
+   ],
+   "niche": [
+    "bowline | double bowline | running bowline",
+    "clove hitch",
+    "sheet bend | double sheet bend",
+    "figure eight | figure 8 | figure eight knot | figure eight follow through | figure of eight",
+    "taut line hitch | taut line",
+    "truckers hitch | trucker hitch | truckers knot",
+    "half hitch | two half hitches | half hitches",
+    "timber hitch",
+    "prusik | prussik | prusik knot",
+    "munter hitch | munter",
+    "alpine butterfly | butterfly knot | alpine butterfly knot",
+    "water knot",
+    "double fishermans | fishermans knot | double fishermans knot | fishermans",
+    "overhand | overhand knot",
+    "reef knot",
+    "granny | granny knot",
+    "surgeons knot | surgeon knot",
+    "monkeys fist | monkey fist",
+    "cleat hitch",
+    "anchor hitch | anchor bend",
+    "rolling hitch",
+    "girth hitch | cow hitch | larks head | larks foot",
+    "barrel knot",
+    "improved clinch | clinch knot | improved clinch knot | palomar | palomar knot | blood knot | uni knot | nail knot",
+    "constrictor | constrictor knot",
+    "stevedore | stevedore knot",
+    "carrick bend",
+    "zeppelin bend",
+    "square lashing | lashing",
+    "sheepshank",
+    "marlinspike hitch",
+    "thief knot",
+    "stopper knot",
+    "hunters bend",
+    "trefoil | trefoil knot",
+    "celtic knot",
+    "windsor | windsor knot | half windsor | full windsor | four in hand | double windsor | bow tie knot | pratt knot",
+    "french knot",
+    "macrame knot | macrame",
+    "turks head",
+    "hangmans knot",
+    "diamond hitch",
+    "ashley stopper",
+    "bunny ears | loop knot | surgeons loop | perfection loop | handcuff knot | diamond knot | cobra knot | cobra weave"
+   ],
+   "basic": [
+    "square knot",
+    "slip knot",
+    "shoelace knot | shoelace | shoelaces | shoe knot | tying your shoes | bow | bow tie",
+    "double knot",
+    "tie | a tie knot | necktie",
+    "noose",
+    "friendship bracelet",
+    "pretzel",
+    "boy scout knot"
+   ],
+   "wrong": [
+    "forget me knot | why knot | knock knock",
+    "don knotts | knotts berry farm",
+    "zip tie | velcro | duct tape | glue | staple",
+    "spaghetti | twizzler",
+    "handshake"
+   ],
+   "lines": {
+    "square knot": "Right over left, left over right, and then you hope.",
+    "bowline": "The rabbit comes out of the hole... you did it with your hands just now.",
+    "shoelace knot": "You learned it at five. You stopped there.",
+    "double knot": "For when life gets serious.",
+    "granny knot": "That's a square knot that gave up.",
+    "figure eight": "I'd let you hold my rope. That's a big deal.",
+    "zip tie": "That's quitting. Fast, strong quitting.",
+    "clove hitch": "You've tied a canoe to a car.",
+    "pretzel": "You're hungry, and it's fair.",
+    "don knotts": "The nervous deputy. No.",
+    "truckers hitch": "\"That's not going anywhere.\" You slapped it.",
+    "windsor knot": "For the bear's wedding? Fine. It's a knot.",
+    "taut line hitch": "You earned a badge for that. You still have the badge.",
+    "sheepshank": "Nobody's ever needed one. You learned it anyway.",
+    "friendship bracelet": "Technically nine hundred knots.",
+    "velcro": "That's a SOUND, not a knot.",
+    "slip knot": "The knot or the band? Either way, loud."
+   },
+   "says": {
+    "niche": [
+     "Your fingers just twitched.",
+     "You learned that from a man with a mustache and a whistle."
+    ],
+    "basic": [
+     "That's how my sneakers stay on."
+    ],
+    "unsure": [
+     "Would you hang off it? Would you hang ME off it?",
+     "Show me. Here's my shoelace. Take your time."
+    ]
+   },
+   "fact": {
+    "text": "The bowline makes a fixed loop that won't slip and is easy to untie.",
+    "status": "needs review"
+   }
+  },
+  {
+   "lead": "Last one. Lie down and look up.",
+   "ask": "Name a type of cloud, or a kind of weather you'd rather not camp in.",
+   "safe": [
+    "cumulonimbus",
+    "cirrus",
+    "graupel"
+   ],
+   "niche": [
+    "cumulonimbus",
+    "cirrus",
+    "graupel",
+    "cumulus",
+    "stratus",
+    "nimbus",
+    "nimbostratus",
+    "altocumulus",
+    "altostratus",
+    "cirrostratus",
+    "cirrocumulus",
+    "stratocumulus",
+    "lenticular | lenticular cloud",
+    "mammatus | mammatus clouds",
+    "wall cloud | shelf cloud | funnel cloud | anvil cloud | anvil | roll cloud",
+    "fog | mist | freezing fog",
+    "contrail | contrails",
+    "noctilucent | noctilucent clouds",
+    "mares tails | mackerel sky",
+    "thunderhead",
+    "pileus | arcus | asperitas | fallstreak hole | kelvin helmholtz | pyrocumulus | polar stratospheric",
+    "sleet | freezing rain | ice storm | hail | hailstorm | blizzard | whiteout | thundersnow | lake effect snow | snow squall | squall",
+    "derecho | microburst | downburst | haboob | dust storm | sandstorm | dust devil | waterspout",
+    "monsoon | flash flood | flood | flooding | drizzle | downpour | cloudburst | torrential rain",
+    "heat wave | drought | extreme heat | high humidity",
+    "wind | high wind | high winds | gale | windstorm | chinook | santa ana winds | noreaster | polar vortex | bomb cyclone | atmospheric river",
+    "frost | black ice | wind chill | cold front | cold snap | avalanche",
+    "typhoon | cyclone | tropical storm | supercell | firestorm | wildfire smoke | wildfire | tule fog"
+   ],
+   "basic": [
+    "rain | rainstorm | rainy | rain cloud",
+    "thunderstorm | thunder | lightning | storm | storm cloud",
+    "snow | snowstorm",
+    "tornado | hurricane",
+    "cold | hot | heat | freezing | humid | windy | cloudy | overcast",
+    "fluffy | puffy | white | gray | dark | dark clouds",
+    "sun"
+   ],
+   "wrong": [
+    "icloud | cloud storage | dropbox | google cloud | cloud 9 | cloud nine | word cloud",
+    "cotton candy",
+    "purple rain | november rain | singin in the rain",
+    "cloud strife | saint cloud",
+    "cloudy with a chance of meatballs | meatballs",
+    "disco inferno",
+    "pillow | shaving cream"
+   ],
+   "lines": {
+    "rain": "On the tent. All night. You thought it'd be cozy.",
+    "thunderstorm": "One Mississippi, two Mississippi, and you're holding a metal pole.",
+    "tornado": "I'd rather not, yes.",
+    "snow": "You said \"it's a dry cold\" and lost a toe.",
+    "cumulonimbus": "The big angry one. Pack up. Pack up NOW.",
+    "icloud": "It's full. It's always full.",
+    "cirrus": "Wispy. Pretty. Weather's changing tomorrow.",
+    "cloud nine": "Too crowded.",
+    "fluffy": "You're lying in the grass, and that one looks like a dog.",
+    "hail": "The sky's throwing gravel.",
+    "fog": "You can't see the view. You hiked six hours FOR the view.",
+    "graupel": "Snow that's trying to be hail. You know GRAUPEL.",
+    "haboob": "You were waiting years to say that.",
+    "lenticular": "It looks like a UFO! It's a CLOUD!",
+    "wind": "There goes the tent. Wave to the tent.",
+    "meatballs": "Delicious. Fictional.",
+    "cumulus": "The cartoon one. The good one.",
+    "purple rain": "That's a song. A great song. Not a forecast."
+   },
+   "says": {
+    "niche": [
+     "You licked a finger and held it up.",
+     "I'd cancel the trip and be proud of it."
+    ],
+    "basic": [
+     "You got that by looking up."
+    ],
+    "unsure": [
+     "Do I need a hat for that, or a basement?",
+     "I checked the sky. It shrugged."
+    ]
+   },
+   "fact": {
+    "text": "Cumulonimbus clouds are the ones that produce thunderstorms.",
+    "status": "needs review"
+   }
+  }
+ ]
+}

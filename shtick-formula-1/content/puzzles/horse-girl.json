@@ -1,0 +1,643 @@
+{
+ "id": "horse-girl",
+ "identity": "Horse Girl",
+ "today": "a horse girl",
+ "host": {
+  "name": "Marcus",
+  "bio": "brought his own riding helmet"
+ },
+ "setup": "You told everyone at this party you basically grew up in a barn. Unfortunately, Marcus actually did.",
+ "reactions": {
+  "niche": [
+   "Okay. You've definitely been stepped on.",
+   "Someone's done a barn chore.",
+   "Hm. You can hold my reins.",
+   "I can smell the hay on you. Compliment.",
+   "That's stable knowledge. I'm not sorry.",
+   "My horse would like you."
+  ],
+  "basic": [
+   "You learned that from a carousel.",
+   "That's a birthday party fact.",
+   "My niece has that on a lunchbox.",
+   "You've seen one through a car window.",
+   "That's pony ride knowledge."
+  ],
+  "wrong": [
+   "The horse is embarrassed for you.",
+   "Step away from the animal.",
+   "I'm telling the whole barn.",
+   "You're one of those people who honks at them."
+  ],
+  "late": [
+   "He's already around the track.",
+   "The horse answered before you did.",
+   "Whoa. Not like that."
+  ]
+ },
+ "questions": [
+  {
+   "lead": "Oh, you like horses?",
+   "ask": "Name a part of a horse's body.",
+   "safe": [
+    "withers",
+    "fetlock",
+    "hock"
+   ],
+   "niche": [
+    "withers | wither",
+    "fetlock | fetlocks",
+    "hock | hocks",
+    "pastern | pasterns",
+    "cannon | cannon bone",
+    "croup | rump",
+    "stifle",
+    "gaskin",
+    "frog",
+    "poll",
+    "crest",
+    "muzzle",
+    "barrel",
+    "flank | flanks",
+    "loin | loins",
+    "coronet | coronet band | coronary band",
+    "chestnut | ergot",
+    "dock",
+    "girth area | heart girth",
+    "point of shoulder | point of hip | point of hock | point of buttock",
+    "throatlatch",
+    "forelock",
+    "haunches | hindquarters | quarters | hind end",
+    "sole | bars | white line | hoof wall | laminae | lamina | bulb | heel bulbs",
+    "suspensory ligament | deep digital flexor tendon | ddft | superficial digital flexor tendon | check ligament | tendon",
+    "splint bone | splint | navicular bone | navicular | coffin bone | pedal bone | sesamoid | sesamoids",
+    "elbow | forearm | foreleg | foreleg knee",
+    "cheek | jowl | jaw | chin groove",
+    "topline | underline",
+    "sacroiliac",
+    "feathers | feathering",
+    "stomach | cecum | hindgut | colon",
+    "whorl",
+    "sheath | udder"
+   ],
+   "basic": [
+    "mane",
+    "tail",
+    "hoof | hooves | hoofs",
+    "leg | legs",
+    "head | face",
+    "back",
+    "ear | ears",
+    "nose | nostril | nostrils",
+    "eye | eyes",
+    "neck",
+    "knee | knees",
+    "shoulder | shoulders | chest",
+    "belly | butt | bum | hip | hips",
+    "teeth | mouth | tongue | lips",
+    "foot | feet",
+    "heart"
+   ],
+   "wrong": [
+    "wing | wings",
+    "horn",
+    "hump",
+    "beak",
+    "fin | fins",
+    "antlers",
+    "paw | paws",
+    "gills",
+    "wheel | wheels",
+    "stinger",
+    "shell"
+   ],
+   "lines": {
+    "tail": "The last bit. In every sense.",
+    "hoof": "The clip-clop part. Sure.",
+    "horn": "That's the other one. The magic one.",
+    "frog": "It sounds fake. It isn't. You passed.",
+    "butt": "It's called the croup, and it can hear you.",
+    "wings": "Sit. Down.",
+    "hump": "You've been riding something else.",
+    "mane": "The hair. You named the hair.",
+    "leg": "There are four. You had good odds.",
+    "ear": "They're listening.",
+    "nose": "Soft, though. The softest.",
+    "eye": "He sees through you.",
+    "knee": "Correct-ish. A vet just sighed.",
+    "belly": "Don't tickle it.",
+    "teeth": "You looked a gift one in the mouth.",
+    "foot": "It's a hoof, but he forgives you.",
+    "heart": "Aw. Okay. Aw.",
+    "neck": "Long. Good for hugging.",
+    "paw": "That's a dog. You've been sold a dog.",
+    "withers": "Ooh. That's where you measure.",
+    "fetlock": "Horse ankle! Horse ankle!",
+    "antlers": "You were in the woods, weren't you?"
+   },
+   "fact": {
+    "text": "Horses are measured at the withers, in hands; one hand is four inches.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You've brushed that part. Personally.",
+     "The horse just lifted it for you."
+    ],
+    "basic": [
+     "Even the merry-go-round has one of those."
+    ],
+    "unsure": [
+     "Which end is that? Just point.",
+     "My horse is checking whether he has one."
+    ]
+   }
+  },
+  {
+   "lead": "Okay, and what do you need to ride one?",
+   "ask": "Name something you'd put on a horse, or wear to ride one.",
+   "safe": [
+    "martingale",
+    "surcingle",
+    "breastplate"
+   ],
+   "niche": [
+    "martingale | standing martingale | running martingale",
+    "surcingle | roller",
+    "breastplate | breastcollar",
+    "girth | cinch | girth strap",
+    "snaffle | snaffle bit | eggbutt | loose ring | d ring | french link",
+    "pelham | kimblewick | gag bit | gag | curb bit | curb | weymouth | double bridle | bridoon | spade bit",
+    "hackamore | bosal | bitless bridle | mecate",
+    "noseband | cavesson | flash noseband | flash | figure eight | crank noseband",
+    "browband | crownpiece | cheekpiece | throatlatch | headstall",
+    "crupper",
+    "half pad | gel pad | saddle pad | saddle blanket | numnah | pad",
+    "polo wraps | polos | polo wrap | standing wraps",
+    "bell boots | brushing boots | splint boots | tendon boots | open front boots | horse boots",
+    "lunge line | lunging cavesson | longe line | lunge whip | side reins | draw reins | long lines",
+    "stirrup leathers | stirrup irons | irons | leathers | fenders",
+    "chaps | half chaps | gaiters",
+    "jodhpurs | jods | breeches | riding tights | full seats",
+    "paddock boots | field boots | tall boots | dress boots",
+    "spurs | spur straps",
+    "crop | riding crop | dressage whip | whip | bat",
+    "stock tie | show coat | hunt coat | hairnet",
+    "halter | lead rope | headcollar",
+    "fly mask | fly bonnet | ear bonnet | fly veil",
+    "tack trunk",
+    "latigo | billet | billet strap",
+    "pommel | cantle | saddle horn | tree",
+    "breeching | traces | collar | hames | harness",
+    "romal | romal reins | split reins",
+    "lariat | lasso | rope",
+    "treeless saddle | dressage saddle | jumping saddle | close contact saddle | western saddle | english saddle | barrel saddle | australian saddle",
+    "cooler | sheet | turnout blanket | turnout | rug | blanket",
+    "tie down",
+    "grackle",
+    "balaclava | quarter sheet",
+    "body protector | safety vest | air vest",
+    "cavaletti",
+    "leash | lead line",
+    "airbag vest | airbag"
+   ],
+   "basic": [
+    "saddle",
+    "reins | rein",
+    "bridle",
+    "stirrups | stirrup",
+    "helmet | riding helmet",
+    "boots | riding boots",
+    "bit",
+    "cowboy hat | cowboy boots | hat",
+    "gloves",
+    "horseshoe | horseshoes"
+   ],
+   "wrong": [
+    "seatbelt",
+    "steering wheel | handlebars",
+    "pedals | brakes",
+    "dog leash",
+    "skateboard | roller skates",
+    "ski poles | skis",
+    "cup holder",
+    "thumbtack | tic tac"
+   ],
+   "lines": {
+    "saddle": "Yes. The chair.",
+    "steering wheel": "I need you to stay away from my trailer.",
+    "brakes": "Honestly? I wish.",
+    "cup holder": "For the champagne?",
+    "martingale": "You said that without blinking.",
+    "thumbtack": "Not that kind of tack. Get out.",
+    "jodhpurs": "You even spelled it.",
+    "helmet": "Safety first. Personality later.",
+    "boots": "Muddy, I hope.",
+    "reins": "The steering part.",
+    "bridle": "You named the horse's hat.",
+    "stirrups": "For your feet. And your dignity.",
+    "cowboy hat": "For the photo.",
+    "gloves": "Fancy.",
+    "bit": "Just a bit. Ha.",
+    "horseshoe": "It's lucky you said that.",
+    "surcingle": "I didn't expect that word tonight.",
+    "girth": "You check it twice. You've fallen once.",
+    "seatbelt": "I wish.",
+    "ski poles": "You'd be so tall."
+   },
+   "fact": {
+    "text": "A martingale is tack that limits how high a horse can raise its head.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You've cleaned that with a tiny sponge.",
+     "You own three and one's for show."
+    ],
+    "basic": [
+     "That comes with the cowboy costume."
+    ],
+    "unsure": [
+     "Does the horse KNOW you're putting that on him?",
+     "That's not in my trunk. I have a very big trunk."
+    ]
+   }
+  },
+  {
+   "lead": "So what did your first one look like?",
+   "ask": "Name a horse coat color or pattern.",
+   "safe": [
+    "buckskin",
+    "dapple gray",
+    "grullo"
+   ],
+   "niche": [
+    "buckskin",
+    "dapple gray | dapple grey | dapple | dappled | dappled gray",
+    "grullo | grulla",
+    "dun | red dun | bay dun | blue dun",
+    "roan | blue roan | red roan | strawberry roan | bay roan",
+    "cremello",
+    "perlino",
+    "smoky black | smoky cream",
+    "liver chestnut | flaxen chestnut | flaxen | sorrel",
+    "champagne | gold champagne | amber champagne | classic champagne",
+    "silver dapple | silver",
+    "tobiano",
+    "overo | frame overo | sabino | splash white | splashed white | tovero",
+    "leopard | leopard appaloosa | leopard spotted | blanket | snowflake | varnish roan | few spot",
+    "skewbald",
+    "piebald",
+    "blood bay | dark bay | bright bay | seal brown | seal bay",
+    "flea bitten gray | flea bitten grey | flea bitten",
+    "steel gray | steel grey",
+    "rabicano",
+    "brindle",
+    "medicine hat",
+    "pearl",
+    "mushroom",
+    "isabella | isabelline",
+    "albino white | dominant white"
+   ],
+   "basic": [
+    "brown | dark brown | light brown",
+    "black",
+    "white",
+    "gray | grey",
+    "chestnut",
+    "bay",
+    "palomino",
+    "pinto | paint",
+    "spotted | spots | appaloosa",
+    "tan | beige | cream | blonde | blond | gold | golden",
+    "black and white | brown and white",
+    "red"
+   ],
+   "wrong": [
+    "pink",
+    "purple",
+    "green",
+    "neon | neon green",
+    "rainbow",
+    "plaid",
+    "tie dye",
+    "teal | turquoise"
+   ],
+   "lines": {
+    "brown": "It's called BAY. Or chestnut. Pick a fight.",
+    "pink": "That was a balloon.",
+    "white": "It's called gray. I know. I KNOW.",
+    "grullo": "You rolled it too. Show-off.",
+    "flea bitten gray": "Rude name. Correct answer.",
+    "rainbow": "That's a sticker.",
+    "palomino": "Barbie's horse. Sure.",
+    "black": "Like the one from the book.",
+    "chestnut": "Reddish. Moody. You've met one.",
+    "bay": "Brown with black trim. Very tasteful.",
+    "spotted": "Like a dog in a movie.",
+    "gray | grey": "You'd be amazed how many fights start this way.",
+    "black and white": "You're describing a cow.",
+    "pinto": "Also a bean. Also a car.",
+    "tan": "You're at the paint store.",
+    "purple": "That was a carousel.",
+    "green": "He needs a doctor.",
+    "plaid": "He's wearing a blanket.",
+    "buckskin": "Golden, black mane, main character.",
+    "roan": "You used the real word. I'm emotional.",
+    "tie dye": "That was a festival."
+   },
+   "fact": {
+    "text": "Most horses that look white are genetically gray and were born with dark coats.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You just described one specific horse, didn't you?",
+     "That's a color AND a name."
+    ],
+    "basic": [
+     "That's how kids describe them."
+    ],
+    "unsure": [
+     "Is that a horse or a paint sample?",
+     "I'd have to see that in sunlight."
+    ]
+   }
+  },
+  {
+   "lead": "Cute. But what was it?",
+   "ask": "Name a horse breed.",
+   "safe": [
+    "Friesian",
+    "Akhal-Teke",
+    "Haflinger"
+   ],
+   "niche": [
+    "friesian",
+    "akhal teke",
+    "haflinger",
+    "lipizzaner | lipizzan",
+    "andalusian | pre | pura raza espanola",
+    "lusitano",
+    "hanoverian",
+    "oldenburg",
+    "trakehner",
+    "holsteiner",
+    "dutch warmblood | kwpn | warmblood",
+    "selle francais",
+    "percheron",
+    "belgian | belgian draft | brabant",
+    "shire",
+    "suffolk punch | suffolk",
+    "icelandic | icelandic horse",
+    "norwegian fjord | fjord | fjord horse",
+    "gypsy vanner | gypsy cob | vanner | irish cob",
+    "tennessee walker | tennessee walking horse",
+    "missouri fox trotter | fox trotter",
+    "morgan",
+    "standardbred",
+    "saddlebred | american saddlebred",
+    "paso fino",
+    "peruvian paso",
+    "connemara",
+    "welsh | welsh cob | welsh pony",
+    "new forest pony | new forest",
+    "exmoor | exmoor pony",
+    "dartmoor | dartmoor pony",
+    "highland pony | highland",
+    "fell pony | fell | dales pony | dales",
+    "hackney",
+    "cleveland bay",
+    "irish draught | irish sport horse",
+    "marwari",
+    "kathiawari",
+    "przewalskis horse | przewalski",
+    "falabella",
+    "pony of the americas | poa",
+    "rocky mountain horse",
+    "criollo",
+    "mangalarga marchador",
+    "camargue",
+    "knabstrupper",
+    "noriker",
+    "ardennes | ardennais",
+    "boulonnais",
+    "breton",
+    "orlov trotter | orlov",
+    "caspian",
+    "barb",
+    "brumby | australian stock horse",
+    "waler",
+    "chincoteague | chincoteague pony | assateague",
+    "nokota",
+    "curly | bashkir curly",
+    "american cream draft",
+    "konik",
+    "haflinger pony",
+    "swedish warmblood",
+    "westphalian | westfalen",
+    "danish warmblood",
+    "anglo arabian | anglo arab",
+    "cob",
+    "connemara pony",
+    "murgese",
+    "maremmano",
+    "kentucky mountain saddle horse",
+    "spotted saddle horse",
+    "azteca",
+    "gotland | gotland pony"
+   ],
+   "basic": [
+    "arabian | arab",
+    "thoroughbred",
+    "quarter horse | american quarter horse",
+    "mustang",
+    "clydesdale",
+    "shetland | shetland pony",
+    "appaloosa",
+    "paint | paint horse | american paint horse | pinto",
+    "palomino",
+    "miniature horse | mini | mini horse",
+    "pony",
+    "racehorse",
+    "wild horse",
+    "draft horse | draft"
+   ],
+   "wrong": [
+    "unicorn",
+    "pegasus",
+    "zebra",
+    "donkey | mule",
+    "seahorse",
+    "my little pony",
+    "horsefly",
+    "golden retriever | labrador | poodle",
+    "ford mustang | ford",
+    "cow",
+    "camel",
+    "bojack horseman | bojack",
+    "clydesdale beer | budweiser"
+   ],
+   "lines": {
+    "unicorn": "I also believed. Until I was nine.",
+    "zebra": "That's a horse in pajamas. No.",
+    "clydesdale": "You know it from a beer ad.",
+    "akhal teke": "The shiny one! You ARE a horse girl.",
+    "palomino": "That's a color, but you said it with confidence.",
+    "mustang": "The horse, right? RIGHT?",
+    "falabella": "Tiny. Perfect. Dangerous.",
+    "arabian": "You read the series. All twenty books.",
+    "thoroughbred": "You wore a big hat about it.",
+    "quarter horse": "Is that all you've got? A quarter?",
+    "shetland": "Small. Round. Furious.",
+    "miniature horse | mini": "You want it in the house.",
+    "pony": "That's a size and an attitude.",
+    "racehorse": "That's a job.",
+    "appaloosa": "Freckles!",
+    "draft horse": "Built like a fridge. Good.",
+    "pegasus": "Did he FLY to the party?",
+    "donkey": "He's standing right behind you.",
+    "seahorse": "Smaller. Wetter.",
+    "golden retriever": "Good boy. Wrong animal.",
+    "friesian": "Romance novel cover. You own that novel."
+   },
+   "fact": {
+    "text": "Przewalski's horse is widely considered the last wild horse subspecies that was never domesticated.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You had a plastic one. You named it.",
+     "That one's got better hair than both of us."
+    ],
+    "basic": [
+     "That's the one on the calendar."
+    ],
+    "unsure": [
+     "Is that a horse or a small European car?",
+     "I've never seen that name on a stall door."
+    ]
+   }
+  },
+  {
+   "lead": "Okay, barn legend. Last one.",
+   "ask": "Name something a horse does that a rider wouldn't want.",
+   "safe": [
+    "spook",
+    "refuse a jump",
+    "roll in the mud"
+   ],
+   "niche": [
+    "spook | spooking | spook at a plastic bag | get spooked | spooks | shy | shying",
+    "refuse a jump | refuse | refusal | refusing | run out | running out | dirty stop | stop at the fence | stopping at a jump",
+    "wrong lead | pick up the wrong lead | cross canter | cross cantering | cross firing | disunited canter | swap leads",
+    "rear | rearing | rear up | stand on its back legs",
+    "bolt | bolting | take off | run away with you | runaway | running away",
+    "crow hop | crow hopping | bronc",
+    "roll | rolling | lie down and roll | roll with the saddle on | roll in the mud | rolling in mud",
+    "refuse to load | wont load | not loading in the trailer | wont get in the trailer",
+    "crib | cribbing | wind sucking",
+    "weave | weaving | stall walking | pawing | paw the ground",
+    "nap | napping | balk | balking | plant its feet | planting",
+    "barn sour | herd bound | buddy sour | run back to the barn | rush home",
+    "colic | colicking",
+    "go lame | lame | limping | come up lame",
+    "throw a shoe | lose a shoe | throwing a shoe | pull a shoe",
+    "grab the bit | take the bit | get its tongue over the bit | tongue over the bit | lean on the bit | hang on the bit",
+    "toss its head | head toss | head tossing | throw its head | head shaking",
+    "pin its ears | pinned ears | ears back | ears pinned",
+    "swish its tail | tail swishing",
+    "root | rooting | yank the reins | pull the reins | snatch the reins",
+    "eat grass | eating grass | stop for grass | snack | graze | grazing | stop to eat | eats grass | eats",
+    "puff up | hold its breath for the girth | bloat | puff out its belly | hold its breath",
+    "cow kick | strike | striking | kick out",
+    "nip | nipping | girthy | cinchy",
+    "step on your foot | stand on your foot | step on you",
+    "rub you off | rub against the fence | scrape you on a tree | rubbing on trees",
+    "drop a shoulder | drop its shoulder | duck out | spin | spinning | wheel around",
+    "trip | stumble | stumbling | tripping | forge | forging | overreach | interfering",
+    "rush | rushing | rush the fence | rush fences | get quick | jig | jigging",
+    "knock a rail | drop a rail | knock down a rail | pull a rail | hit a pole | rub a rail | chip in | chipping",
+    "break gait | break into a trot | break stride | break to a trot",
+    "escape | get loose | open the gate | untie itself | pull back | break the crossties | break crossties",
+    "be hard to catch | hard to catch | wont be caught | run away in the field",
+    "go backwards | back up | reverse | backing up",
+    "sit back | hollow its back | invert | go above the bit | behind the bit | behind the vertical",
+    "splash in the water | lie down in water | lie down in the river | lie down in the water | paw at water",
+    "sneeze on you | snot on you | sneeze | wipe its nose on you | slobber | green slobber on white breeches",
+    "get muddy before a show | get dirty before a show | get a stain before a show | poop in the arena | poop in the ring | manure stain",
+    "chase other horses | kick another horse | bite another horse | fight other horses",
+    "fall asleep | be lazy | ignore your leg | dead to the leg"
+   ],
+   "basic": [
+    "buck | bucking | buck you off | buck them off",
+    "kick | kicking | kick you",
+    "bite | biting | bite you",
+    "throw you off | throw them off | fall | knock you off",
+    "poop | pooping | pee",
+    "run | run too fast | go too fast",
+    "stop | not move | stand still",
+    "neigh | whinny | snort",
+    "jump | jump the fence",
+    "get scared | be scared | freak out",
+    "die"
+   ],
+   "wrong": [
+    "bark | woof",
+    "meow | purr | purring",
+    "lay an egg | lay eggs",
+    "moo",
+    "fly | fly away",
+    "climb a tree",
+    "hibernate",
+    "shed its skin",
+    "quack",
+    "ink you | squirt ink",
+    "chew your slippers | bury a bone",
+    "cough up a hairball | hairball",
+    "build a dam"
+   ],
+   "lines": {
+    "spook": "At a plastic bag. A BAG.",
+    "refuse a jump": "You kept going, though.",
+    "roll": "Clean horse. White saddle pad. Obviously.",
+    "rear": "Very cool in movies. Less cool now.",
+    "eat grass": "You weren't riding. You were waiting.",
+    "puff up": "They KNOW what they're doing.",
+    "buck": "Correct. My tailbone remembers.",
+    "step on your foot": "And then looked right at you.",
+    "go lame": "The week of the show. Always.",
+    "throw a shoe": "Hundreds of dollars, just lying in a field.",
+    "barn sour": "Slow going out. A rocket coming home.",
+    "poop": "Mid-salute. With judges.",
+    "bark": "That was a dog. You were on a DOG?",
+    "lay an egg": "You need to sit down with a vet.",
+    "meow": "Wrong barn animal. Cute, though.",
+    "fly": "That one's got wings and a different name.",
+    "kick": "Never stand back there. Everyone's aunt says so.",
+    "crib": "Goodbye, fence.",
+    "bolt": "You saw the whole county that day.",
+    "get muddy before a show": "You bathed her for TWO HOURS.",
+    "colic": "You've walked in circles at 3 a.m.",
+    "die": "Well. YES."
+   },
+   "says": {
+    "niche": [
+     "You said that with your whole tailbone.",
+     "There's a scar that goes with that story."
+    ],
+    "basic": [
+     "Anyone who's seen one cartoon horse knows that."
+    ],
+    "unsure": [
+     "Is that a horse thing or YOUR horse?",
+     "I've met two horses. Neither did that."
+    ]
+   },
+   "fact": {
+    "text": "Horses that spook, refuse, bolt, rear or crib are common problems that riders and trainers describe with those words.",
+    "status": "needs review"
+   }
+  }
+ ]
+}

@@ -1,0 +1,469 @@
+{
+ "id": "music-nerd",
+ "identity": "Music Nerd",
+ "today": "a music nerd",
+ "host": {
+  "name": "Marcus",
+  "bio": "counted you in and you missed it"
+ },
+ "setup": "You told everyone at this party you're really into music. Unfortunately, Marcus just asked what you play.",
+ "reactions": {
+  "niche": [
+   "Okay. In key.",
+   "You've been to a guitar store and left alone.",
+   "Hm. Nice voicing.",
+   "Someone practiced.",
+   "That resolved beautifully.",
+   "You nod in odd meters."
+  ],
+  "basic": [
+   "That's four chords.",
+   "That's the aux cord talking.",
+   "You learned that in fourth grade.",
+   "Safe. In C major.",
+   "That's a ringtone."
+  ],
+  "wrong": [
+   "That was not even a note.",
+   "Unplug.",
+   "Clapping on one and three. I knew it.",
+   "Wrong key. Wrong instrument. Wrong party."
+  ],
+  "late": [
+   "That's a very long rest.",
+   "Twenty bars. Nothing.",
+   "I could've tuned a twelve-string."
+  ]
+ },
+ "questions": [
+  {
+   "lead": "Oh, you like music?",
+   "ask": "Name a music genre.",
+   "safe": [
+    "shoegaze",
+    "bossa nova",
+    "krautrock"
+   ],
+   "niche": [
+    "shoegaze",
+    "bossa nova | bossa",
+    "krautrock | kosmische",
+    "post punk | new wave | no wave | coldwave | darkwave | goth | gothic rock | industrial | ebm",
+    "dream pop | slowcore | sadcore | post rock | math rock | noise rock | noise | space rock | psychedelic rock | psych rock | psychedelic | prog | prog rock | progressive rock | art rock | glam rock | glam | garage rock | surf rock | stoner rock | southern rock | yacht rock | soft rock",
+    "ambient | drone | new age | musique concrete | minimalism | minimal | vaporwave | chillwave | witch house | hyperpop | pc music | synthwave | outrun",
+    "techno | house | deep house | acid house | acid | chicago house | tech house | trance | drum and bass | dnb | jungle | breakbeat | breakcore | gabber | hardcore techno | uk garage | garage | 2 step | dubstep | grime | footwork | juke | idm | trip hop | downtempo | electroclash | electro | big beat | amapiano | gqom | afrobeats | afrobeat | afro house | highlife | juju | soukous | mbalax | kwaito",
+    "dub | dancehall | ska | rocksteady | ragga | lovers rock | calypso | soca | zouk | kompa",
+    "samba | tropicalia | mpb | forro | baile funk | funk carioca | cumbia | salsa | bachata | merengue | son cubano | mambo | bolero | tango | vallenato | norteno | corridos | corridos tumbados | mariachi | ranchera | banda | dembow",
+    "bluegrass | americana | alt country | outlaw country | honky tonk | zydeco | cajun | folk | folk rock | anti folk | freak folk | sea shanty | celtic | fado | flamenco | klezmer | polka | gamelan | qawwali | raga | carnatic | hindustani | enka | city pop | j pop",
+    "bebop | hard bop | cool jazz | free jazz | modal jazz | jazz fusion | fusion | swing | big band | ragtime | dixieland | smooth jazz | acid jazz | latin jazz | spiritual jazz",
+    "delta blues | chicago blues | boogie woogie | doo wop | motown | northern soul | neo soul | soul | quiet storm | new jack swing | funk | p funk | disco | italo disco | gospel | boogie",
+    "boom bap | trap | drill | cloud rap | horrorcore | g funk | crunk | hyphy | jersey club | chopped and screwed | bounce | phonk | lofi | lofi hip hop | plugg | rage",
+    "death metal | black metal | doom metal | thrash | thrash metal | sludge | nu metal | metalcore | deathcore | grindcore | djent | power metal | folk metal",
+    "hardcore | post hardcore | screamo | emo | midwest emo | pop punk | riot grrrl | powerviolence | crust punk | oi | skate punk",
+    "britpop | madchester | jangle pop | twee | twee pop | power pop | bedroom pop | chamber pop | baroque pop | sophisti pop | indie pop | indie folk | indie rock | grunge | noise pop",
+    "baroque | opera | romantic | serialism | twelve tone | spectralism | gregorian chant | plainsong | chamber music | choral",
+    "exotica | lounge | library music | chiptune | 8 bit"
+   ],
+   "basic": [
+    "pop",
+    "rock | rock and roll | classic rock",
+    "rap | hip hop",
+    "country",
+    "jazz",
+    "classical",
+    "r&b | rnb",
+    "metal | heavy metal",
+    "edm | electronic | dance | techno pop",
+    "indie | alternative | alt",
+    "punk | punk rock",
+    "reggae | reggaeton",
+    "blues",
+    "latin",
+    "christian | christian rock",
+    "musicals",
+    "k pop"
+   ],
+   "wrong": [
+    "loud | music | good music | vibes",
+    "spotify | youtube",
+    "horror | thriller | documentary",
+    "podcast | podcasts | audiobook",
+    "guitar | piano | drums",
+    "taylor swift | drake | the beatles",
+    "cardio | zumba",
+    "wifi",
+    "spaghetti"
+   ],
+   "lines": {
+    "pop": "Bubble wrap has more edge.",
+    "vibes": "Vibraphone? No? Then out.",
+    "shoegaze": "You're looking at the pedals right now.",
+    "hyperpop": "My ears are bleeding. Correct.",
+    "math rock": "You counted. I saw your lips move.",
+    "podcast": "That's talking. That's just TALKING.",
+    "midwest emo": "Twinkly. Sad. Ohio. Perfect.",
+    "jazz": "It's about the notes you're not naming.",
+    "country": "A truck, a dog and a divorce.",
+    "spaghetti": "It's a western. Almost.",
+    "punk": "Three chords. You know two.",
+    "bossa nova": "I feel like I'm in a nice elevator."
+   },
+   "fact": {
+    "text": "Shoegaze reportedly got its name from guitarists staring down at their effects pedals.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You own a shirt about that. It's unreadable.",
+     "There's a guy at the record store who'd hug you."
+    ],
+    "basic": [
+     "That's a button on the car radio."
+    ],
+    "unsure": [
+     "Is that a genre or a mood swing?",
+     "Hum it. Just two seconds. Mm."
+    ]
+   }
+  },
+  {
+   "lead": "And what do you play?",
+   "ask": "Name a musical instrument.",
+   "safe": [
+    "theremin",
+    "bassoon",
+    "hurdy-gurdy"
+   ],
+   "niche": [
+    "theremin",
+    "bassoon | contrabassoon",
+    "hurdy gurdy",
+    "oboe | english horn | cor anglais | oboe damore",
+    "bass clarinet | piccolo | soprano sax | baritone sax | bari sax | tenor sax | alto sax",
+    "french horn | flugelhorn | cornet | euphonium | sousaphone | bugle | sackbut | serpent | alphorn | didgeridoo | vuvuzela",
+    "viola | double bass | upright bass | viola da gamba | viol | fiddle",
+    "mandolin | banjo | dobro | lap steel | pedal steel | pedal steel guitar | zither | autoharp | dulcimer | hammered dulcimer | lute | theorbo | lyre | psaltery | cittern | bouzouki | balalaika | oud | sitar | sarod | tanpura | veena | santur | erhu | pipa | guzheng | koto | shamisen | gayageum | kora | ngoni | berimbau | charango | cavaquinho | cuatro | requinto | baritone guitar | 12 string guitar",
+    "harpsichord | clavichord | celesta | celeste | harmonium | melodica | accordion | concertina | bandoneon | pipe organ | organ | hammond organ | hammond | rhodes | fender rhodes | wurlitzer | clavinet | mellotron | ondes martenot | synthesizer | synth | moog | keytar",
+    "glockenspiel | vibraphone | marimba | tubular bells | chimes | timpani | kettledrum | steel drum | steelpan | hang | hang drum | handpan | tabla | djembe | conga | congas | bongo | bongos | cajon | timbales | cabasa | guiro | claves | maracas | shekere | castanets | cuica | agogo | bodhran | taiko | dhol | mridangam | talking drum | gong | crotales | cowbell | triangle | woodblock | vibraslap | flexatone | kalimba | mbira | thumb piano | singing bowl | musical saw | saw | slide whistle | jaw harp | jews harp | washboard | spoons",
+    "ocarina | pan flute | panpipes | shakuhachi | bansuri | ney | tin whistle | penny whistle | bagpipes | bagpipe | uilleann pipes | duduk | shawm | crumhorn | krummhorn | sheng | kazoo",
+    "glass harmonica | glass armonica | otamatone | stylophone | omnichord | chapman stick | sampler | mpc | turntables | turntable",
+    "harp",
+    "harmonica"
+   ],
+   "basic": [
+    "guitar | electric guitar | acoustic guitar | bass guitar | bass",
+    "piano | keyboard",
+    "drums | drum | drum set | snare | cymbal | cymbals",
+    "violin",
+    "flute",
+    "trumpet",
+    "saxophone | sax",
+    "clarinet",
+    "cello",
+    "ukulele | uke",
+    "trombone",
+    "tuba",
+    "recorder",
+    "tambourine | xylophone",
+    "voice | vocals | singing",
+    "bell | bells | whistle"
+   ],
+   "wrong": [
+    "air guitar",
+    "guitar hero | rock band",
+    "headphones",
+    "spotify | ipod",
+    "calculator",
+    "spatula",
+    "leaf blower",
+    "microwave",
+    "toaster",
+    "sheet music | music stand",
+    "french press | french fry",
+    "trombone champ"
+   ],
+   "lines": {
+    "recorder": "Hot cross buns. We're done here.",
+    "triangle": "You showed up. You hit it once. Perfect.",
+    "air guitar": "I can hear how bad it is.",
+    "theremin": "You play it by NOT touching it. Like my heart.",
+    "spoons": "From the drawer? Respect.",
+    "bassoon": "Nobody lies about bassoon.",
+    "vuvuzela": "2010. South Africa. My ears remember.",
+    "voice": "Everyone \"plays\" that. Badly.",
+    "guitar": "You know the start of one song.",
+    "toaster": "It does have one note.",
+    "ukulele | uke": "You bought it on vacation."
+   },
+   "fact": {
+    "text": "The theremin is played without physical contact, by moving the hands near two antennas.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You've carried one of those onto a bus.",
+     "Someone in your building hates that you know that."
+    ],
+    "basic": [
+     "There was one in the school closet."
+    ],
+    "unsure": [
+     "Do you blow it, hit it, or apologize for it?",
+     "Which section does that sit in? The hallway?"
+    ]
+   }
+  },
+  {
+   "lead": "You read sheet music, then.",
+   "ask": "Name a musical term you'd see on a score.",
+   "safe": [
+    "rubato",
+    "sforzando",
+    "da capo"
+   ],
+   "niche": [
+    "rubato | tempo rubato",
+    "sforzando | sfz | sforzato | forte piano | fp | rinforzando",
+    "da capo | dc | da capo al fine | dal segno | ds | ds al coda | coda | segno | fine",
+    "ritardando | rit | ritenuto | rallentando | rall | accelerando | accel | stringendo | a tempo | meno mosso | piu mosso | tempo primo",
+    "andante | andantino | allegretto | largo | larghetto | lento | grave | vivace | presto | prestissimo | moderato | vivacissimo",
+    "mezzo forte | mf | mezzo piano | mp | pianissimo | pp | fortissimo | ff | fff | ppp | morendo | niente | smorzando | perdendosi | calando",
+    "marcato | tenuto | portamento | portato | glissando | gliss | arpeggio | arpeggiando | tremolo | trill | mordent | turn | grace note | appoggiatura | acciaccatura | ornament",
+    "pizzicato | pizz | arco | col legno | sul ponticello | sul tasto | con sordino | senza sordino | spiccato | martele | detache | ricochet | snap pizzicato | una corda | tre corde | sostenuto | divisi | div | unison | unis | harmonics | natural harmonic",
+    "dolce | cantabile | espressivo | con brio | con fuoco | con moto | agitato | maestoso | giocoso | scherzando | grazioso | leggiero | pesante | tranquillo | animato | appassionato | sotto voce | affettuoso | semplice | mesto | misterioso | doloroso",
+    "fermata | caesura | breath mark | tacet | tutti | soli | solo | ossia | segue | attacca | vamp | simile | poco a poco | subito | sempre | molto | assai | non troppo | ma non troppo | poco",
+    "hemiola | anacrusis | pickup | syncopation | triplet | tuplet",
+    "key signature | time signature | accidental | double sharp | double flat | ledger line | bar line | double bar line | repeat sign | first ending | second ending | volta | slur | tie | dotted note | cut time | alla breve | common time | rehearsal mark | figured bass | basso continuo | ottava | 8va",
+    "al niente | a cappella | bis | hairpin | decrescendo | diminuendo | dim"
+   ],
+   "basic": [
+    "forte | f | loud",
+    "piano | p | soft | quiet",
+    "crescendo",
+    "allegro",
+    "staccato",
+    "legato",
+    "adagio",
+    "beat | rhythm",
+    "sharp | flat | natural",
+    "treble clef | bass clef | clef | staff",
+    "note | notes | quarter note | half note | whole note | eighth note",
+    "rest",
+    "chorus | verse | bridge",
+    "repeat",
+    "fast | slow"
+   ],
+   "wrong": [
+    "skip | play | fast forward | playlist",
+    "al dente | al fresco | al pastor",
+    "espresso | cappuccino | macchiato | gelato | prosciutto",
+    "bon appetit",
+    "control alt delete",
+    "terms and conditions",
+    "download",
+    "linguine | fettuccine | rigatoni",
+    "touchdown",
+    "mamma mia",
+    "autotune",
+    "ctrl z"
+   ],
+   "lines": {
+    "al dente": "Cooked correctly. Answered wrongly.",
+    "forte": "LOUD AND BASIC.",
+    "rubato": "You take your time. Tastefully.",
+    "macchiato": "You're thinking of the first party.",
+    "pianissimo": "(whispering) correct.",
+    "dal segno": "You actually found the sign. Nobody finds the sign.",
+    "tacet": "Best part in the orchestra.",
+    "linguine": "Little tongues. Big mistake.",
+    "crescendo": "GETTING... a little... LOUDER.",
+    "piano": "(quietly) Fine.",
+    "staccato": "Short. Like. This.",
+    "cappuccino": "Second movement. With foam."
+   },
+   "fact": {
+    "text": "\"Da capo\" is Italian for \"from the head,\" telling the player to return to the beginning.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You said that in the accent. Good.",
+     "A conductor just pointed at you."
+    ],
+    "basic": [
+     "Even my recorder teacher used that."
+    ],
+    "unsure": [
+     "Is that music or pasta?",
+     "I'd play it quietly and hope."
+    ]
+   }
+  },
+  {
+   "lead": "Okay. Let's stack some notes.",
+   "ask": "Name a type of chord.",
+   "safe": [
+    "Neapolitan sixth",
+    "half-diminished",
+    "sus4"
+   ],
+   "niche": [
+    "neapolitan sixth | neapolitan | neapolitan 6th | n6",
+    "half diminished | half diminished 7th | half diminished seventh | m7b5 | minor seven flat five | minor 7 flat 5",
+    "sus4 | sus2 | suspended | suspended fourth | suspended second | sus | 7sus4 | 9sus4 | suspended chord",
+    "augmented | aug | augmented triad | augmented seventh | aug7",
+    "diminished | dim | dim7 | diminished seventh | diminished 7th | fully diminished | fully diminished seventh | diminished triad",
+    "dominant seventh | dominant 7th | dominant 7 | dominant | dom7 | secondary dominant | v7 | v7 of v | altered dominant | alt chord | 7alt",
+    "major seventh | major 7th | major 7 | maj7",
+    "minor seventh | minor 7th | minor 7 | min7 | m7 | minor major seventh | minor major 7 | mmaj7",
+    "ninth | 9th | 9 | major ninth | maj9 | minor ninth | m9 | add9 | 6 9 | six nine | 7#9 | sharp nine | hendrix chord | 7b9 | flat nine",
+    "eleventh | 11th | 11 | m11 | minor eleventh | maj7#11 | sharp eleven | 13th | thirteenth | 13 | maj13",
+    "sixth | 6th | major sixth | minor sixth | m6 | added sixth",
+    "augmented sixth | italian sixth | french sixth | german sixth | italian 6th | german 6th | french 6th",
+    "tristan | tristan chord | mystic chord | prometheus chord | petrushka | petrushka chord | elektra chord | so what | so what chord | mu chord | mu major | viennese trichord | farben chord",
+    "slash chord | inversion | first inversion | second inversion | third inversion | open voicing | shell voicing | drop 2 | drop 2 voicing | rootless voicing | polychord | upper structure | upper structure triad",
+    "quartal | quartal chord | quintal | cluster | tone cluster | secundal",
+    "barre | barre chord | bar chord | cowboy chord | open chord",
+    "borrowed chord | modal interchange | tritone substitution | tritone sub | pivot chord | passing chord | leading tone chord | picardy third | cadential six four | cadential 6 4",
+    "triad | dyad | tetrad | extended chord"
+   ],
+   "basic": [
+    "major | major chord | major triad | c major | c | g | g major | d | f | e | a",
+    "minor | minor chord | minor triad | am | em | e minor | dm",
+    "power chord | power | fifth | 5th | g5 | e5",
+    "seventh | 7th | 7 | seven",
+    "happy | sad"
+   ],
+   "wrong": [
+    "spinal cord | spinal",
+    "umbilical cord | umbilical",
+    "extension cord | phone cord | charging cord | usb cord | hdmi",
+    "vocal cord | vocal cords",
+    "corduroy",
+    "bungee cord | bungee | rip cord",
+    "telephone",
+    "accord | honda accord",
+    "kevin",
+    "aux cord",
+    "cordless"
+   ],
+   "lines": {
+    "aux cord": "Pass it to someone else. Immediately.",
+    "major": "The happy one.",
+    "minor": "The sad one.",
+    "half diminished": "Like my opinion of you, until now.",
+    "honda accord": "Reliable. Wrong.",
+    "hendrix chord": "Crunchy. Purple. Yes.",
+    "mu chord": "You've read the liner notes to Aja. All of them.",
+    "spinal cord": "You'll need it to walk out.",
+    "c major": "You started at the front door.",
+    "power chord": "Two notes and an attitude.",
+    "sus4": "It wants to go home. Let it go home.",
+    "extension cord": "You do need one at every gig.",
+    "umbilical cord": "Your first solo."
+   },
+   "fact": {
+    "text": "A half-diminished seventh chord is a diminished triad with a minor seventh.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "Your fingers just moved. I saw.",
+     "That one resolves, and so do I."
+    ],
+    "basic": [
+     "That's every campfire ever."
+    ],
+    "unsure": [
+     "How many fingers is that? I've only got ten.",
+     "I strummed it. Somebody left."
+    ]
+   }
+  },
+  {
+   "lead": "Last one. Let's talk gear.",
+   "ask": "Name a synthesizer or drum machine.",
+   "safe": [
+    "Juno-106",
+    "DX7",
+    "LinnDrum"
+   ],
+   "niche": [
+    "juno 106 | juno | juno 60 | juno 6 | roland juno | roland juno 106 | juno 106 roland",
+    "dx7 | yamaha dx7",
+    "linndrum | lm 1 | linn lm 1",
+    "tr 909 | 909 | roland 909",
+    "tb 303 | 303 | roland 303",
+    "tr 707 | 707 | tr 606 | 606 | tr 727 | cr 78 | tr 8 | tr 8s | tr 505",
+    "minimoog | moog | minimoog model d | model d | moog modular | sub 37 | subsequent 37 | voyager | grandmother | moog grandmother | matriarch | mother 32 | dfam | subharmonicon | taurus | little phatty | minitaur | moog one | memorymoog | polymoog | prodigy",
+    "prophet 5 | prophet | prophet 6 | prophet 8 | prophet 10 | prophet 12 | sequential | sequential circuits | prophet vs | prophet rev2 | ob 6 | oberheim | ob x | ob xa | ob 8 | ob x8 | matrix 12 | matrix 6 | matrix 1000 | oberheim dmx | dmx",
+    "jupiter 8 | jupiter | jupiter 4 | jupiter 6 | jupiter x | jx 3p | jx 8p | jx 10 | sh 101 | sh 01a | sh 2 | d 50 | jd 800 | jv 1080 | jp 8000 | system 100 | system 8",
+    "ms 20 | korg ms 20 | korg | m1 | korg m1 | polysix | monopoly | minilogue | monologue | volca | korg volca | volca beats | volca keys | volca fm | microkorg | triton | korg triton | wavestation | wavestate | opsix | prologue | electribe | kronos",
+    "arp 2600 | 2600 | arp | arp odyssey | odyssey | arp solina | solina",
+    "cs 80 | yamaha cs 80 | cs 60 | reface | reface dx | motif | yamaha motif | montage | vl1 | tx81z",
+    "buchla | buchla 200 | buchla music easel | music easel | buchla easel | serge | eurorack | make noise | 0 coast | mutable instruments | mutable | doepfer | modular | ems synthi | synthi | synthi aks | vcs3 | ems vcs3 | ems",
+    "mpc | akai mpc | mpc60 | mpc 2000 | mpc 3000 | sp 1200 | sp 404 | maschine | e mu | emulator | emulator ii | emax | fairlight | fairlight cmi | synclavier | mellotron | akai s950",
+    "digitakt | digitone | analog rytm | analog four | octatrack | machinedrum | monomachine | syntakt | model cycles | model samples | elektron",
+    "op 1 | op z | pocket operator | teenage engineering | ep 133 | ko ii",
+    "nord | nord lead | nord stage | nord modular | nord drum | access virus | virus | virus ti | waldorf | blofeld | waldorf blofeld | ppg wave | ppg | microwave | quantum | iridium | hydrasynth | asm hydrasynth | novation | peak | novation peak | bass station | summit | circuit | minibrute | microbrute | matrixbrute | microfreak | arturia | minifreak | drumbrute | polybrute | behringer | deepmind | rd 8 | td 3 | pro 800",
+    "serum | massive | vital | omnisphere | sylenth | sylenth1 | operator | diva | pigments | kontakt | fm8 | absynth | zebra",
+    "drumtraks | tom | drumulator | simmons | simmons sds v | sdsv | boss dr 110 | dr 110 | boss dr 660 | alesis sr 16 | sr 16 | alesis hr 16 | hr 16 | alesis | vermona | jomox | lxr | perkons | nava",
+    "casio cz 101 | cz 101 | casio cz | vl tone | casio sk 1 | sk 1 | rz 1",
+    "stylophone | omnichord | solar 42 | lyra 8 | lyra | soma lyra | folktek | sidstation | kurzweil | k2000 | k250 | ensoniq | esq 1 | mirage | crumar | farfisa | rhythm ace | ace tone | wurlitzer sideman | sideman | rhythmicon | korg minipops | minipops | elka synthex | synthex | ondes martenot"
+   ],
+   "basic": [
+    "808 | tr 808 | roland 808",
+    "roland | yamaha | casio",
+    "keyboard | piano | electric keyboard | synth | synthesizer | drum machine",
+    "garageband | logic | ableton | fl studio | fruity loops",
+    "theremin",
+    "keytar | launchpad",
+    "casio keyboard"
+   ],
+   "wrong": [
+    "xbox | playstation | nintendo switch",
+    "washing machine | dishwasher | vending machine | slot machine | pinball machine | coffee machine",
+    "guitar hero | rock band | dance dance revolution",
+    "tesla",
+    "r2d2 | c3po | optimus prime | wall e",
+    "747 | 737 | a380",
+    "roomba",
+    "instant pot | air fryer",
+    "ti 83 | ti 84",
+    "blender | kitchenaid"
+   ],
+   "lines": {
+    "747": "That's a plane.",
+    "808": "You've heard a song about it. Several thousand.",
+    "cs 80": "Rain. Neon. Vangelis. Marry me.",
+    "serum": "Software, but fine. I'm feeling generous.",
+    "microkorg": "Every band in 2006. Accepted.",
+    "ti 84": "You typed 80085, didn't you?",
+    "sp 404": "Dusty. Correct.",
+    "r2d2": "He IS an ARP 2600, sort of. You didn't know that.",
+    "keytar": "You wore sunglasses indoors for that.",
+    "juno 106": "That chorus button. Never turn it off.",
+    "washing machine": "It's got a better groove than you.",
+    "dx7": "Every ballad in 1985. All of them.",
+    "garageband": "You made one beat. You called it an album."
+   },
+   "fact": {
+    "text": "The Yamaha DX7, released in 1983, popularized digital FM synthesis.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You know what that sells for, and it hurts.",
+     "I can hear the eighties in your voice."
+    ],
+    "basic": [
+     "That's the one with the demo song."
+    ],
+    "unsure": [
+     "Does it have knobs? Tell me it has knobs.",
+     "I've been outbid on everything, and never on that."
+    ]
+   }
+  }
+ ]
+}

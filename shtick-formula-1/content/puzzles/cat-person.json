@@ -1,0 +1,609 @@
+{
+ "id": "cat-person",
+ "identity": "Cat Person",
+ "today": "a cat person",
+ "host": {
+  "name": "Marcus",
+  "bio": "has fur on a black sweater and no regrets"
+ },
+ "setup": "You told everyone at this party you're basically a cat yourself. Unfortunately, Marcus has a cat in his coat right now.",
+ "reactions": {
+  "niche": [
+   "You've been ignored by experts.",
+   "You can hold her. She'll hate it.",
+   "Yep. You've got the little scars.",
+   "She slow-blinked at you. That's huge.",
+   "You text your cat-sitter for photos.",
+   "Purr-fectly acceptable. I'm sorry."
+  ],
+  "basic": [
+   "That's a dog person's guess.",
+   "You met one once. It left.",
+   "That's on a mug at the vet.",
+   "You learned that from a calendar.",
+   "A kitten could've told me that."
+  ],
+  "wrong": [
+   "She's back in the carrier. So are you.",
+   "You're a dog person. Say it.",
+   "She just knocked your answer off the table.",
+   "I'm telling her what you said."
+  ],
+  "late": [
+   "She's asleep now. On the only chair.",
+   "I've been stared at like this before. By the cat.",
+   "The food bowl's half empty. It's an emergency."
+  ]
+ },
+ "questions": [
+  {
+   "lead": "Oh, you're a cat person?",
+   "ask": "Name a famous cat, real or made up.",
+   "safe": [
+    "Salem",
+    "Grumpy Cat",
+    "the Cheshire Cat"
+   ],
+   "niche": [
+    "salem | salem saberhagen",
+    "grumpy cat | tardar sauce",
+    "cheshire cat",
+    "crookshanks",
+    "mrs norris",
+    "figaro",
+    "lucifer",
+    "duchess | thomas omalley | berlioz | toulouse | marie",
+    "si and am | si | am",
+    "mr bigglesworth",
+    "binx | thackery binx",
+    "scratchy | itchy and scratchy",
+    "snowball | snowball ii",
+    "choupette",
+    "maru",
+    "lil bub",
+    "nala | nala cat | nala the cat",
+    "keyboard cat",
+    "nyan cat",
+    "heathcliff",
+    "sagwa",
+    "felix | felix the cat",
+    "larry | larry the cat | larry the downing street cat",
+    "azrael",
+    "church",
+    "jiji",
+    "luna | artemis",
+    "catbus",
+    "meowth",
+    "pete the cat",
+    "macavity",
+    "rum tum tugger",
+    "mr mistoffelees | mistoffelees",
+    "grizabella",
+    "old deuteronomy",
+    "bustopher jones",
+    "jellylorum",
+    "catra",
+    "chester cheetah",
+    "streaky",
+    "goose",
+    "jones | jonesy",
+    "buttercup",
+    "aslan",
+    "bagheera",
+    "shere khan",
+    "mufasa",
+    "chairman meow",
+    "smelly cat",
+    "bill the cat",
+    "mr kitty",
+    "top cat",
+    "behemoth",
+    "room 8",
+    "orangey",
+    "stubbs",
+    "oscar",
+    "scarlett",
+    "fritz | fritz the cat",
+    "tigger",
+    "cowardly lion",
+    "princess carolyn",
+    "cat noir",
+    "puss",
+    "blofelds cat",
+    "hobbes | calvin and hobbes"
+   ],
+   "basic": [
+    "garfield",
+    "tom | tom and jerry",
+    "hello kitty",
+    "sylvester | sylvester the cat",
+    "cat in the hat",
+    "simba | the lion king",
+    "puss in boots",
+    "catwoman",
+    "pink panther",
+    "tony the tiger",
+    "my cat | mittens | whiskers | fluffy",
+    "the aristocats",
+    "cats"
+   ],
+   "wrong": [
+    "snoopy | scooby doo | clifford | lassie | air bud | beethoven",
+    "cat stevens",
+    "bugs bunny",
+    "caterpillar | catfish | cattle",
+    "cate blanchett",
+    "elmo",
+    "godzilla"
+   ],
+   "lines": {
+    "garfield": "Hates Mondays. Has no job.",
+    "salem": "Sarcastic and trapped in a small body. I relate.",
+    "grumpy cat | tardar sauce": "That wasn't grumpy. That was correct.",
+    "hello kitty": "No mouth. Judges you anyway.",
+    "tom": "Forty years. One mouse.",
+    "cheshire cat": "Leaves before the bill comes.",
+    "simba": "Bigger. Same attitude.",
+    "cat in the hat": "Breaks into a house. Two kids home alone. Beloved.",
+    "catwoman": "She'd scratch you for that.",
+    "crookshanks": "The only one who knew. The ONLY one.",
+    "snoopy": "That's a DOG. That's THE dog.",
+    "cat stevens": "Lovely voice. Not a cat.",
+    "choupette": "Better flights than either of us.",
+    "my cat | mittens | whiskers | fluffy": "To you. TO YOU they're famous.",
+    "larry": "Outlasted a lot of prime ministers."
+   },
+   "says": {
+    "niche": [
+     "You had the T-shirt. The cat wore one, too.",
+     "That cat has better lawyers than me."
+    ],
+    "basic": [
+     "That one's on a lunchbox."
+    ],
+    "unsure": [
+     "Famous to who? To YOU?",
+     "I just asked my cat. She walked away."
+    ]
+   },
+   "fact": {
+    "text": "Larry is the official Chief Mouser at 10 Downing Street.",
+    "status": "checked",
+    "source": "https://wtop.com/trending-now/2026/02/first-feline-larry-marks-15-years-as-britains-political-top-cat/"
+   }
+  },
+  {
+   "lead": "Okay, let's go shopping.",
+   "ask": "Name something you'd buy for a cat.",
+   "safe": [
+    "catnip",
+    "cat tree",
+    "laser pointer"
+   ],
+   "niche": [
+    "catnip",
+    "cat tree | cat tower | cat condo",
+    "laser pointer | laser",
+    "feather wand | wand toy | feather toy | feather",
+    "toy mouse | mouse toy | fake mouse",
+    "cat tunnel | tunnel",
+    "cat bed | bed",
+    "cat carrier | carrier",
+    "harness | leash",
+    "nail clippers | claw clippers | nail trimmers",
+    "water fountain | cat fountain | fountain",
+    "window perch | cat hammock | hammock | cat shelf | perch",
+    "automatic feeder | feeder",
+    "puzzle feeder",
+    "litter scoop | scooper | scoop",
+    "churu | lickable treats | squeeze treats | temptations",
+    "flea medicine | flea collar | flea treatment",
+    "hairball paste | hairball treatment",
+    "cat grass",
+    "cat flap | cat door",
+    "bell | bell collar",
+    "crinkle ball | jingle bell ball | ball | springs",
+    "silvervine",
+    "id tag | name tag | tag",
+    "cat backpack | backpack",
+    "lint roller | lint brush",
+    "microchip | vet visit | pet insurance",
+    "cardboard scratcher",
+    "sweater | costume | bow tie",
+    "canned tuna | tuna | salmon | chicken",
+    "robot litter box | litter robot",
+    "heating pad | heated bed",
+    "calming spray | feliway",
+    "dental treats | toothbrush",
+    "cat camera | pet camera"
+   ],
+   "basic": [
+    "food | cat food | wet food | dry food | kibble",
+    "litter | cat litter",
+    "litter box",
+    "treats | cat treats",
+    "toy | toys | cat toy",
+    "scratching post | scratch post",
+    "collar",
+    "brush",
+    "bowl | food bowl | water bowl",
+    "yarn | ball of yarn | string",
+    "box | cardboard box",
+    "blanket",
+    "milk | cream",
+    "fish"
+   ],
+   "wrong": [
+    "car keys | car",
+    "motorcycle",
+    "saxophone",
+    "a dog | puppy",
+    "tax software | stapler",
+    "wedding ring",
+    "snowboard | skis",
+    "gym membership"
+   ],
+   "lines": {
+    "food | kibble": "Not THAT kind. She's decided she hates that kind now.",
+    "catnip": "Legal. For now.",
+    "cat tree | cat tower | cat condo": "Two hundred dollars. She sleeps in the box.",
+    "box": "You could've bought nothing. That's the secret.",
+    "toys": "Under the couch. All of them. Forever.",
+    "laser pointer": "A lifetime of unfinished business.",
+    "litter": "Romantic.",
+    "scratching post": "She has a couch, thanks.",
+    "yarn | string": "You've only seen cats in paintings.",
+    "treats": "You're training her. She's training you.",
+    "milk": "Actually bad for them. She'd still like some.",
+    "harness | leash": "She fell over. She's lying there. She's dead now.",
+    "gym membership": "She'd cancel. She'd actually manage to cancel.",
+    "cat bed": "She'll look at it from your pillow.",
+    "lint roller": "For you. For the rest of your life.",
+    "a dog": "She's calling a lawyer."
+   },
+   "says": {
+    "niche": [
+     "She'll use that for exactly one day.",
+     "That was more than your shoes, wasn't it?"
+    ],
+    "basic": [
+     "That's aisle one."
+    ],
+    "unsure": [
+     "She'd ignore that beautifully.",
+     "Does it come in a box? She'll want the box."
+    ]
+   },
+   "fact": {
+    "text": "Many adult cats are lactose intolerant.",
+    "status": "needs review"
+   }
+  },
+  {
+   "lead": "Now I'm curious.",
+   "ask": "Name a cat breed.",
+   "safe": [
+    "Maine Coon",
+    "Russian Blue",
+    "Scottish Fold"
+   ],
+   "niche": [
+    "maine coon",
+    "russian blue",
+    "scottish fold",
+    "ragdoll",
+    "bengal",
+    "british shorthair",
+    "sphynx | sphinx",
+    "abyssinian",
+    "burmese",
+    "birman",
+    "norwegian forest cat | norwegian forest | wegie",
+    "american shorthair",
+    "exotic shorthair | exotic",
+    "devon rex",
+    "cornish rex",
+    "manx",
+    "himalayan",
+    "turkish angora | angora",
+    "turkish van",
+    "savannah",
+    "somali",
+    "tonkinese",
+    "balinese",
+    "bombay",
+    "siberian",
+    "chartreux",
+    "munchkin",
+    "ocicat",
+    "oriental shorthair | oriental",
+    "egyptian mau | mau",
+    "japanese bobtail",
+    "american curl",
+    "american bobtail",
+    "singapura",
+    "korat",
+    "selkirk rex",
+    "laperm",
+    "ragamuffin",
+    "snowshoe",
+    "havana brown | havana",
+    "toyger",
+    "nebelung",
+    "pixiebob",
+    "british longhair",
+    "burmilla",
+    "lykoi",
+    "peterbald",
+    "donskoy",
+    "khao manee",
+    "kurilian bobtail",
+    "american wirehair",
+    "scottish straight",
+    "highlander",
+    "cymric",
+    "european shorthair",
+    "dragon li",
+    "chausie",
+    "serengeti",
+    "australian mist"
+   ],
+   "basic": [
+    "siamese",
+    "persian",
+    "tabby",
+    "calico",
+    "tuxedo",
+    "domestic shorthair | shorthair | longhair",
+    "orange cat | orange | black cat",
+    "house cat | alley cat | stray",
+    "hairless cat | hairless",
+    "tortoiseshell"
+   ],
+   "wrong": [
+    "poodle | labrador | golden retriever | chihuahua | corgi",
+    "holstein | angus",
+    "parakeet | cockatiel",
+    "hamster",
+    "clydesdale",
+    "velociraptor"
+   ],
+   "lines": {
+    "siamese": "Loudest roommate you'll ever have.",
+    "persian": "Flat face. Long story.",
+    "tabby": "That's a pattern, but I know what you mean.",
+    "maine coon": "That's not a cat, that's a small uncle.",
+    "sphynx": "Warm. Damp? Warm.",
+    "orange cat": "One brain cell, and it's not their turn.",
+    "ragdoll": "Pick it up and it just gives up.",
+    "bengal": "It wants to fight the shower.",
+    "munchkin": "Same cat. Shorter plot.",
+    "scottish fold": "Owl. That's an owl with a lease.",
+    "calico": "Pattern, not a breed. Still, she'd hurt you.",
+    "poodle": "That's a dog with a hairdresser.",
+    "savannah": "You wanted a leopard and your landlord said no.",
+    "russian blue": "Looks like it knows your bank balance."
+   },
+   "says": {
+    "niche": [
+     "You've been to the show. With the little ribbons.",
+     "That one has opinions about the thermostat."
+    ],
+    "basic": [
+     "That's how you'd describe the one behind the restaurant."
+    ],
+    "unsure": [
+     "Is that a breed or a rug?",
+     "I'd need to see the tail."
+    ]
+   },
+   "fact": {
+    "text": "Tabby and calico are coat patterns, not breeds.",
+    "status": "needs review"
+   }
+  },
+  {
+   "lead": "Let's go bigger.",
+   "ask": "Name a wild cat.",
+   "safe": [
+    "serval",
+    "ocelot",
+    "clouded leopard"
+   ],
+   "niche": [
+    "serval",
+    "ocelot",
+    "clouded leopard",
+    "caracal",
+    "margay",
+    "pallas cat | pallass cat | manul",
+    "sand cat",
+    "black footed cat",
+    "fishing cat",
+    "jaguarundi",
+    "kodkod",
+    "oncilla",
+    "bay cat",
+    "marbled cat",
+    "rusty spotted cat",
+    "asian golden cat | golden cat | african golden cat",
+    "leopard cat",
+    "flat headed cat",
+    "jungle cat",
+    "european wildcat | wildcat | african wildcat | scottish wildcat",
+    "andean cat | andean mountain cat",
+    "geoffroys cat",
+    "pampas cat",
+    "canada lynx | canadian lynx | iberian lynx | eurasian lynx",
+    "snow leopard",
+    "amur leopard",
+    "siberian tiger | bengal tiger | sumatran tiger | white tiger | amur tiger",
+    "asiatic lion | mountain cat",
+    "saber tooth tiger | sabertooth | smilodon | saber toothed tiger",
+    "liger | tigon",
+    "florida panther",
+    "catamount | painter",
+    "lynx"
+   ],
+   "basic": [
+    "lion",
+    "tiger",
+    "cheetah",
+    "leopard",
+    "jaguar",
+    "panther | black panther",
+    "cougar | puma | mountain lion",
+    "bobcat",
+    "big cat"
+   ],
+   "wrong": [
+    "wolf | fox | coyote | hyena",
+    "bear | grizzly",
+    "meerkat",
+    "bearcat",
+    "pole cat | skunk",
+    "sea lion",
+    "tiger shark | leopard seal",
+    "elephant | giraffe | zebra",
+    "house cat"
+   ],
+   "lines": {
+    "lion": "Sleeps twenty hours. Same job as mine.",
+    "tiger": "Same as yours. Just add four hundred pounds.",
+    "cheetah": "Can't even roar. It chirps. Look it up.",
+    "cougar | puma | mountain lion": "The animal. You meant the animal.",
+    "panther": "That's a leopard in a turtleneck.",
+    "serval": "All legs and ears. A cat drawn from memory.",
+    "pallas cat | manul": "The angriest circle alive.",
+    "sand cat": "A kitten that kills snakes.",
+    "ocelot": "You had to be careful spelling that.",
+    "hyena": "Closer to cats than dogs, somehow. Still not a cat.",
+    "house cat": "She THINKS she is.",
+    "snow leopard": "Uses its tail as a scarf. Style.",
+    "liger": "Real. I hate that it's real.",
+    "meerkat": "The name is a lie. So were you."
+   },
+   "says": {
+    "niche": [
+     "You stayed for that whole documentary.",
+     "And you'd still try to pet it."
+    ],
+    "basic": [
+     "Front gate of the zoo."
+    ],
+    "unsure": [
+     "Would it fit on a lap? Would YOU fit in IT?",
+     "I'd need to hear the narrator say it."
+    ]
+   },
+   "fact": {
+    "text": "Cheetahs can't roar. They purr and chirp.",
+    "status": "checked",
+    "source": "https://nationalzoo.si.edu/node/10504"
+   }
+  },
+  {
+   "lead": "Last one. She's watching.",
+   "ask": "Name something odd that cats do, or the word for it.",
+   "safe": [
+    "loafing",
+    "making biscuits",
+    "slow blinking"
+   ],
+   "niche": [
+    "loafing | loaf | cat loaf | loaf position",
+    "making biscuits | biscuits | kneading | knead",
+    "slow blinking | slow blink",
+    "zoomies | midnight zoomies | frap",
+    "chattering | chirping | chirp | trilling | trill | chattering at birds",
+    "headbutting | headbutt | bunting | head bump",
+    "flehmen | flehmen response | stinky face",
+    "sploot | splooting",
+    "bringing dead animals | bringing gifts | bringing dead mice | leaving dead birds | gifts | bringing presents",
+    "burying food",
+    "if i fits i sits | sitting in boxes | sitting in small spaces | squeezing into boxes | sitting in a box | boxes",
+    "midnight yowling | yowling | caterwauling | screaming at night | yelling at night",
+    "butt wiggle | wiggling | wiggle | pouncing | pounce",
+    "bunny kicking | bunny kick | bunny kicks",
+    "belly trap",
+    "puffing up | halloween cat | puffy tail | arched back",
+    "sideways hop | crab walk",
+    "staring at walls | staring at nothing | staring at the wall",
+    "drinking from the faucet | drinking from the tap",
+    "airplane ears",
+    "tail quiver",
+    "scent marking | rubbing legs | rubbing against you | marking",
+    "love bites | love bite",
+    "squinting",
+    "cheek rubbing",
+    "blep | mlem",
+    "following you to the bathroom | waiting outside the bathroom",
+    "eating plastic | licking plastic",
+    "attacking feet | attacking toes",
+    "sitting on laptops | sitting on the keyboard | sitting on your laptop | walking on the keyboard",
+    "grooming you"
+   ],
+   "basic": [
+    "purring | purr",
+    "meowing | meow",
+    "scratching | scratching furniture",
+    "sleeping | napping",
+    "knocking things over | knocking things off tables | knocking stuff over | pushing things off tables",
+    "licking | licking themselves | grooming",
+    "hissing | hiss",
+    "hiding",
+    "staring",
+    "climbing",
+    "landing on their feet",
+    "chasing lasers",
+    "jumping",
+    "coughing up hairballs | hairballs | hairball",
+    "playing",
+    "ignoring you"
+   ],
+   "wrong": [
+    "barking | howling at the moon",
+    "fetching the newspaper",
+    "laying eggs",
+    "paying rent | doing taxes",
+    "mooing | oinking",
+    "photosynthesis",
+    "driving"
+   ],
+   "lines": {
+    "knocking things over | knocking things off tables | knocking stuff over | pushing things off tables": "Eye contact first. That's the important part.",
+    "purring": "Happy. Or furious. Or both.",
+    "zoomies | frap": "Three a.m. No warning. No reason.",
+    "making biscuits | kneading | knead": "On your bladder. In the dark.",
+    "loafing | loaf | cat loaf | loaf position": "No legs. Just bread.",
+    "sleeping | napping": "That's not odd. That's a career.",
+    "hissing": "At the vacuum. At the wind. At Greg.",
+    "staring at walls | staring at nothing": "There's something there. Don't ask.",
+    "sitting in boxes": "The box is load-bearing.",
+    "paying rent": "I've sent her so many invoices.",
+    "barking": "One of us needs to look at your cat.",
+    "blep | mlem": "Tongue out. Nobody home.",
+    "bringing gifts": "On the pillow. How thoughtful.",
+    "slow blinking": "\"I love you.\" Do it back. DO IT BACK.",
+    "hairballs": "On the rug. There's hardwood EVERYWHERE."
+   },
+   "says": {
+    "niche": [
+     "She's doing that right now, isn't she?",
+     "There's a word for it, and that's the word."
+    ],
+    "basic": [
+     "That's what it says on the box they come in."
+    ],
+    "unsure": [
+     "Is she okay? Are YOU okay?",
+     "My cat's never done that. She's taking notes."
+    ]
+   },
+   "fact": {
+    "text": "A cat rubbing its head on you is called bunting.",
+    "status": "needs review"
+   }
+  }
+ ]
+}

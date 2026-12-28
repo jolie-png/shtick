@@ -1,0 +1,540 @@
+{
+ "id": "plant-parent",
+ "identity": "Plant Parent",
+ "today": "a plant parent",
+ "host": {
+  "name": "Marcus",
+  "bio": "introduces his ferns by name"
+ },
+ "setup": "You told everyone you've got forty-one plants and they're all thriving. Unfortunately, Marcus brought cuttings.",
+ "reactions": {
+  "niche": [
+   "You've got dirt under one nail.",
+   "New growth!",
+   "You talk to them. Good.",
+   "I'd let you water mine.",
+   "That's a green thumb. A whole green hand.",
+   "You rotate them. I can tell."
+  ],
+  "basic": [
+   "That's a grocery store plant.",
+   "Supermarket checkout stuff.",
+   "Your grandma had that covered.",
+   "That came with a bow on it.",
+   "That's a dentist's waiting room."
+  ],
+  "wrong": [
+   "You've got plastic ones, don't you?",
+   "Somebody take the watering can.",
+   "My fern fainted.",
+   "Everything you own is brown."
+  ],
+  "late": [
+   "I just watched one grow.",
+   "My soil dried out.",
+   "Something died while I waited. A leaf. Rest in peace."
+  ]
+ },
+ "questions": [
+  {
+   "lead": "Oh, you're a plant person?",
+   "ask": "Name a houseplant.",
+   "safe": [
+    "pothos",
+    "monstera",
+    "calathea"
+   ],
+   "niche": [
+    "pothos | golden pothos | devils ivy",
+    "monstera | swiss cheese plant | monstera deliciosa",
+    "calathea",
+    "zz plant | zz",
+    "philodendron",
+    "peace lily",
+    "fiddle leaf fig | fiddle leaf | ficus | weeping fig",
+    "rubber plant | rubber tree",
+    "prayer plant | maranta",
+    "chinese evergreen | aglaonema",
+    "dieffenbachia | dumb cane",
+    "dracaena | dragon tree | corn plant",
+    "parlor palm | palm | areca palm | kentia palm | palm tree | majesty palm",
+    "hoya | wax plant",
+    "string of pearls | string of hearts | string of dolphins | string of turtles",
+    "pilea | chinese money plant | money plant | money tree",
+    "peperomia",
+    "alocasia | elephant ear | elephant ears",
+    "anthurium | flamingo flower",
+    "bird of paradise",
+    "begonia",
+    "african violet | violet",
+    "christmas cactus",
+    "jade | jade plant",
+    "lucky bamboo | bamboo",
+    "english ivy | ivy",
+    "boston fern | maidenhair fern | staghorn fern | birds nest fern | asparagus fern",
+    "tradescantia | wandering dude | inch plant | wandering jew",
+    "croton",
+    "schefflera | umbrella plant | umbrella tree",
+    "yucca",
+    "norfolk island pine | norfolk pine",
+    "bonsai",
+    "syngonium | arrowhead plant | arrowhead vine",
+    "fittonia | nerve plant",
+    "polka dot plant",
+    "oxalis",
+    "cast iron plant | aspidistra",
+    "air plant | air plants | tillandsia",
+    "bromeliad",
+    "amaryllis",
+    "geranium",
+    "poinsettia",
+    "kalanchoe",
+    "haworthia | echeveria | burros tail",
+    "scindapsus",
+    "stromanthe",
+    "ponytail palm",
+    "coleus",
+    "tea plant | coffee plant | lemon tree | citrus tree | avocado tree | avocado",
+    "basil | mint | rosemary | herbs",
+    "gardenia | jasmine | hibiscus | cyclamen",
+    "venus fly trap | pitcher plant",
+    "moss | terrarium",
+    "rhaphidophora | thaumatophyllum | nepenthes",
+    "baby tears | creeping fig | purple passion"
+   ],
+   "basic": [
+    "cactus | cacti",
+    "succulent | succulents",
+    "aloe | aloe vera",
+    "fern",
+    "snake plant | mother in laws tongue | sansevieria",
+    "spider plant",
+    "orchid | orchids",
+    "flowers | flower | roses | rose | tulips",
+    "plastic plant | fake plant",
+    "chia pet"
+   ],
+   "wrong": [
+    "redwood | sequoia | giant sequoia",
+    "power plant | nuclear power plant | robert plant",
+    "kelp | seaweed | coral",
+    "broccoli casserole | caesar salad",
+    "poison ivy",
+    "pine cone | firewood",
+    "tumbleweed",
+    "lawn | grass clippings",
+    "corn maze"
+   ],
+   "lines": {
+    "cactus": "You wanted a pet you could forget about.",
+    "succulent": "You've killed six. They SAY you can't kill them.",
+    "aloe": "Snap it. Rub it on. Feel wise.",
+    "snake plant | mother in laws tongue | sansevieria": "It thrives on neglect. Like some people here.",
+    "pothos | devils ivy": "It's in the bathroom, it's nine feet long, and it wants more.",
+    "monstera | swiss cheese plant": "Every apartment. Every photo. Every leaf.",
+    "fiddle leaf fig | ficus": "You moved it one inch and it quit.",
+    "orchid": "It bloomed once. In 2019. You're still waiting.",
+    "peace lily": "So dramatic. It faints when it's thirsty.",
+    "spider plant": "It has babies. Then YOU have babies. Then everyone does.",
+    "fern": "I'm sweating just thinking about the humidity.",
+    "calathea": "You enjoy being disappointed.",
+    "plastic plant | fake plant": "Alive in spirit.",
+    "redwood": "And how high are your ceilings?",
+    "robert plant": "He's very well rooted. No.",
+    "poison ivy": "On the shelf? Next to the TOWELS?"
+   },
+   "says": {
+    "niche": [
+     "You named yours, didn't you? What's the name?",
+     "You sent me a cutting of that last spring."
+    ],
+    "basic": [
+     "They sell that next to the gum."
+    ],
+    "unsure": [
+     "Is that a plant or a rash?",
+     "Bright light, low light, or witness protection?"
+    ]
+   },
+   "fact": {
+    "text": "Peace lilies droop when thirsty and usually recover after watering.",
+    "status": "needs review"
+   }
+  },
+  {
+   "lead": "How's the care routine?",
+   "ask": "Name something a plant needs, or something you'd buy for one.",
+   "safe": [
+    "perlite",
+    "moss pole",
+    "grow light"
+   ],
+   "niche": [
+    "perlite | vermiculite | pumice | orchid bark | bark | coco coir | peat moss | sphagnum moss | moss | leca | clay balls | activated charcoal | charcoal",
+    "moss pole | trellis | stake | stakes | bamboo stick | plant tie | twist ties",
+    "grow light | grow lamp | uv light | lamp",
+    "humidity | humidifier | pebble tray",
+    "spray bottle | mister | misting",
+    "drainage | drainage hole | drainage holes",
+    "nitrogen | phosphorus | potassium | nutrients | nutrient | minerals | plant food | npk",
+    "compost | worm castings | manure | coffee grounds | eggshells | banana peels",
+    "neem oil | insecticidal soap | pesticide | rooting hormone",
+    "saucer | drip tray | cachepot | hanging basket | hanging planter | macrame hanger | macrame",
+    "pruning shears | shears | scissors | trowel | shovel | gloves | gardening gloves",
+    "moisture meter | water meter | thermometer | hygrometer",
+    "repotting | bigger pot | room to grow | space",
+    "plant stand | shelf | windowsill | window",
+    "carbon dioxide | co2 | oxygen | warmth | heat | temperature",
+    "bees | pollination",
+    "a name | attention",
+    "terra cotta pot | self watering pot | watering globe | aqua globe",
+    "music | talking to it",
+    "greenhouse | cloche | terrarium"
+   ],
+   "basic": [
+    "water",
+    "sunlight | sun | light | sunshine",
+    "soil | dirt | potting soil | potting mix",
+    "pot | planter | flower pot",
+    "fertilizer | miracle gro",
+    "watering can",
+    "air",
+    "love | tlc | care",
+    "seeds",
+    "vase"
+   ],
+   "wrong": [
+    "bleach | gasoline | windex | motor oil",
+    "shoes | socks | sweater vest",
+    "netflix",
+    "scooter | car insurance",
+    "steak | hamburger",
+    "red bull | mountain dew",
+    "parking permit",
+    "microwave",
+    "piano lessons"
+   ],
+   "lines": {
+    "water": "Too much. Whatever you're giving it, it's too much.",
+    "sunlight | sun | light | sunshine": "Not THAT much. You've cooked it.",
+    "love | tlc | care": "It would also like water.",
+    "soil | dirt | potting mix": "From the bag or from outside? Don't say outside.",
+    "pot | planter": "With a hole in it? WITH A HOLE IN IT?",
+    "moss pole": "Now it's taller than you. Enjoy.",
+    "perlite": "The little white bits. They're on your floor. They'll always be on your floor.",
+    "fertilizer | miracle gro": "You read the dose and doubled it.",
+    "drainage hole": "Thank you. THANK you.",
+    "music | talking to it": "Mine likes jazz. Yours wants silence.",
+    "humidity": "You put it in the bathroom. It's got the best room in the house.",
+    "red bull": "It'll grow wings. Then it'll die.",
+    "steak": "What did you BUY? What's in your HOUSE?",
+    "spray bottle | mister | misting": "Psst. Psst. Very soothing. Does nothing.",
+    "microwave": "I'm taking them with me.",
+    "a name": "What is it? Is it Fern? It's Fern."
+   },
+   "says": {
+    "niche": [
+     "That's under your sink right now.",
+     "You've spent more on that than on the plant."
+    ],
+    "basic": [
+     "That's on the little plastic tag."
+    ],
+    "unsure": [
+     "Did the plant ask for that?",
+     "Mine's never had that. Mine's looking at me now."
+    ]
+   },
+   "fact": {
+    "text": "Perlite is a volcanic glass that is heated until it puffs up.",
+    "status": "needs review"
+   }
+  },
+  {
+   "lead": "You've studied them.",
+   "ask": "Name a part of a plant.",
+   "safe": [
+    "stamen",
+    "node",
+    "rhizome"
+   ],
+   "niche": [
+    "stamen",
+    "node | nodes | internode",
+    "rhizome",
+    "pistil",
+    "sepal | sepals",
+    "anther",
+    "filament",
+    "stigma | style",
+    "ovary | ovule",
+    "carpel",
+    "xylem",
+    "phloem",
+    "taproot | root hair | root hairs | root ball",
+    "tuber | corm | runner | stolon",
+    "petiole | leaf stalk | stipe",
+    "leaf vein | veins | vein | midrib",
+    "stomata | stoma",
+    "epidermis | cuticle",
+    "meristem | apical meristem",
+    "chloroplast | chlorophyll | cell wall | vacuole",
+    "axil | axillary bud",
+    "lateral bud | terminal bud | tendril | tendrils",
+    "thorn | thorns | spine | spines | prickle | needles | needle",
+    "aerial root | aerial roots",
+    "frond | fronds | spore | spores",
+    "calyx | corolla | receptacle | bract | bracts | spathe | spadix",
+    "cotyledon | cotyledons | seedling | sprout | shoot | shoots",
+    "pollen | nectar | sap",
+    "blade | lamina | leaf tip | leaf margin | stipule",
+    "canopy | crown | cambium | pith",
+    "husk | pod | seed pod | shell",
+    "vine | cane | pup | offset",
+    "embryo | endosperm | seed coat"
+   ],
+   "basic": [
+    "leaf | leaves",
+    "stem | stalk | trunk",
+    "root | roots",
+    "flower | bloom | blossom",
+    "petal | petals",
+    "bud | buds",
+    "seed | seeds",
+    "fruit | berry",
+    "branch | branches | twig",
+    "bark | wood"
+   ],
+   "wrong": [
+    "engine | bicycle pedal",
+    "elbow | kneecap | spleen",
+    "assembly line | smokestack | cooling tower | break room",
+    "hoof | tail | whiskers",
+    "usb port | battery",
+    "lampshade | zipper",
+    "chimney"
+   ],
+   "lines": {
+    "leaf": "Correct. There are several.",
+    "roots": "Coming out the bottom. That's a cry for help.",
+    "flower": "Yours has never done that.",
+    "stem": "The straw.",
+    "node": "THAT'S where you cut. You've done this.",
+    "stamen": "Fourth grade diagram. Very quiet giggling.",
+    "smokestack": "Not that kind of plant.",
+    "thorns": "It loves you. It just has boundaries.",
+    "rhizome": "Underground and up to something.",
+    "petals": "He loves you not.",
+    "whiskers": "You're thinking of the cat. The cat's eating it.",
+    "seeds": "You bought forty packets. You planted none.",
+    "spores": "Little dots. You panicked and searched it.",
+    "pollen": "I sneezed when you said it.",
+    "elbow": "Mine's never had elbows. Some of them lean, though.",
+    "stomata": "They breathe through those. I breathe through my mouth."
+   },
+   "says": {
+    "niche": [
+     "You learned that word because something went wrong.",
+     "You've got a magnifying glass for this."
+    ],
+    "basic": [
+     "That's on every kid's drawing."
+    ],
+    "unsure": [
+     "Which part's that? The sad part?",
+     "I'm turning mine around. Slowly. I don't see it."
+    ]
+   },
+   "fact": {
+    "text": "Plants exchange gases through tiny pores called stomata.",
+    "status": "needs review"
+   }
+  },
+  {
+   "lead": "Be honest with me now.",
+   "ask": "Name a way people accidentally kill a houseplant, or a sign that one's dying.",
+   "safe": [
+    "root rot",
+    "repotting too often",
+    "brown tips"
+   ],
+   "niche": [
+    "root rot | rot | rotting | rotten roots | mushy roots | mushy stem | mushy leaves | mush",
+    "repotting | repotting too often | repotting too much | repotting shock | transplant shock | shock",
+    "brown tips | crispy edges | crispy leaves | brown edges | brown spots | black spots | spots",
+    "no drainage | poor drainage | no drainage hole | wrong pot | pot too big | pot too small | rootbound",
+    "direct sun | sunburn | leaf burn | scorching | scorched leaves | burning it | too much direct sun | sun scorch",
+    "drafts | cold draft | cold drafts | cold window | freezing | frost | too cold | the cold | air conditioning | radiator | heater | heat vent | too hot",
+    "low humidity | dry air | not enough humidity | no humidity",
+    "overfertilizing | too much fertilizer | fertilizer burn | fertilizer | no fertilizer",
+    "pests | bugs | spider mites | fungus gnats | mealybugs | aphids | thrips | scale | infestation",
+    "fungus | mold | mildew | powdery mildew | disease",
+    "leggy growth | leggy | etiolation | stretching",
+    "leaf curl | curling leaves | curling",
+    "moving it | moving it around | moving it too much",
+    "cats eating it | the cat | the cat ate it | pets | dog",
+    "wrong soil | bad soil | compacted soil",
+    "vacation | going on vacation | forgetting it | bad plant sitter",
+    "softened water | tap water | chlorine | salt buildup",
+    "misting",
+    "dust | dusty leaves",
+    "stunted growth | no new growth | leaf loss | bald spots | smell | bad smell",
+    "touching it too much | overpruning | pruning | ice cubes"
+   ],
+   "basic": [
+    "overwatering | too much water | drowning it | drowning",
+    "underwatering | not watering it | not enough water | forgetting to water | forgetting to water it | no water | dehydration",
+    "not enough light | no sunlight | no light | not enough sun | not enough sunlight | too dark",
+    "yellow leaves | yellowing | yellow leaf | turning yellow",
+    "wilting | drooping | droopy leaves | wilted leaves | droopy | wilt",
+    "too much sun | too much light | too much sunlight",
+    "brown leaves | dead leaves | leaves falling off | dropping leaves | dry leaves | falling leaves | dry soil",
+    "neglect | death"
+   ],
+   "wrong": [
+    "shark attack | bear attack",
+    "choking | food poisoning | heart attack",
+    "bankruptcy | divorce",
+    "skydiving | car crash",
+    "rug burn | paper cut",
+    "stage fright | jealousy | boredom",
+    "eating too much cheese",
+    "bad credit"
+   ],
+   "lines": {
+    "overwatering | too much water | drowning it | drowning": "You loved it to death. Classic.",
+    "underwatering": "You remembered. In March.",
+    "yellow leaves": "Too much water. Or too little. Good luck.",
+    "root rot": "You smelled it before you saw it.",
+    "wilting": "Dramatic, but it has a point.",
+    "the cat": "The cat isn't even sorry.",
+    "vacation": "You left a note for your roommate. The note's still there.",
+    "repotting": "It was FINE. It was fine, and you had to touch it.",
+    "spider mites": "I'm itchy. I'm burning this party down.",
+    "too much sun": "You put it \"in the brightest spot.\" It heard you.",
+    "neglect": "I appreciate the honesty.",
+    "brown tips": "It's the water. It's the air. It's you.",
+    "shark attack": "On the WINDOWSILL?",
+    "drafts": "One window. One evening. Gone.",
+    "jealousy": "Of the monstera? It should be.",
+    "moving it": "Two inches to the left. It's dead now.",
+    "misting": "Don't tell the internet you said that."
+   },
+   "says": {
+    "niche": [
+     "You've held a small funeral for that.",
+     "You typed that into a phone at midnight, with a photo."
+    ],
+    "basic": [
+     "That's how everybody's first one goes."
+    ],
+    "unsure": [
+     "Is that what the plant told you?",
+     "Mine's died in nine ways. That'd be ten."
+    ]
+   },
+   "fact": {
+    "text": "Overwatering is one of the most common ways to kill a houseplant.",
+    "status": "needs review"
+   }
+  },
+  {
+   "lead": "Last one, plant parent.",
+   "ask": "Name a way to grow a new plant from an old one, or a word only serious plant people use.",
+   "safe": [
+    "propagation",
+    "air layering",
+    "variegated"
+   ],
+   "niche": [
+    "propagation | propagating | propagate | props",
+    "air layering | layering",
+    "variegated | variegation",
+    "cutting | cuttings | stem cutting | leaf cutting | taking a cutting | take a cutting | clippings | clipping",
+    "division | dividing | splitting | root division | dividing the roots",
+    "water propagation | rooting in water | putting it in water | rooting | root in water | rooting hormone | leca | semi hydro | semi hydroponics | hydroponics",
+    "grafting | graft",
+    "node | nodes | internode | petiole | sheath | cataphyll",
+    "offsets | offset | pups | pup | pups and offsets | plantlets | babies | runners",
+    "cultivar | hybrid | species | genus | binomial name",
+    "fenestration | fenestrations | fenestrated",
+    "aroid | aroids",
+    "epiphyte | epiphytic",
+    "chunky mix | aroid mix | well draining",
+    "dormancy | dormant | overwintering",
+    "hardening off | acclimating | acclimate | quarantine",
+    "tissue culture | mother plant | unicorn plant",
+    "bottom watering | bottom water | top watering | flushing",
+    "bright indirect light | indirect light | medium indirect",
+    "rhizome | tuber | corm | bulb division | bulbs",
+    "etiolated | leggy | leggy growth | reversion | reverted",
+    "chlorosis | guttation | photosynthesis | phototropism | transpiration",
+    "pinching | pinching back | deadheading | deadhead | pruning | prune",
+    "root bound | repotting | potting up | pot up | up potting",
+    "spores | pollination | cross pollination | seed starting | germination | germinating | germinate",
+    "scion | rootstock | callus | callusing | callous over",
+    "sport | chimera | tetraploid",
+    "keiki | bulbil",
+    "plant swap | import | wet stick | chop and prop"
+   ],
+   "basic": [
+    "seeds | planting seeds | seed",
+    "cutting off a leaf | cut off a piece | replanting | planting | plant it",
+    "watering",
+    "green thumb",
+    "plant mom | plant dad | plant parent",
+    "photosynthesize",
+    "clone | cloning",
+    "leaf",
+    "growing"
+   ],
+   "wrong": [
+    "egg laying | hatching",
+    "copy and paste | ctrl c | photocopy",
+    "adoption agency | stork",
+    "3d printer",
+    "welding | stapling",
+    "turning it off and on again",
+    "sourdough starter",
+    "dewey decimal",
+    "touchdown | checkmate"
+   ],
+   "lines": {
+    "seeds": "The old-fashioned way. Takes forever. Works.",
+    "cutting": "You've got eleven jars on that windowsill.",
+    "propagation": "You stole that. From a hotel lobby.",
+    "variegated": "Half the leaf. Ten times the price.",
+    "clone": "You're not wrong. You sound like a villain.",
+    "photocopy": "I'd love it if that worked.",
+    "node": "No node, no plant, no hope. You know that.",
+    "green thumb": "Show me. Both of them.",
+    "air layering": "You wrapped it in plastic like leftovers.",
+    "deadheading": "It's not as mean as it sounds.",
+    "pups": "Baby plants! We call them PUPS! It's a great hobby!",
+    "turning it off and on again": "I have tried that. In winter.",
+    "fenestration": "Holes. You mean holes. You're insufferable.",
+    "bottom watering": "You let it sip. Civilized.",
+    "plant mom | plant dad | plant parent": "It's on your mug, too.",
+    "sourdough starter": "Different hobby. Same people.",
+    "stork": "We should talk later."
+   },
+   "says": {
+    "niche": [
+     "You've said that at brunch. Nobody asked.",
+     "There's a group chat for that, and you run it."
+    ],
+    "basic": [
+     "That's in chapter one of the kids' science book."
+    ],
+    "unsure": [
+     "Did you read that on a forum at two a.m.?",
+     "I nodded, but I don't want to try it on mine."
+    ]
+   },
+   "fact": {
+    "text": "Pothos cuttings need at least one node to grow roots.",
+    "status": "needs review"
+   }
+  }
+ ]
+}

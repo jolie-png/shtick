@@ -1,0 +1,513 @@
+{
+ "id": "startup-founder",
+ "identity": "Startup Founder",
+ "today": "a startup founder",
+ "host": {
+  "name": "Marcus",
+  "bio": "is on a call right now, apparently"
+ },
+ "setup": "You told everyone at this party you're \"building something.\" Unfortunately, Marcus wants to see the deck.",
+ "reactions": {
+  "niche": [
+   "Let's double down on that.",
+   "Love that. Love it.",
+   "That scales.",
+   "You've slept under a desk.",
+   "Send me the deck.",
+   "I'm in for five hundred K."
+  ],
+  "basic": [
+   "That's a LinkedIn post.",
+   "My uncle's got an app idea, too.",
+   "That's from the movie.",
+   "That's on a laptop sticker.",
+   "You learned that from a podcast at double speed."
+  ],
+  "wrong": [
+   "We're letting you go. Over email.",
+   "You just lost your funding.",
+   "That's a hard pivot into the wall.",
+   "The board has met. It was quick."
+  ],
+  "late": [
+   "Your runway ran out.",
+   "I've got a hard stop. It was a minute ago.",
+   "Someone else shipped it."
+  ]
+ },
+ "questions": [
+  {
+   "lead": "Oh, you're a founder?",
+   "ask": "Name a tech company.",
+   "safe": [
+    "Stripe",
+    "Notion",
+    "Figma"
+   ],
+   "niche": [
+    "stripe",
+    "notion",
+    "figma",
+    "airbnb",
+    "lyft",
+    "doordash | grubhub | instacart | postmates",
+    "slack | zoom | dropbox | trello | asana | monday | airtable | linear | jira | atlassian | basecamp | calendly | loom | miro | canva | docusign",
+    "salesforce | hubspot | oracle | sap | workday | servicenow | zendesk | intuit | quickbooks | snowflake | databricks | palantir | datadog | cloudflare | okta | twilio | mongodb | splunk | elastic | confluent | hashicorp",
+    "shopify | squarespace | wix | wordpress | webflow | godaddy | etsy | ebay | wayfair | chewy | poshmark | depop | stockx",
+    "paypal | venmo | cash app | square | block | klarna | affirm | plaid | robinhood | coinbase | brex | ramp | wise | revolut | chime | gusto | rippling | deel | carta",
+    "openai | anthropic | claude | gemini | copilot | perplexity | midjourney | mistral | hugging face | scale ai | cohere | character ai | deepmind | deepseek | grok | xai | cursor | replit | lovable | runway | elevenlabs",
+    "nvidia | intel | amd | qualcomm | arm | tsmc | broadcom | ibm | hp | dell | lenovo | cisco | micron | texas instruments | asml",
+    "reddit | pinterest | linkedin | tumblr | discord | twitch | telegram | signal | whatsapp | wechat | line | clubhouse | bereal | threads | bluesky | mastodon | yelp | quora | medium | substack | patreon | onlyfans | bumble | hinge | tinder | grindr | okcupid | nextdoor | meetup | strava | peloton | duolingo | headspace | calm | shazam | soundcloud | pandora | tidal | bandcamp | audible | goodreads | letterboxd | waze | citymapper | expedia | booking | tripadvisor | kayak | vrbo | opentable | resy",
+    "github | gitlab | vercel | netlify | supabase | heroku | digitalocean | docker | postman | red hat | vmware | mozilla | firefox | brave | duckduckgo | opera | yahoo | aol | bing | myspace | friendster | napster | blackberry | palm | theranos | wework | quibi | juicero | vine",
+    "byd | rivian | lucid | waymo | cruise | zoox | aurora | spacex | blue origin | rocket lab | anduril | boston dynamics | irobot | roomba | fitbit | garmin | gopro | ring | nest | sonos | samsung | sony | huawei | xiaomi | lg | asus | acer | logitech | nintendo | valve | steam | epic games | roblox | unity | ea | activision | riot games | king | zynga | supercell",
+    "alibaba | tencent | baidu | bytedance | meituan | jd | rakuten | grab | gojek | flipkart | paytm | ola | zomato | swiggy | mercado libre | nubank | rappi | adyen | bolt | deliveroo | monzo | skype | adobe | photoshop | autodesk | evernote | grammarly | capcut | shein | temu | wish | groupon | zillow | redfin | opendoor | carvana | turo | taskrabbit | fiverr | upwork | indeed | glassdoor | coursera | udemy | khan academy | chegg | quizlet | canvas | 23andme | ro | hims | oscar | zocdoc | noom | myfitnesspal | flo | clue"
+   ],
+   "basic": [
+    "google | alphabet",
+    "apple",
+    "facebook | meta",
+    "amazon | aws",
+    "microsoft",
+    "uber | uber eats",
+    "instagram | tiktok | snapchat | youtube | twitter | x",
+    "netflix | spotify | hulu",
+    "tesla",
+    "chatgpt | ai",
+    "iphone | the app store"
+   ],
+   "wrong": [
+    "olive garden | applebees | wendys | taco bell | subway",
+    "ikea | home depot | bed bath and beyond",
+    "coca cola | pepsi | doritos",
+    "the dmv | the post office",
+    "crayola | play doh",
+    "initech | pied piper | dunder mifflin | acme",
+    "jiffy lube"
+   ],
+   "lines": {
+    "google | alphabet": "They started in a garage. You've got a garage. That's where it ends.",
+    "apple": "You wore the turtleneck for this.",
+    "facebook | meta": "There was a movie. You thought he was the HERO.",
+    "uber": "You're about to say \"Uber, but for...\" aren't you?",
+    "tesla": "And you've got a whole theory.",
+    "chatgpt": "It wrote your pitch. I can tell. It said \"delve.\"",
+    "wework": "Free beer! Then no money!",
+    "theranos": "One drop of blood. One very deep voice.",
+    "figma": "There are eleven cursors in there, and none of them agree.",
+    "slack": "You just heard the knocking sound.",
+    "pied piper": "You watched the show and took NOTES. No.",
+    "juicero": "You could just squeeze the bag.",
+    "notion": "You've built a beautiful system for doing nothing.",
+    "openai": "They've had an interesting time.",
+    "applebees": "Better margins. Zero tech.",
+    "amazon": "Books. It started with books.",
+    "quibi": "Six months! What a ride!",
+    "dunder mifflin": "They sell PAPER."
+   },
+   "says": {
+    "niche": [
+     "I almost invested in that. I tell everyone.",
+     "You wanted to work there, and now you say you didn't."
+    ],
+    "basic": [
+     "Your grandma's got that one on her phone."
+    ],
+    "unsure": [
+     "Is that the name, or did you sit on the keyboard?",
+     "Did they drop a vowel? They should drop a vowel."
+    ]
+   },
+   "fact": {
+    "text": "Amazon began in the 1990s as an online bookstore.",
+    "status": "needs review"
+   }
+  },
+  {
+   "lead": "Show me around the office.",
+   "ask": "Name something you'd find in a startup office.",
+   "safe": [
+    "kombucha tap",
+    "phone booth",
+    "whiteboard wall"
+   ],
+   "niche": [
+    "kombucha tap | kombucha | kombucha on tap | cold brew on tap | nitro cold brew | beer tap | beer fridge | keg | la croix | sparkling water | seltzer | espresso machine | coffee machine | cold brew",
+    "phone booth | phone booths | zoom room | conference room | meeting room | huddle room | glass walls | glass conference room",
+    "whiteboard wall | whiteboard | sticky notes | post it notes | post its | kanban board | dry erase markers | markers | roadmap",
+    "ergonomic chair | herman miller | aeron chair | exercise ball | yoga ball | treadmill desk | couch | hammock | swing | slide | nap room | sleeping bag | wellness room | meditation room | open floor plan | exposed brick | concrete floors | neon sign | motivational poster | mission statement | company values | inspirational quotes | plants | fiddle leaf fig | succulents | living wall | air mattress",
+    "foosball table | foosball | arcade machine | pool table | video games | xbox | ps5 | nintendo switch | board games | dart board | basketball hoop | mini golf | scooter | electric scooter | nerf gun | nerf guns | lego | gong | sales gong",
+    "monitor | monitors | two monitors | dual monitors | macbook | macbooks | keyboard | mechanical keyboard | headphones | noise cancelling headphones | airpods | server | servers | router | extension cord | 3d printer | vr headset | robot | webcam | ring light | charger | dongle",
+    "swag | hoodie | company hoodie | hoodies | patagonia vest | t shirts | stickers | laptop stickers | water bottle | tote bag",
+    "engineers | intern | interns | founder | coders | developers | product manager | tech bros | bros | investors | cofounder | office manager",
+    "catered lunch | ramen | protein bars | energy drinks | red bull | cereal | cereal bar | candy | granola bars | snack wall | fruit | pizza | pizza boxes | popcorn machine | avocado toast | oat milk | soylent | mini fridge",
+    "bikes | bike rack | bike | unread books | the lean startup | zero to one",
+    "burnout | anxiety | stress | crying room | bathroom | lockers | badge | ipad sign in | pitch deck"
+   ],
+   "basic": [
+    "ping pong table | ping pong | table tennis",
+    "bean bag | bean bags | bean bag chair",
+    "laptop | laptops | computer | computers",
+    "coffee | coffee maker",
+    "snacks | free snacks | free food | food",
+    "beer | free beer",
+    "dog | dogs | office dog",
+    "standing desk | desk | desks | chair",
+    "wifi",
+    "people | employees | ceo"
+   ],
+   "wrong": [
+    "a cow | milking stool | tractor | horse",
+    "coffin | guillotine",
+    "switchboard operator | mimeograph",
+    "dentist chair",
+    "bowling shoes",
+    "profits | profit | work life balance | retirement plan | pension",
+    "church organ",
+    "lifeguard tower"
+   ],
+   "lines": {
+    "ping pong table | table tennis": "Nobody's allowed to be seen using it.",
+    "bean bag": "You sat down in 2016. You never got up.",
+    "snacks | food | free food": "That IS the benefits package.",
+    "dog": "He's the Chief Barketing Officer. I hate that I know that.",
+    "whiteboard": "\"DO NOT ERASE.\" From March.",
+    "profits": "We don't do that here.",
+    "standing desk": "You're sitting.",
+    "work life balance": "On the poster, yes. In the building, no.",
+    "laptop": "Covered in stickers for companies that don't exist now.",
+    "coffee": "It's the only thing that's shipping.",
+    "gong": "Somebody sold something! For nine dollars!",
+    "hoodie": "It's got the old logo on it. The OLD old logo.",
+    "kombucha tap": "It's warm. It's alive. It's leaking.",
+    "ramen": "You said \"ramen profitable\" to my wife.",
+    "pension": "A WHAT?",
+    "beer": "It's two o'clock. It's \"culture.\"",
+    "neon sign": "It says \"HUSTLE,\" and the H is out.",
+    "a cow": "Agtech? No."
+   },
+   "says": {
+    "niche": [
+     "That was half the seed round.",
+     "It's in the hiring video, and it's in slow motion."
+    ],
+    "basic": [
+     "They all have that. It came with the lease."
+    ],
+    "unsure": [
+     "Did that come out of my investment?",
+     "Is that a perk or a cry for help?"
+    ]
+   },
+   "fact": {
+    "text": "\"Ramen profitable\" means a startup makes just enough to cover its founders' living costs.",
+    "status": "needs review"
+   }
+  },
+  {
+   "lead": "Pitch me.",
+   "ask": "Name a startup buzzword.",
+   "safe": [
+    "pivot",
+    "product-market fit",
+    "move the needle"
+   ],
+   "niche": [
+    "pivot | pivoting | hard pivot",
+    "product market fit | pmf",
+    "move the needle | circle back | touch base | low hanging fruit | boil the ocean | deep dive | drill down | double click | take this offline | bandwidth | ping me | loop in | alignment | align | stakeholders | stakeholder | deliverables | action items | learnings | north star | north star metric | okrs | okr | kpi | kpis | best practices | paradigm shift | leverage | leveraging | value add | value proposition | value prop | mission driven | thought leader | thought leadership | open the kimono | blue sky | blue ocean | 10x | 10x engineer | 100x | rocketship | to the moon | move fast and break things | move fast | fail fast | fail forward | hustle | grind | grindset | crushing it | killing it",
+    "disruptive innovation | paradigm | game changer | game changing | revolutionary | world class | best in class | cutting edge | bleeding edge | next gen | next generation | state of the art | seamless | frictionless | friction | delight | delightful | intuitive | robust | holistic | end to end | turnkey | plug and play | white label | omnichannel | hyperlocal | on demand | gig economy | sharing economy | creator economy",
+    "mvp | minimum viable product | lean | lean startup | agile | sprint | sprints | iterate | iteration | iterative | scrum | standup | ship it | shipping | roadmap | backlog | beta | stealth | stealth mode | launch | go to market | gtm | dogfooding | eat your own dog food | a b testing | ab testing | feature creep | tech debt | technical debt",
+    "saas | b2b | b2c | b2b saas | d2c | dtc | paas | platform | platform play | marketplace | ecosystem | network effects | network effect | flywheel | moat | defensibility | first mover advantage | first mover | land and expand | freemium | churn | retention | cac | ltv | arr | mrr | tam | total addressable market | burn rate | runway | unit economics | hockey stick | hockey stick growth | growth hacking | viral | virality | going viral | user acquisition | engagement | stickiness | sticky | conversion | funnel | bootstrapped | bootstrapping | hypergrowth | blitzscaling | unicorn | decacorn",
+    "web3 | blockchain | crypto | nft | nfts | metaverse | big data | cloud | machine learning | ml | agentic | agents | ai agents | ai powered | ai native | gen ai | generative ai | llm | deep learning | iot | internet of things | vr | ar | quantum | quantum computing | 5g | edge computing | digital transformation | digital native | data driven | gamification | personalization | automation | fintech | edtech | healthtech | biotech | proptech | climate tech | deep tech | vibe coding | vibes | democratize | democratizing | reimagine | reimagining | empower | empowering | unlock | elevate | supercharge | accelerate | solutioning | ideate | ideation | brainstorm | growth mindset | radical candor | authentic | authenticity | impact | impactful | purpose driven | sustainability | the uber of | uber for x | uber for"
+   ],
+   "basic": [
+    "innovation | innovative | innovate",
+    "disrupt | disruption | disruptive | disruptor",
+    "synergy",
+    "scale | scalable | scaling | scalability",
+    "ai | artificial intelligence",
+    "app | tech | technology",
+    "growth | grow",
+    "startup | entrepreneur",
+    "networking | teamwork | collaboration",
+    "money | funding"
+   ],
+   "wrong": [
+    "cowabunga | yeehaw | tally ho",
+    "abracadabra | hocus pocus",
+    "casserole",
+    "naptime | recess",
+    "photosynthesis",
+    "gesundheit",
+    "fiddlesticks | balderdash",
+    "inheritance"
+   ],
+   "lines": {
+    "synergy": "That's from 1998. Did you find that in a drawer?",
+    "disrupt | disruption | disruptive | disruptor": "You're disrupting my drink.",
+    "pivot": "PIVOT! With the couch!",
+    "ai": "You raised more money just by saying it.",
+    "scale": "It has nine users. Three are you.",
+    "innovation | innovative | innovate": "It's a calendar app.",
+    "circle back": "You'll never circle back. Nobody's ever circled back.",
+    "unicorn": "One horn, no revenue.",
+    "web3": "Read the room. Read the last few YEARS.",
+    "move fast and break things": "You broke things. I'll give you that.",
+    "runway": "You've got six weeks. You said \"plenty.\"",
+    "low hanging fruit": "You're eating a mint off my table.",
+    "move the needle": "What needle? WHERE'S the needle?",
+    "product market fit": "You don't have it. You've got a slide about it.",
+    "stealth mode": "So there's nothing yet.",
+    "vibe coding": "And it works? And you know why?",
+    "blockchain": "For a DOG WALKING app?"
+   },
+   "says": {
+    "niche": [
+     "You said that to your parents, and they nodded.",
+     "Say it slower and with more hand."
+    ],
+    "basic": [
+     "That's slide one. Slide one, bullet one."
+    ],
+    "unsure": [
+     "Is that a word? Is it OUR word? Can we own that?",
+     "I nodded. I always nod. What does it mean?"
+    ]
+   },
+   "fact": {
+    "text": "In startup talk, a \"unicorn\" is a private company valued at $1 billion or more.",
+    "status": "needs review"
+   }
+  },
+  {
+   "lead": "Who are your heroes?",
+   "ask": "Name the founder of a famous company.",
+   "safe": [
+    "Whitney Wolfe Herd",
+    "Brian Chesky",
+    "Sara Blakely"
+   ],
+   "niche": [
+    "whitney wolfe herd | whitney wolfe",
+    "brian chesky | joe gebbia | nathan blecharczyk",
+    "sara blakely",
+    "larry page | sergey brin | larry and sergey",
+    "steve wozniak | wozniak | woz",
+    "paul allen",
+    "jack dorsey | biz stone | ev williams | evan williams",
+    "evan spiegel | bobby murphy",
+    "reed hastings | marc randolph",
+    "travis kalanick | kalanick | garrett camp",
+    "daniel ek",
+    "patrick collison | john collison | the collison brothers",
+    "stewart butterfield",
+    "drew houston",
+    "kevin systrom | mike krieger",
+    "jan koum | brian acton",
+    "sam altman | greg brockman | ilya sutskever",
+    "dario amodei | daniela amodei",
+    "demis hassabis",
+    "jensen huang",
+    "reid hoffman",
+    "peter thiel | max levchin",
+    "alex karp",
+    "palmer luckey",
+    "tony hsieh | nick swinmurn",
+    "elizabeth holmes",
+    "adam neumann",
+    "sam bankman fried | sbf",
+    "vitalik buterin",
+    "brian armstrong",
+    "vlad tenev",
+    "tobi lutke",
+    "melanie perkins",
+    "dylan field",
+    "eric yuan",
+    "chad hurley | steve chen | jawed karim",
+    "alexis ohanian | steve huffman | aaron swartz",
+    "david karp",
+    "ben silbermann",
+    "tom anderson | tom from myspace | myspace tom",
+    "sean parker | shawn fanning",
+    "eduardo saverin | dustin moskovitz | chris hughes",
+    "michael dell",
+    "larry ellison",
+    "marc benioff",
+    "bill hewlett | david packard | hewlett and packard",
+    "gordon moore | robert noyce",
+    "jerry yang | david filo",
+    "pierre omidyar",
+    "craig newmark | craig from craigslist",
+    "jimmy wales",
+    "linus torvalds",
+    "gabe newell",
+    "tim sweeney",
+    "markus persson | notch",
+    "hideo kojima",
+    "jack ma",
+    "pony ma",
+    "robin li",
+    "zhang yiming",
+    "lei jun",
+    "ren zhengfei",
+    "masayoshi son",
+    "akio morita | masaru ibuka",
+    "soichiro honda",
+    "kiichiro toyoda",
+    "lee byung chul",
+    "chung ju yung",
+    "ratan tata | jamsetji tata",
+    "narayana murthy | azim premji",
+    "henry ford | thomas edison | andrew carnegie | john d rockefeller | rockefeller | j p morgan | cornelius vanderbilt",
+    "walt disney | roy disney",
+    "ray kroc | richard mcdonald | the mcdonald brothers",
+    "colonel sanders | harland sanders",
+    "dave thomas | wendys dave | glen bell | s truett cathy | truett cathy | fred deluca | tom monaghan | john schnatter | papa john | howard schultz | jerry baldwin | danny meyer | milton hershey | will keith kellogg | john pemberton | asa candler | caleb bradham | ben and jerry | ben cohen | jerry greenfield | ruth handler | ole kirk christiansen",
+    "sam walton | jim sinegal | bernie marcus | arthur blank | ingvar kamprad | amancio ortega | erling persson | richard sears | r h macy | james cash penney",
+    "phil knight | bill bowerman | adi dassler | adolf dassler | rudolf dassler | kevin plank | yvon chouinard | chip wilson | levi strauss | ralph lauren | calvin klein | coco chanel | giorgio armani | guccio gucci | louis vuitton | thierry hermes | hugo boss | tommy hilfiger | tory burch | kate spade | vera wang | michael kors",
+    "estee lauder | mary kay ash | mary kay | elizabeth arden | madam c j walker | helena rubinstein | anita roddick | emily weiss | rihanna | kylie jenner | kim kardashian | jessica alba | gwyneth paltrow | hailey bieber | selena gomez | dr dre | jimmy iovine | jay z | beyonce",
+    "enzo ferrari | ferruccio lamborghini | ferdinand porsche | karl benz | louis chevrolet | walter chrysler | john deere | william harley | r j scaringe",
+    "richard branson | james dyson | ted turner | oprah winfrey | martha stewart | arianna huffington | hugh hefner | vince mcmahon | dana white | bernie ecclestone | conrad hilton | j willard marriott | fred smith | herb kelleher | juan trippe | william boeing | howard hughes | mark cuban | daymond john | jamie siminoff | kendra scott | reshma saujani | bobbi brown | nick woodman | logan green | john zimmer | tony xu | apoorva mehta | anne wojcicki | luis von ahn | jason citron | justin kan | emmett shear | michael bloomberg | warren buffett | charles schwab | ray dalio | henry wells | william fargo | robert wood johnson | charles pfizer | eli lilly | george eastman | edwin land | king gillette | william wrigley | clarence birdseye | oscar mayer | chef boyardee | isaac singer | elisha otis | samuel adams | arthur guinness | adolphus busch | jack daniel | don julio gonzalez"
+   ],
+   "basic": [
+    "steve jobs",
+    "bill gates",
+    "mark zuckerberg | zuckerberg | zuck",
+    "elon musk | elon | musk",
+    "jeff bezos | bezos",
+    "me | myself"
+   ],
+   "wrong": [
+    "albert einstein | isaac newton | galileo | charles darwin",
+    "napoleon | cleopatra | alexander the great",
+    "christopher columbus",
+    "tim cook | sundar pichai | satya nadella",
+    "dwight schrute | homer simpson",
+    "willy wonka"
+   ],
+   "lines": {
+    "steve jobs": "You're wearing the turtleneck AS you say it.",
+    "elon musk": "You've got a photo of him in your bedroom. Or a complaint.",
+    "mark zuckerberg | zuck": "He'd like to know your location.",
+    "jeff bezos": "The hair was in the way of the money.",
+    "bill gates": "He jumped over a chair once. There's video.",
+    "me": "Of a FAMOUS company.",
+    "elizabeth holmes": "Bold choice of hero. Correct, legally.",
+    "tim cook": "He RUNS it. He didn't START it.",
+    "sara blakely": "She cut the feet off her tights and got rich. I've got tights.",
+    "whitney wolfe herd": "Left one dating app, built another one. Icon.",
+    "adam neumann": "Barefoot in Manhattan. With a billion dollars.",
+    "willy wonka": "The safety record alone.",
+    "colonel sanders | harland sanders": "In his sixties when he started franchising. There's hope for you.",
+    "wozniak": "The one who built it. You always skip the one who built it.",
+    "satya nadella": "Came later. Fixed the place up. Didn't found it.",
+    "myspace tom | tom anderson | tom from myspace": "Everyone's first friend. Sold it. Takes photos now. He WON."
+   },
+   "says": {
+    "niche": [
+     "You read the biography. You read it on a plane, visibly.",
+     "They dropped out of something. They all dropped out of something."
+    ],
+    "basic": [
+     "That's the poster in the dorm room."
+    ],
+    "unsure": [
+     "Are they famous, or are they just on a podcast?",
+     "Did they exit? Through a door?"
+    ]
+   },
+   "fact": {
+    "text": "Tim Cook became Apple's CEO in 2011. Apple was founded in 1976 by Steve Jobs, Steve Wozniak and Ronald Wayne.",
+    "status": "needs review"
+   }
+  },
+  {
+   "lead": "Last slide.",
+   "ask": "Name a term from raising money for a startup.",
+   "safe": [
+    "term sheet",
+    "cap table",
+    "seed round"
+   ],
+   "niche": [
+    "term sheet",
+    "cap table | capitalization table",
+    "seed round | seed | seed funding | pre seed | seed money | seed stage",
+    "series a | series b | series c | series d | series a funding",
+    "runway",
+    "burn rate | burn | cash burn",
+    "safe | safe note | simple agreement for future equity | convertible note | convertible | valuation cap | discount rate",
+    "dilution | diluted | anti dilution | fully diluted",
+    "vesting | vesting schedule | cliff | one year cliff | four year vest",
+    "pre money | post money | pre money valuation | post money valuation",
+    "lead investor | lead | follow on | pro rata | pro rata rights | syndicate | co investor",
+    "liquidation preference | preferred stock | common stock | stock options | options | option pool | esop | rsu | 409a | strike price",
+    "down round | flat round | up round | bridge round | extension | oversubscribed",
+    "due diligence | diligence | data room | warm intro | cold email | elevator pitch | demo day | y combinator | yc | techstars | accelerator | incubator",
+    "exit | exit strategy | acquisition | acquihire | merger | m and a | ipo | going public | spac | direct listing | secondary | liquidity event | liquidity",
+    "limited partner | lp | general partner | gp | fund | carry | carried interest | management fee | dry powder | family office | micro vc | super angel | corporate venture | sovereign wealth fund | sequoia | andreessen horowitz | a16z | softbank | kleiner perkins | accel | benchmark | founders fund | greylock | first round | tiger global",
+    "crowdfunding | kickstarter | indiegogo | friends and family | friends and family round | bootstrapping | bootstrapped | bootstrap | venture debt | grant | grants | sbir | revenue based financing | small business loan | sba loan | line of credit | credit cards | second mortgage",
+    "arr | mrr | traction | revenue | gross margin | unit economics | cac | ltv | churn | tam | sam | som | hockey stick | projections | financial model | profit and loss | balance sheet | cash flow | break even | profitability | multiple | moic | irr | roi | return on investment",
+    "board seat | board | board observer | voting rights | drag along | tag along | right of first refusal | rofr | information rights | pay to play | full ratchet | no shop | clawback | founder shares | 83b | 83 b election | super pro rata | participation cap | pitch meeting | the ask | use of funds | check size | ticket size | tranche | wire | close | closing | first close"
+   ],
+   "basic": [
+    "investor | investors",
+    "venture capital | venture capitalist | vc | vcs",
+    "shark tank | sharks | mark cuban",
+    "pitch | pitch deck | pitching | deck",
+    "valuation | billion dollar valuation | unicorn",
+    "equity | shares | stock | stocks | percent",
+    "funding | fundraising | raise | round | money | capital | cash | check",
+    "angel investor | angel | angels",
+    "loan | bank loan | business plan | startup | profit"
+   ],
+   "wrong": [
+    "allowance | tooth fairy | piggy bank | couch change | lemonade stand",
+    "go fish | go to jail | boardwalk",
+    "collection plate | bake sale | car wash | raffle ticket | bingo night",
+    "ransom | bank robbery | counterfeiting | train heist",
+    "sit com | season finale",
+    "layaway",
+    "food stamps | lottery | scratch off"
+   ],
+   "lines": {
+    "investor": "They passed. \"Love what you're building, though.\"",
+    "shark tank": "For that reason, I'm out. No, not yet.",
+    "pitch deck": "Forty slides. Two are the logo.",
+    "vc": "He's in a vest. They're all in the vest.",
+    "equity": "You gave ten percent to a guy who made the logo.",
+    "series a": "Now you've got a CFO and a stomachache.",
+    "runway": "Until Thursday.",
+    "burn rate": "It's going fast. You can smell it.",
+    "seed round": "Your parents. It's your parents.",
+    "term sheet": "Did you read it? All of it? Page nine?",
+    "cap table | capitalization table": "You own four percent of your own idea.",
+    "bake sale": "Better terms, honestly. No.",
+    "unicorn": "On paper. The paper's a napkin.",
+    "tooth fairy": "Pre-seed. Pre-teeth. No.",
+    "safe": "It's called that. Nobody feels it.",
+    "dilution": "Like the drink I'm holding.",
+    "demo day": "The demo didn't work. You said \"imagine if it worked.\"",
+    "lottery": "Similar odds. Still no.",
+    "down round": "We don't say that at parties."
+   },
+   "says": {
+    "niche": [
+     "You learned that word one day too late.",
+     "Your lawyer just charged you for saying that."
+    ],
+    "basic": [
+     "That's from the TV show with the chairs."
+    ],
+    "unsure": [
+     "Did your lawyer explain that? Did he explain it SLOWLY?",
+     "I'll have my people look at that. I don't have people."
+    ]
+   },
+   "fact": {
+    "text": "SAFE stands for \"simple agreement for future equity.\"",
+    "status": "needs review"
+   }
+  }
+ ]
+}

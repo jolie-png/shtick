@@ -1,0 +1,573 @@
+{
+ "id": "gym-bro",
+ "identity": "Gym Bro",
+ "today": "a gym bro",
+ "host": {
+  "name": "Marcus",
+  "bio": "is technically between sets"
+ },
+ "setup": "You told everyone at this party you basically live at the gym. Unfortunately, Marcus is still wearing his belt.",
+ "reactions": {
+  "niche": [
+   "Okay. Light weight.",
+   "You re-rack. I can tell.",
+   "Hm. Full range of motion.",
+   "I'd let you work in.",
+   "Solid. No spotter needed.",
+   "You nod at strangers, don't you?"
+  ],
+  "basic": [
+   "That's a January answer.",
+   "Half rep.",
+   "You learned that in gym class.",
+   "My grandma warms up with that.",
+   "That's a hotel gym answer."
+  ],
+  "wrong": [
+   "Failed lift. Everyone saw.",
+   "You curl in the squat rack.",
+   "Leave. Wipe down the bench first.",
+   "The clips weren't even on."
+  ],
+  "late": [
+   "That's too much rest between sets.",
+   "My pump is gone.",
+   "I'm using that machine now."
+  ]
+ },
+ "questions": [
+  {
+   "lead": "Oh, you like the gym?",
+   "ask": "Name an exercise.",
+   "safe": [
+    "Romanian deadlift",
+    "face pull",
+    "Zercher squat"
+   ],
+   "niche": [
+    "romanian deadlift | rdl | rdls | stiff leg deadlift | sumo deadlift | sumo | trap bar deadlift | hex bar deadlift | deficit deadlift | rack pull | block pull | snatch grip deadlift | jefferson deadlift | jefferson curl | good morning | good mornings",
+    "face pull | face pulls | rear delt fly | reverse fly | reverse pec deck | band pull apart | band pull aparts",
+    "zercher squat | front squat | goblet squat | hack squat | bulgarian split squat | bulgarian split squats | split squat | bulgarians | box squat | pause squat | safety bar squat | belt squat | sissy squat | pendulum squat | pistol squat | overhead squat | jump squat | cossack squat",
+    "incline bench | incline bench press | incline press | incline dumbbell press | decline bench | decline press | close grip bench | close grip bench press | floor press | spoto press | larsen press | dumbbell press | dumbbell bench | chest fly | cable fly | cable crossover | pec deck | dips | dip | ring dip | landmine press | guillotine press | svend press",
+    "overhead press | ohp | military press | strict press | push press | push jerk | arnold press | z press | lateral raise | lateral raises | lat raise | side raise | front raise | upright row | shoulder press | viking press | lu raise",
+    "barbell row | bent over row | pendlay row | yates row | t bar row | seal row | chest supported row | seated row | cable row | meadows row | inverted row | dumbbell row | kroc row | row | rows | lat pulldown | pulldown | straight arm pulldown | pullover | shrug | shrugs",
+    "chin up | chin ups | muscle up | muscle ups | weighted pull up | dead hang | front lever | scap pull up",
+    "skull crusher | skull crushers | tricep pushdown | triceps pushdown | pushdown | rope pushdown | tricep extension | overhead tricep extension | kickback | jm press | tate press | french press",
+    "hammer curl | hammer curls | preacher curl | preacher curls | spider curl | incline curl | concentration curl | bayesian curl | zottman curl | drag curl | reverse curl | cable curl | ez bar curl | wrist curl",
+    "hip thrust | hip thrusts | glute bridge | cable pull through | glute ham raise | ghr | nordic curl | nordic curls | leg curl | hamstring curl | leg extension | leg extensions | leg press | calf raise | calf raises | seated calf raise | hip abduction | hip adduction | reverse lunge | walking lunge | walking lunges | curtsy lunge | step up | step ups | reverse hyper | back extension | hyperextension | copenhagen plank",
+    "clean and jerk | clean | power clean | snatch | power snatch | hang clean | clean pull | clean and press | kettlebell swing | kettlebell swings | turkish get up | thruster | thrusters | wall ball | wall balls | farmers walk | farmers carry | suitcase carry | yoke walk | sled push | sled pull | prowler | atlas stone | atlas stones | tire flip | log press | medicine ball slam | battle ropes | box jump | box jumps | man maker",
+    "hanging leg raise | leg raise | leg raises | cable crunch | ab wheel | ab rollout | rollout | dragon flag | pallof press | woodchopper | russian twist | russian twists | l sit | hollow hold | dead bug | bird dog | side plank | mountain climber | mountain climbers | toes to bar | farmers hold"
+   ],
+   "basic": [
+    "bench | bench press",
+    "squat | squats | back squat",
+    "deadlift | deadlifts",
+    "push up | push ups",
+    "pull up | pull ups",
+    "sit up | sit ups | crunch | crunches",
+    "bicep curl | bicep curls | curl | curls | dumbbell curl | biceps curl",
+    "plank | planks",
+    "lunge | lunges",
+    "burpee | burpees",
+    "jumping jack | jumping jacks",
+    "running | run | treadmill | jogging | cardio | walking | stairmaster | elliptical",
+    "jump rope | jumping rope",
+    "lifting | lifting weights | weights",
+    "stretching | yoga"
+   ],
+   "wrong": [
+    "thumb wrestling | thumb war",
+    "netflix",
+    "eating | sleeping | napping",
+    "golf cart",
+    "darts | chess | poker",
+    "scrolling | texting",
+    "elevator",
+    "chicken dance",
+    "mirror selfie | flexing in the mirror | selfie",
+    "parking close"
+   ],
+   "lines": {
+    "bench press": "How much you bench? How much you LIE?",
+    "squat": "And did you?",
+    "zercher squat": "In the ELBOWS. You're ill. Approved.",
+    "mirror selfie": "Your heaviest lift.",
+    "jumping jacks": "Is there a parachute at this gym?",
+    "napping": "Recovery counts. Not here.",
+    "jefferson curl": "Your lower back heard you.",
+    "face pull": "Your rear delts say hi.",
+    "bulgarian split squat": "The look in your eyes. You've done them.",
+    "deadlift": "You picked it up. You put it down. A saga.",
+    "push up": "On your knees? No judgment. Some judgment.",
+    "pull up": "How many? Don't say it. I'll know.",
+    "sit up": "1994 is on the phone.",
+    "bicep curl": "In the squat rack? BE HONEST.",
+    "plank": "Longest minute of your life.",
+    "lunge": "You proposed to no one.",
+    "burpee": "Nobody has ever said that happily.",
+    "running": "From what?",
+    "hip thrust": "Direct eye contact is optional. Please make it optional.",
+    "romanian deadlift": "Your hamstrings just texted me.",
+    "overhead press": "Pushing things up. A classic."
+   },
+   "fact": {
+    "text": "A Romanian deadlift keeps the knees only slightly bent and works the hamstrings through a hip hinge.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You feel that in a place most people can't name.",
+     "You've got a playlist just for that one."
+    ],
+    "basic": [
+     "You learned that from a whistle."
+    ],
+    "unsure": [
+     "Is that an exercise or how you fell?",
+     "Show me. No, wait. Don't show me."
+    ]
+   }
+  },
+  {
+   "lead": "And what were you training?",
+   "ask": "Name a muscle.",
+   "safe": [
+    "brachialis",
+    "serratus anterior",
+    "soleus"
+   ],
+   "niche": [
+    "brachialis | brachioradialis | long head | lateral head | medial head | long head of the bicep | long head of the tricep | coracobrachialis | anconeus",
+    "serratus anterior | serratus",
+    "soleus | gastrocnemius | gastroc | gastrocs | tibialis anterior | tibialis | tib | peroneals | peroneus longus | plantaris",
+    "rear delt | rear delts | posterior deltoid | lateral delt | side delt | side delts | front delt | front delts | anterior deltoid | medial delt | lateral deltoid | deltoid | deltoids | delts | delt",
+    "trapezius | trap | traps | upper traps | lower traps | mid traps | rhomboid | rhomboids | levator scapulae | teres major | teres minor | infraspinatus | supraspinatus | subscapularis | rotator cuff | splenius",
+    "latissimus dorsi | erector spinae | spinal erectors | erectors | multifidus | quadratus lumborum | ql | lower back | thoracolumbar",
+    "pectoralis major | pectoralis minor | upper pec | pec major | pec minor | upper chest | clavicular head | sternal head | subclavius",
+    "rectus abdominis | transverse abdominis | tva | obliques | oblique | external oblique | internal oblique | diaphragm | intercostal | intercostals | pelvic floor",
+    "gluteus maximus | gluteus medius | gluteus minimus | glute med | glute medius | piriformis | tensor fasciae latae | tfl | hip flexor | hip flexors | iliopsoas | psoas | iliacus",
+    "vastus lateralis | vastus medialis | vmo | teardrop | vastus intermedius | rectus femoris | sartorius | biceps femoris | semitendinosus | semimembranosus | adductor | adductors | adductor magnus | abductor | abductors | gracilis | popliteus | pectineus",
+    "forearm | forearms | flexor carpi | flexor | wrist flexors | extensor digitorum | wrist extensors | pronator teres | supinator",
+    "sternocleidomastoid | scm | neck | masseter | platysma | temporalis | orbicularis oculi | zygomaticus | buccinator",
+    "triceps brachii | biceps brachii"
+   ],
+   "basic": [
+    "bicep | biceps",
+    "tricep | triceps",
+    "abs | ab | six pack | core | stomach",
+    "quad | quads | quadriceps",
+    "hamstring | hamstrings | hammies",
+    "calf | calves",
+    "chest | pec | pecs | pectorals | pectoral",
+    "back | lat | lats",
+    "shoulder | shoulders",
+    "glute | glutes | butt | booty",
+    "leg | legs | thigh | thighs",
+    "arm | arms",
+    "heart",
+    "tongue"
+   ],
+   "wrong": [
+    "elbow | knee | kneecap | ankle | wrist",
+    "femur | tibia | spine | skull | rib | ribs | collarbone",
+    "brain | liver | kidney | lung | lungs | spleen",
+    "bone | funny bone",
+    "toenail | hair",
+    "mussel | mussels | clams",
+    "ego | confidence",
+    "achilles tendon | acl | ligament | tendon",
+    "wifi",
+    "eyeball",
+    "charisma"
+   ],
+   "lines": {
+    "ego": "Your strongest one. Sadly not a muscle.",
+    "mussel": "In garlic and white wine. No.",
+    "biceps": "You pointed at them when you said it.",
+    "femur": "That's a BONE. It's THE bone.",
+    "tibialis anterior": "You walk backwards on treadmills. I know you do.",
+    "heart": "That was sweet. Basic, but sweet.",
+    "brachialis": "Under the bicep. Where the secrets are.",
+    "calves": "You've mentioned them. You haven't trained them.",
+    "bicep": "You flexed while typing.",
+    "abs | six pack": "Allegedly.",
+    "tricep": "Two-thirds of the arm. You read that once.",
+    "chest | pecs | pec": "On a Monday, I'm sure.",
+    "back | lats | lat": "The part you can't see. Brave of you to mention it.",
+    "glute | butt | booty": "We've all seen the leggings ads.",
+    "calf": "Genetic. Everyone says genetic.",
+    "quad": "You have four of them. Fun fact. You're welcome.",
+    "hamstring": "You only know because you pulled it.",
+    "leg": "That's a limb.",
+    "elbow": "That's a hinge.",
+    "brain": "Clearly needs a spotter.",
+    "soleus": "The calf's shy little brother. Correct.",
+    "rear delt": "You face-pull. I can tell by your posture."
+   },
+   "fact": {
+    "text": "The brachialis lies beneath the biceps and is a major flexor of the elbow.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You found that out by hurting it.",
+     "You just flexed it. I saw your shirt move."
+    ],
+    "basic": [
+     "That's one of the ones people point at."
+    ],
+    "unsure": [
+     "Is that on the front or the back? Just nod.",
+     "If I've got one of those, it's never been sore."
+    ]
+   }
+  },
+  {
+   "lead": "What's in the bag, then?",
+   "ask": "Name a piece of gym equipment or gear.",
+   "safe": [
+    "dip belt",
+    "lifting straps",
+    "landmine"
+   ],
+   "niche": [
+    "dip belt | weight belt | lifting belt | belt | lever belt | sbd belt | prong belt",
+    "lifting straps | straps | wrist wraps | wrist straps | knee wraps | knee sleeves | elbow sleeves | versa grips | versa gripps | fat gripz | liquid chalk | chalk | squat shoes | lifters | lifting shoes | deadlift slippers | singlet | bench shirt | slingshot | smelling salts | ammonia | nose tork | mouthguard | gloves with the fingers cut off | gym gloves",
+    "landmine | landmine attachment | trap bar | hex bar | safety squat bar | ssb | ez bar | ez curl bar | swiss bar | football bar | cambered bar | axle bar | duffalo bar | buffalo bar | olympic bar | deadlift bar | texas bar | multi grip bar | curl bar",
+    "bumper plate | bumper plates | change plates | fractional plates | micro plates | iron plates | calibrated plates | collar | collars | clips | barbell clip | spring clip | barbell pad | squat pad | hip thrust pad",
+    "power rack | squat rack | rack | half rack | smith machine | monolift | squat stand | safety pins | spotter arms | j hooks | j cups | deadlift platform | platform | deadlift jack",
+    "hack squat machine | hack squat | pendulum | leg press | leg press machine | leg extension machine | leg curl machine | pec deck | cable machine | cables | cable crossover | functional trainer | lat pulldown machine | lat pulldown | hammer strength | t bar row machine | preacher bench | preacher curl bench | ghd | glute ham developer | roman chair | reverse hyper | adductor machine | assisted pull up machine | belt squat machine | calf raise machine | dip station | dip bars",
+    "v bar | rope attachment | tricep rope | d handle | lat bar | mag grip | mag grips | ankle strap | ankle cuff | stirrup handle",
+    "resistance band | resistance bands | bands | mini band | booty band | hip circle | chains | lifting chains",
+    "foam roller | lacrosse ball | massage gun | theragun | pvc pipe",
+    "battle rope | battle ropes | sled | prowler | atlas stone | sandbag | log | yoke | farmers handles | farmers walk handles | tire | sledgehammer | medicine ball | slam ball | bosu ball | bosu | stability ball | swiss ball | ab wheel | ab roller | plyo box | box | weight vest | weighted vest | gymnastic rings | rings | trx | parallettes | climbing rope | jump rope | agility ladder",
+    "assault bike | air bike | echo bike | rower | rowing machine | ski erg | concept 2 | stairmaster | stairclimber | curved treadmill | peloton | spin bike",
+    "shaker | shaker bottle | gallon jug | blender bottle | blender ball | gym chalk",
+    "pullup bar"
+   ],
+   "basic": [
+    "dumbbell | dumbbells | free weights | weights",
+    "barbell | bar",
+    "treadmill | elliptical | exercise bike | bike",
+    "bench | weight bench | bench press",
+    "kettlebell | kettlebells",
+    "plate | plates | weight plates",
+    "mat | yoga mat",
+    "water bottle | towel | gym bag | headphones | airpods",
+    "punching bag",
+    "mirror | locker",
+    "sneakers | shoes | sweatpants | tank top | leggings",
+    "machine | weight machine | exercise ball",
+    "sweatband | headband"
+   ],
+   "wrong": [
+    "couch | recliner | bed | pillow",
+    "tv remote | remote | xbox controller",
+    "spatula | frying pan",
+    "stapler",
+    "jump scare",
+    "golf club | bowling ball | pool noodle | hockey stick",
+    "tanning bed",
+    "vending machine",
+    "parking spot",
+    "elevator",
+    "snow globe",
+    "briefcase | laptop charger"
+   ],
+   "lines": {
+    "water bottle": "Hydrating is not a personality.",
+    "mirror": "You named the mirror. On purpose.",
+    "pool noodle": "For the SHALLOW end of the squat rack?",
+    "smelling salts": "I'm awake. I'm AWAKE. Good answer.",
+    "chalk": "You left handprints on everything. Respect.",
+    "couch": "That's where I found you.",
+    "smith machine": "It counts. Don't tell the others.",
+    "deadlift jack": "You've got the good gym.",
+    "dumbbell": "It's right there in the name.",
+    "treadmill": "For hanging laundry.",
+    "barbell": "The long one. Good job.",
+    "bench": "You sat down.",
+    "kettlebell": "A cannonball with a handle. Fine.",
+    "punching bag": "Rough week?",
+    "mat": "You took a nap on it.",
+    "sneakers": "You wore clothes. Impressive.",
+    "stapler": "For the paperwork?",
+    "tv remote": "Heaviest thing you've lifted all day.",
+    "vending machine": "I saw you curl a snack.",
+    "foam roller": "Tiny screams. You've made them.",
+    "lifting straps": "Your grip gave up. You didn't.",
+    "power rack": "You've got safeties. You've got sense.",
+    "resistance band": "It snapped at you once. You remember."
+   },
+   "fact": {
+    "text": "A standard men's Olympic barbell weighs 20 kilograms, about 44 pounds.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You've waited twenty minutes for that.",
+     "You bring your own, don't you?"
+    ],
+    "basic": [
+     "There's one of those in every hotel basement."
+    ],
+    "unsure": [
+     "Is that gym equipment or did someone leave it there?",
+     "I've been here every day and I've never re-racked that."
+    ]
+   }
+  },
+  {
+   "lead": "What's in your shaker?",
+   "ask": "Name a legal gym supplement or workout drink.",
+   "safe": [
+    "beta-alanine",
+    "citrulline",
+    "casein"
+   ],
+   "niche": [
+    "beta alanine",
+    "citrulline | citrulline malate | l citrulline",
+    "casein | casein protein | micellar casein",
+    "bcaa | bcaas | eaa | eaas | branched chain amino acids | essential amino acids | leucine | glutamine | l glutamine | hmb | arginine | l arginine | taurine | tyrosine | l tyrosine | glycine | l carnitine | carnitine",
+    "whey isolate | whey concentrate | hydrolyzed whey | whey protein isolate | pea protein | soy protein | rice protein | egg white protein | plant protein | collagen | collagen peptides | clear whey | beef protein",
+    "creatine monohydrate | creatine hcl | micronized creatine",
+    "betaine | betaine anhydrous | tmg | nitrosigine | agmatine | glycerol | beetroot | beet juice | beetroot powder | nitrates | theanine | l theanine | alpha gpc | citicoline",
+    "electrolytes | lmnt | liquid iv | pedialyte | coconut water | salt | pink salt | pickle juice | intra workout | highly branched cyclic dextrin | dextrose | maltodextrin | cluster dextrin | carb powder | karbolyn",
+    "ashwagandha | rhodiola | tongkat ali | fadogia | turkesterone | ecdysterone | shilajit | maca | fenugreek | tribulus",
+    "zma | magnesium | magnesium glycinate | zinc | vitamin d | vitamin d3 | fish oil | omega 3 | omega 3s | krill oil | multivitamin | curcumin | tart cherry | tart cherry juice | melatonin | glucosamine | digestive enzymes | probiotics | psyllium",
+    "caffeine | caffeine pills | green tea extract | yohimbine | dynamine | bitter orange",
+    "greens powder | athletic greens | ag1 | chocolate milk | bone broth"
+   ],
+   "basic": [
+    "protein | protein powder | whey | whey protein | protein shake",
+    "creatine",
+    "pre workout | pre",
+    "energy drink | monster | red bull | celsius | bang | c4 | ghost | reign",
+    "gatorade | powerade | sports drink | prime",
+    "coffee",
+    "water",
+    "protein bar",
+    "vitamins | vitamin c",
+    "milk",
+    "smoothie | green juice",
+    "mass gainer | weight gainer"
+   ],
+   "wrong": [
+    "steroids | roids | tren | trenbolone | testosterone | test | dianabol | hgh | sarms | anavar | clen",
+    "beer | wine | vodka | whiskey",
+    "gravy | ranch | ketchup",
+    "gasoline | motor oil",
+    "nyquil | cough syrup",
+    "soup | clam chowder",
+    "windex",
+    "holy water",
+    "placebo"
+   ],
+   "lines": {
+    "steroids": "I said LEGAL.",
+    "creatine": "It works. Everyone knows it works. That's the problem.",
+    "clam chowder": "In a SHAKER?",
+    "pre workout": "Your face is itchy just saying it.",
+    "beta alanine": "THAT's why my face is itchy.",
+    "gravy": "Anabolic Thanksgiving. No.",
+    "chocolate milk": "The original. The classic. The truth.",
+    "pickle juice": "Brine time. Respect.",
+    "water": "Revolutionary.",
+    "protein": "In what? From where? You just said a macronutrient.",
+    "energy drink": "Your heart is typing right now.",
+    "gatorade": "For the sport of standing here.",
+    "coffee": "Different party, but I respect it.",
+    "protein bar": "Chalk with a wrapper.",
+    "milk": "Your bones say hi.",
+    "smoothie": "That's fruit. You drank fruit.",
+    "mass gainer": "That tub had its own seat belt.",
+    "beer": "Carbs are carbs. No.",
+    "soup": "In a shaker bottle. Warm. I can't unsee it.",
+    "casein": "The slow one. For bedtime. You have a bedtime shake.",
+    "electrolytes": "You're salty. In a good way.",
+    "bcaa": "Expensive juice. You knew the letters."
+   },
+   "fact": {
+    "text": "Beta-alanine commonly causes a harmless tingling sensation called paresthesia.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "That comes in a tub with a scoop you can't find.",
+     "Your cupboard sounds like a maraca."
+    ],
+    "basic": [
+     "They sell that by the register."
+    ],
+    "unsure": [
+     "You drink that? On PURPOSE?",
+     "Let me see the label. Let me see YOUR label."
+    ]
+   }
+  },
+  {
+   "lead": "Respect the elders. Last one.",
+   "ask": "Name a famous bodybuilder, past or present.",
+   "safe": [
+    "Dorian Yates",
+    "Frank Zane",
+    "Sergio Oliva"
+   ],
+   "niche": [
+    "dorian yates | yates",
+    "frank zane | zane",
+    "sergio oliva | oliva",
+    "larry scott | scott",
+    "franco columbu | columbu",
+    "chris dickerson | dickerson",
+    "samir bannout | bannout",
+    "lee haney | haney",
+    "dexter jackson",
+    "phil heath | heath",
+    "shawn rhoden | rhoden",
+    "brandon curry | curry",
+    "big ramy | mamdouh elssbiay | ramy | elssbiay",
+    "hadi choopan | choopan",
+    "derek lunsford | lunsford",
+    "samson dauda | dauda",
+    "nick walker | walker | the mutant",
+    "breon ansley | ansley",
+    "danny hester | hester",
+    "ramon dino | ramon rocha queiroz | ramon queiroz",
+    "mike sommerfeld | sommerfeld",
+    "flex lewis | james flex lewis | flex",
+    "david henry",
+    "kevin english",
+    "keone pearson | pearson",
+    "shaun clarida | clarida",
+    "kamal elgargni | elgargni",
+    "jeremy buendia | buendia",
+    "brandon hendrickson | hendrickson",
+    "raymont edmonds | edmonds",
+    "erin banks | banks",
+    "ryan terry | terry",
+    "mark wingson | wingson",
+    "lenda murray | murray",
+    "iris kyle",
+    "andrea shaw",
+    "cory everson | everson",
+    "kim chizevsky | chizevsky",
+    "rachel mclish | mclish",
+    "juliana malacarne | malacarne",
+    "ashley kaltwasser | kaltwasser",
+    "sarah villegas",
+    "natalia abraham coelho",
+    "cydney gillon | gillon",
+    "dana linn bailey | dlb",
+    "wendell floyd",
+    "franco",
+    "lou ferrigno | ferrigno",
+    "tom platz | platz",
+    "flex wheeler | wheeler",
+    "kevin levrone | levrone",
+    "shawn ray",
+    "rich gaspari",
+    "serge nubret | nubret",
+    "mike mentzer | mentzer",
+    "lee priest",
+    "markus ruhl",
+    "kai greene",
+    "branch warren",
+    "dennis wolf",
+    "victor martinez",
+    "nasser el sonbaty",
+    "paul dillett",
+    "gunter schlierkamp",
+    "jack lalanne",
+    "steve reeves",
+    "reg park",
+    "eugen sandow | sandow",
+    "charles atlas",
+    "rich piana",
+    "zyzz",
+    "sam sulek",
+    "bradley martyn",
+    "liver king",
+    "simeon panda",
+    "jeff seid",
+    "mike ohearn",
+    "wesley vissers",
+    "urs kalecinski",
+    "andrew jacked",
+    "hunter labrada",
+    "lee labrada",
+    "william bonac",
+    "roelly winklaar",
+    "bev francis",
+    "john cena",
+    "jean claude van damme",
+    "sadik hadzovic",
+    "calum von moger",
+    "larry wheels",
+    "noel deyzel",
+    "jeff nippard"
+   ],
+   "basic": [
+    "arnold schwarzenegger | arnold | schwarzenegger | the terminator",
+    "ronnie coleman | coleman | ronnie",
+    "jay cutler | cutler",
+    "chris bumstead | cbum | bumstead",
+    "sylvester stallone | stallone | rocky",
+    "the rock | dwayne johnson",
+    "the hulk | the incredible hulk",
+    "hulk hogan"
+   ],
+   "wrong": [
+    "richard simmons | jane fonda",
+    "michael phelps | usain bolt | lebron james | tom brady | mike tyson",
+    "popeye | he man | hercules | johnny bravo | goku | shrek",
+    "zeus | poseidon | apollo",
+    "mr clean | mr bean | mr rogers | mr worldwide | mr beast",
+    "gerard butler | chris hemsworth",
+    "danny devito",
+    "the kool aid man"
+   ],
+   "lines": {
+    "arnold schwarzenegger | the terminator": "He'll be back. You won't.",
+    "ronnie coleman": "Yeah buddy. Light weight. Lightweight answer.",
+    "chris bumstead | cbum": "Classic. As in the division. As in basic.",
+    "mr clean": "Shredded. Bald. Not eligible.",
+    "zeus": "He'd have placed.",
+    "lee haney": "Eight of them. And lovely about it.",
+    "nick walker": "2026! You watched the finals!",
+    "johnny bravo": "He skipped leg day. Famously.",
+    "sergio oliva": "The Myth. You know the Myth.",
+    "jay cutler": "The quarterback? ...The other one. Fine.",
+    "popeye": "That's spinach. And forearms.",
+    "michael phelps": "He'd be great in a pool.",
+    "richard simmons": "An icon. Not THAT icon.",
+    "dorian yates": "In a basement. In Birmingham. You KNOW.",
+    "frank zane": "The aesthetics one. Tasteful.",
+    "phil heath": "The gift. You said the gift.",
+    "franco columbu": "Arnold's best friend. A deep cut, and a kind one.",
+    "lou ferrigno": "Painted green. Angry. Beautiful.",
+    "tom platz": "The LEGS. I had to sit down.",
+    "john cena": "He did compete first. I can't see why you'd know that.",
+    "the rock | dwayne johnson": "More of a wrestler. More of a movie. But look at him."
+   },
+   "fact": {
+    "text": "Arnold Schwarzenegger won Mr. Olympia seven times.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You had that poster. Next to the mirror.",
+     "That's a lot of person."
+    ],
+    "basic": [
+     "Everyone's got that voice. Do the voice."
+    ],
+    "unsure": [
+     "Can they fit through a door? That's how I'll know.",
+     "I don't recognize that name, but I respect it in theory."
+    ]
+   }
+  }
+ ]
+}

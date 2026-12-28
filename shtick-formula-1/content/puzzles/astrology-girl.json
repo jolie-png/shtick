@@ -1,0 +1,459 @@
+{
+ "id": "astrology-girl",
+ "identity": "Astrology Girl",
+ "today": "an astrology girl",
+ "host": {
+  "name": "Marcus",
+  "bio": "already knows your rising sign"
+ },
+ "setup": "You told everyone at this party you're really into the stars. Unfortunately, Marcus just asked what time you were born.",
+ "reactions": {
+  "niche": [
+   "That's so aligned.",
+   "Okay, your chart is making sense now.",
+   "I felt that in my moon.",
+   "The universe says fine.",
+   "You've checked your compatibility with a coworker.",
+   "Ooh. Cosmic."
+  ],
+  "basic": [
+   "That was on a mug.",
+   "You read that in a waiting room.",
+   "That's back-of-the-magazine stuff.",
+   "Your aura just yawned.",
+   "Very earthbound."
+  ],
+  "wrong": [
+   "The stars have gone out.",
+   "I'm blocking you in every house.",
+   "I need to cleanse this whole room.",
+   "That's not in anyone's chart."
+  ],
+  "late": [
+   "Is something in retrograde, or is it you?",
+   "The moon changed signs while you were thinking.",
+   "I'm not getting a reading."
+  ]
+ },
+ "questions": [
+  {
+   "lead": "Oh, you're into astrology?",
+   "ask": "Name a zodiac sign.",
+   "safe": [
+    "Capricorn",
+    "Aquarius",
+    "Sagittarius"
+   ],
+   "niche": [
+    "capricorn | cap | the goat | sea goat",
+    "aquarius | the water bearer",
+    "sagittarius | sag | the archer",
+    "cancer | the crab",
+    "ophiuchus | the serpent bearer",
+    "dragon | rat | ox | tiger | rabbit | snake | monkey | rooster | dog | pig | horse | sheep | year of the dragon"
+   ],
+   "basic": [
+    "leo | the lion",
+    "scorpio | scorpion",
+    "gemini | the twins",
+    "aries | the ram",
+    "virgo | the virgin | the maiden",
+    "pisces | the fish",
+    "libra | the scales",
+    "taurus | the bull"
+   ],
+   "wrong": [
+    "orion | big dipper | north star",
+    "stop sign | stop | yield | exit | for sale",
+    "unicorn | griffin | mermaid | phoenix",
+    "ford taurus | toyota",
+    "hogwarts | gryffindor | slytherin | hufflepuff | ravenclaw",
+    "dollar sign | plus sign | peace sign",
+    "neon sign"
+   ],
+   "lines": {
+    "leo | the lion": "And you waited a full second before telling me. That's growth.",
+    "scorpio": "I'm not scared of you. I'm a little scared of you.",
+    "gemini | the twins": "Which one of you said that?",
+    "aries | the ram": "You typed that before I finished asking.",
+    "virgo | the virgin | the maiden": "You've already alphabetized this conversation.",
+    "pisces | the fish": "Are you crying? It's okay. You're a Pisces.",
+    "libra | the scales": "You almost picked a different one.",
+    "taurus | the bull": "You want a snack.",
+    "cancer": "You've been thinking about your ex this whole time.",
+    "capricorn | the goat | sea goat": "You have a five-year plan and a cold stare.",
+    "aquarius | the water bearer": "You don't believe in labels. That's SO Aquarius.",
+    "sagittarius | the archer": "You're already booking a flight.",
+    "ophiuchus": "The thirteenth one! Chaos! I love it!",
+    "dragon": "Different zodiac. Same confidence. I'll take it.",
+    "rat": "You know your year. That counts at this party.",
+    "orion": "He's a constellation. With a belt.",
+    "stop sign": "The clearest sign I've ever gotten about you.",
+    "gryffindor": "That's a hat's opinion.",
+    "unicorn": "That's not a sign. That's a phone case.",
+    "big dipper": "That's a spoon.",
+    "ford taurus": "Reliable. Beige. No.",
+    "exit": "Bold. Take it."
+   },
+   "fact": {
+    "text": "Ophiuchus is a constellation the sun passes through, but it isn't one of the twelve signs used in Western astrology.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "Oh, that explains your whole outfit.",
+     "I knew one of those. I still think about it."
+    ],
+    "basic": [
+     "That's in the newspaper. By the crossword."
+    ],
+    "unsure": [
+     "Which month is that? Is it one of the usual ones?",
+     "I just checked the whole sky."
+    ]
+   }
+  },
+  {
+   "lead": "And whose fault is everything?",
+   "ask": "Name a planet, or anything astrologers treat like one.",
+   "safe": [
+    "Chiron",
+    "Lilith",
+    "the North Node"
+   ],
+   "niche": [
+    "chiron",
+    "lilith | black moon lilith",
+    "north node | south node | nodes | lunar nodes",
+    "ceres | juno | pallas | vesta | eros | psyche | asteroids | asteroid",
+    "part of fortune | vertex | midheaven | ascendant",
+    "eris | sedna | makemake | haumea",
+    "uranus",
+    "neptune",
+    "selene | luna",
+    "sol"
+   ],
+   "basic": [
+    "mercury",
+    "mars",
+    "venus",
+    "jupiter",
+    "saturn",
+    "pluto",
+    "the moon",
+    "the sun",
+    "earth"
+   ],
+   "wrong": [
+    "krypton | tatooine | endor | arrakis | pandora | naboo",
+    "death star",
+    "planet fitness | planet hollywood | planet of the apes | animal planet",
+    "ohio",
+    "bruno mars",
+    "mars bar | milky way bar | snickers",
+    "cybertron"
+   ],
+   "lines": {
+    "mercury": "It's ALWAYS Mercury. It didn't do anything. It's just small.",
+    "mars": "Angry. Red. You just described my ex.",
+    "venus": "You want to talk about love. You always want to talk about love.",
+    "jupiter": "The lucky one. Big boy.",
+    "saturn": "Daddy issues, but with rings.",
+    "pluto": "We STILL count him. We never stopped.",
+    "the moon": "You feel things at night. Got it.",
+    "the sun": "Not a planet. Don't care. Counts here.",
+    "earth": "That's where you're standing. Technically never been in retrograde.",
+    "uranus": "You giggled. I giggled. We're moving on.",
+    "neptune": "Dreamy. Vague. Like your texts.",
+    "chiron": "The wounded healer. Okay, therapist.",
+    "lilith": "You wear black to brunch.",
+    "north node": "You know your PURPOSE?",
+    "krypton": "It blew up. Bad energy.",
+    "death star": "That's no moon.",
+    "planet fitness": "The only judgment-free answer, and I'm judging it.",
+    "bruno mars": "He IS a star. No.",
+    "ohio": "It does feel like another planet.",
+    "ceres": "An asteroid! You've gone past the free app!",
+    "tatooine": "Two suns. Imagine the birth charts.",
+    "mars bar": "You're hungry. That's your Taurus moon."
+   },
+   "fact": {
+    "text": "Astrologers call the sun and moon planets, following an old sense of the word as a wandering light.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You know where that one is right now, don't you?",
+     "That one ruined my last relationship."
+    ],
+    "basic": [
+     "They taught you that one with a song."
+    ],
+    "unsure": [
+     "Is that a planet or a moisturizer?",
+     "I looked up. I'm still looking up."
+    ]
+   }
+  },
+  {
+   "lead": "So you've had your chart done.",
+   "ask": "Name something you'd find in a birth chart.",
+   "safe": [
+    "midheaven",
+    "a stellium",
+    "the descendant"
+   ],
+   "niche": [
+    "midheaven | mc | medium coeli | imum coeli | ic | nadir",
+    "stellium | grand trine | t square | yod | grand cross | kite",
+    "descendant | ascendant",
+    "aspects | aspect | trine | square | opposition | conjunction | sextile | quincunx",
+    "north node | south node | nodes | chiron | lilith | part of fortune | vertex | juno",
+    "degrees | degree | decan | decans | cusp | cusps | house cusp | critical degree",
+    "chart ruler | ruling planet | ruler | dignity | domicile | exaltation | detriment | fall",
+    "first house | second house | third house | fourth house | fifth house | sixth house | seventh house | eighth house | ninth house | tenth house | eleventh house | twelfth house | 12th house | 7th house | 8th house | 1st house",
+    "venus sign | mars sign | mercury sign | jupiter sign | saturn sign | venus placement | venus | mars | mercury | jupiter | saturn | uranus | neptune | pluto | placements | placement | big three",
+    "retrograde planets | retrogrades | elements | element balance | modalities | hemispheres | glyphs | glyph | wheel"
+   ],
+   "basic": [
+    "sun sign | sun | star sign",
+    "moon sign | moon",
+    "rising sign | rising | rising star",
+    "planet | planets",
+    "house | houses",
+    "zodiac sign | zodiac signs | signs | sign | zodiac",
+    "stars | star | constellation | constellations",
+    "birthday | birth date | date of birth | birth time | time of birth | time | birthplace | location"
+   ],
+   "wrong": [
+    "blood type | weight | height | footprints | baby weight",
+    "social security number | parents names | insurance",
+    "pie chart | bar graph | x axis | spreadsheet",
+    "treasure | x marks the spot | compass",
+    "chart topper | billboard",
+    "wifi password",
+    "legend"
+   ],
+   "lines": {
+    "sun sign": "You named the front door.",
+    "moon sign": "How you cry. We all cry. Next.",
+    "rising sign": "The mask you wear at parties. Like this one.",
+    "houses": "You have twelve. In this economy.",
+    "planets": "Yes. They're in there. Floating.",
+    "stars": "Very pretty. Very vague.",
+    "birthday": "You had to bring that. That's the entry fee.",
+    "birth time": "You texted your mom for it. She didn't remember.",
+    "blood type": "That's a different chart. And a different country.",
+    "pie chart": "Forty percent water, sixty percent drama. No.",
+    "social security number": "DON'T tell people that.",
+    "treasure": "That's a map. For another party.",
+    "midheaven": "Your career and your public image. You practiced that.",
+    "stellium": "You've got one, don't you? You've been dying to say it.",
+    "descendant": "You know who you're attracted to and why. Unfortunately.",
+    "ascendant": "You said rising, but in a cape.",
+    "cusp": "There IS no cusp. Oh. House cusp. Carry on.",
+    "twelfth house": "Secrets. Dreams. You're hiding something in there.",
+    "chart ruler": "You report to a planet. Healthy.",
+    "big three": "You've put it in a dating profile.",
+    "aspects": "The planets are talking behind your back.",
+    "venus": "You want to know why you pick them like that.",
+    "degrees": "You're reading the tiny numbers. I'm nervous."
+   },
+   "fact": {
+    "text": "The midheaven marks the highest point in a birth chart and is associated with career and public life.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You've got the app AND the other app.",
+     "You just told me too much about yourself."
+    ],
+    "basic": [
+     "That's on the first page."
+    ],
+    "unsure": [
+     "Which house is that in? Whose house IS this?",
+     "I don't see that on mine. Should I be worried?"
+    ]
+   }
+  },
+  {
+   "lead": "Pick a card. Any card.",
+   "ask": "Name a tarot card.",
+   "safe": [
+    "the Hierophant",
+    "Ten of Swords",
+    "the High Priestess"
+   ],
+   "niche": [
+    "the hierophant",
+    "the high priestess",
+    "the empress",
+    "the emperor",
+    "the magician",
+    "the chariot",
+    "strength",
+    "the hermit",
+    "justice",
+    "the hanged man",
+    "temperance",
+    "the tower",
+    "judgement | judgment",
+    "the world",
+    "ten of swords | 10 of swords | three of swords | 3 of swords | nine of swords | 9 of swords | ace of swords | queen of swords | king of swords | knight of swords | page of swords | two of swords | four of swords | five of swords | six of swords | seven of swords | eight of swords | swords",
+    "two of cups | ace of cups | ten of cups | three of cups | four of cups | five of cups | six of cups | seven of cups | eight of cups | nine of cups | queen of cups | king of cups | knight of cups | page of cups | cups",
+    "ace of wands | two of wands | three of wands | four of wands | five of wands | six of wands | seven of wands | eight of wands | nine of wands | ten of wands | queen of wands | king of wands | knight of wands | page of wands | wands",
+    "ace of pentacles | two of pentacles | three of pentacles | four of pentacles | five of pentacles | six of pentacles | seven of pentacles | eight of pentacles | nine of pentacles | ten of pentacles | queen of pentacles | king of pentacles | knight of pentacles | page of pentacles | pentacles | coins"
+   ],
+   "basic": [
+    "death",
+    "the lovers | love",
+    "the fool",
+    "the devil",
+    "the sun",
+    "the moon",
+    "the star",
+    "wheel of fortune | the wheel"
+   ],
+   "wrong": [
+    "ace of spades | king of hearts | queen of hearts | jack of diamonds | joker | ace of hearts",
+    "uno reverse | draw four | wild card | skip",
+    "get out of jail free | chance | community chest",
+    "credit card | debit card | gift card | library card | business card | green card",
+    "pikachu | charizard | exodia",
+    "birthday card | valentine",
+    "yellow card | red card"
+   ],
+   "lines": {
+    "death": "It means CHANGE. Everyone says it means change.",
+    "the lovers": "You pulled it once and texted someone.",
+    "the fool": "You've drawn yourself.",
+    "the devil": "Bad habits. He says hi.",
+    "the sun": "A good one! Look at you, all radiant and obvious.",
+    "the moon": "Nothing is what it seems. Including you.",
+    "the star": "Hopeful. Cute.",
+    "wheel of fortune": "I'd like to buy a vowel.",
+    "ace of spades": "Wrong deck. Louder band.",
+    "uno reverse": "You can't Uno your fate.",
+    "draw four": "This friendship is over.",
+    "get out of jail free": "You'll need it. You don't have it.",
+    "credit card": "It HAS been predicting your future, though.",
+    "charizard": "Worth more. Predicts less.",
+    "the hierophant": "You didn't stumble on the word. I did, the first time.",
+    "the tower": "Everything's on fire. Correct.",
+    "ten of swords": "Ten seems like a lot. He's face down. We've all been him.",
+    "three of swords": "Right through the heart. Who hurt you?",
+    "high priestess": "She knows. You know. I know nothing.",
+    "the hermit": "You canceled plans to play this.",
+    "the empress": "You've got a houseplant with a name.",
+    "hanged man": "He's fine. He's just thinking.",
+    "temperance": "Pouring water between two cups forever. A bartender.",
+    "two of cups": "You're in love, or you want to be.",
+    "the magician": "You own the deck. You sleep near the deck."
+   },
+   "fact": {
+    "text": "A tarot deck has 78 cards: 22 in the major arcana and 56 in the minor arcana.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "I got a chill. A small, expensive chill.",
+     "You shuffled when you said that."
+    ],
+    "basic": [
+     "That's always the one in the movie."
+    ],
+    "unsure": [
+     "Upright or reversed? Or made up?",
+     "I'm shuffling. It's not coming up."
+    ]
+   }
+  },
+  {
+   "lead": "Last one. The universe is listening.",
+   "ask": "Name an astrological event or aspect.",
+   "safe": [
+    "Saturn return",
+    "trine",
+    "void-of-course moon"
+   ],
+   "niche": [
+    "saturn return | jupiter return | solar return | lunar return | nodal return | uranus opposition",
+    "trine | grand trine",
+    "conjunction | great conjunction",
+    "opposition",
+    "square | t square | grand cross | grand square",
+    "sextile | quincunx | inconjunct | semi sextile | sesquiquadrate | quintile | yod",
+    "void of course | void of course moon | void moon",
+    "venus retrograde | mars retrograde | saturn retrograde | jupiter retrograde | pluto retrograde | neptune retrograde | uranus retrograde | retrograde shadow | shadow period | direct station | stationary | stationing direct",
+    "lunar eclipse | solar eclipse | eclipse season | blood moon | supermoon | blue moon | black moon | harvest moon | wolf moon | balsamic moon",
+    "ingress | transit | transits | progression | progressed moon | pluto in aquarius | age of aquarius | cazimi | combust | lunation | parallel | mutual reception",
+    "equinox | spring equinox | solstice | summer solstice | winter solstice | aries season | leo season | scorpio season | cancer season | gemini season | taurus season | virgo season | libra season | sagittarius season | capricorn season | aquarius season | pisces season",
+    "stellium | syzygy"
+   ],
+   "basic": [
+    "retrograde | mercury retrograde | mercury in retrograde | mercury is in retrograde",
+    "full moon",
+    "new moon",
+    "eclipse | eclipses",
+    "shooting star | meteor shower | falling star",
+    "birthday | horoscope",
+    "moon phase | moon phases | half moon | crescent moon | waxing | waning",
+    "alignment | planets aligning | planets align"
+   ],
+   "wrong": [
+    "super bowl | the oscars | coachella | burning man | comic con",
+    "big bang | black hole | supernova",
+    "daylight savings | daylight saving time | tax season | leap year | black friday",
+    "alien abduction | area 51 | moon landing",
+    "taco tuesday | happy hour",
+    "5g | satellite",
+    "flash mob"
+   ],
+   "lines": {
+    "mercury retrograde": "That's what you say when you forget to reply.",
+    "full moon": "Awooo. We've all blamed it.",
+    "new moon": "Set an intention. Mine is for you to try harder.",
+    "eclipse": "You wore the paper glasses.",
+    "shooting star": "That's a rock. Make a wish.",
+    "birthday": "Everything's not about you, Leo.",
+    "super bowl": "A Sunday-scale event. No.",
+    "big bang": "You went back a little far.",
+    "tax season": "The scariest transit of all.",
+    "moon landing": "One small step in the wrong direction.",
+    "black friday": "Mars in the electronics section.",
+    "taco tuesday": "Weekly. Powerful. Not celestial.",
+    "saturn return": "You turned twenty-nine and quit your job. Correct.",
+    "trine": "Smooth. Easy. Things just work out for you, huh?",
+    "conjunction": "Two planets, one parking space.",
+    "opposition": "You disagree with yourself across a whole sky.",
+    "square": "Tension! Drama! Geometry!",
+    "sextile": "You kept a straight face. I didn't.",
+    "void of course moon": "You won't even buy a sandwich during one.",
+    "venus retrograde": "He texted you. Don't. DON'T.",
+    "equinox": "The day AND the gym.",
+    "lunar eclipse": "Something ended. You wore black. You were ready.",
+    "age of aquarius": "You're humming it. You're HUMMING it.",
+    "cazimi": "In the HEART of the sun?! Who ARE you?",
+    "solar return": "You couldn't just say birthday, could you?"
+   },
+   "fact": {
+    "text": "A Saturn return happens roughly every 29 years, when Saturn returns to where it was at your birth.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "That's why my phone broke.",
+     "You cleared your whole weekend for that once."
+    ],
+    "basic": [
+     "People blame that for everything."
+    ],
+    "unsure": [
+     "How long does that last? Do I cancel things?",
+     "The planets haven't told me about that."
+    ]
+   }
+  }
+ ]
+}

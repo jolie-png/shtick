@@ -1,0 +1,470 @@
+{
+ "id": "dad-at-a-barbecue",
+ "identity": "Dad at a Barbecue",
+ "today": "a dad at a barbecue",
+ "host": {
+  "name": "Marcus",
+  "bio": "has been \"just checking the coals\" for an hour"
+ },
+ "setup": "You put on an apron and told everyone you've got the grill handled. Unfortunately, Marcus is standing right next to it.",
+ "reactions": {
+  "niche": [
+   "Yep. That'll do it.",
+   "Now we're cooking.",
+   "You've hosted. I can tell.",
+   "Okay, chief.",
+   "Hand this person some tongs.",
+   "That's a dad answer. Highest honor."
+  ],
+  "basic": [
+   "That's what the kids' table said.",
+   "You've attended one of these.",
+   "A gas station sells that.",
+   "Store-brand answer.",
+   "You read that off an apron."
+  ],
+  "wrong": [
+   "Step away from the grill.",
+   "Somebody get the kids inside.",
+   "We're ordering pizza.",
+   "Give me the apron."
+  ],
+  "late": [
+   "The burgers are charcoal now.",
+   "I've flipped these twice.",
+   "You're letting the heat out."
+  ]
+ },
+ "questions": [
+  {
+   "lead": "Oh, you're on grill duty?",
+   "ask": "Name something you'd cook on a grill.",
+   "safe": [
+    "corn on the cob",
+    "brisket",
+    "halloumi"
+   ],
+   "niche": [
+    "corn on the cob | corn",
+    "brisket",
+    "halloumi | paneer | cheese",
+    "ribs | spare ribs | baby back ribs | short ribs | beef ribs",
+    "pork chop | pork chops | pork | pork belly | pulled pork | pork shoulder | pork tenderloin",
+    "bratwurst | brat | brats | bratwursts | kielbasa | chorizo | italian sausage",
+    "kebab | kebabs | kabob | kabobs | shish kebab | skewers | satay | yakitori",
+    "shrimp | prawns | lobster | lobster tail | scallops | oysters | octopus | squid | clams",
+    "salmon | fish | tuna | swordfish | trout | mahi mahi | halibut | cod",
+    "lamb | lamb chops | goat | venison | bison | duck | turkey | turkey burger",
+    "zucchini | peppers | bell peppers | onions | onion | asparagus | mushrooms | portobello | eggplant | vegetables | veggies | cauliflower | broccoli | cabbage | romaine | tomatoes | jalapenos | jalapeno poppers | poppers",
+    "pineapple | peaches | watermelon | banana | bananas | fruit",
+    "tofu | tempeh | impossible burger | beyond burger | garden burger",
+    "pizza | flatbread | bread | garlic bread | quesadilla | tortillas | naan",
+    "wings | chicken wings | drumsticks | chicken thighs | chicken legs | beer can chicken",
+    "bacon | ham | spam | bologna",
+    "potato | potatoes | sweet potato | baked potato",
+    "tri tip | flank steak | skirt steak | ribeye | t bone | filet mignon",
+    "smores | marshmallows | marshmallow"
+   ],
+   "basic": [
+    "burger | burgers | hamburger | hamburgers | cheeseburger | cheeseburgers | patties",
+    "hot dog | hot dogs | dogs | weenies | wieners",
+    "steak | steaks | beef | meat",
+    "chicken | chicken breast",
+    "sausage | sausages",
+    "veggie burger | veggie burgers",
+    "barbecue | bbq | food"
+   ],
+   "wrong": [
+    "ice cream | popsicle | popsicles",
+    "soup | cereal | jello",
+    "lawn chair | flip flops | shoes",
+    "my hand | your hand | fingers",
+    "homework | taxes",
+    "ice | ice cubes",
+    "beer | soda | lemonade"
+   ],
+   "lines": {
+    "burger": "Medium well and slightly gray. A classic.",
+    "hot dog | dogs | weenies | wieners": "You've dropped one and served it anyway.",
+    "steak": "How do you like it? Careful.",
+    "chicken": "Dry on the outside, terrifying on the inside.",
+    "sausage": "You named a tube.",
+    "corn": "You forgot it was on there. We all forget it's on there.",
+    "ribs": "Six hours and a whole roll of paper towels.",
+    "brisket": "You were up at four in the morning. Willingly.",
+    "wings": "You've got sauce on your watch.",
+    "shrimp": "They fell through the grates, didn't they?",
+    "salmon": "Somebody's wife asked for that. It's great.",
+    "pineapple": "You had it at a restaurant once and it changed you.",
+    "vegetables": "For the one cousin.",
+    "veggie burger": "You put it on its own little foil. Good man.",
+    "tofu": "You're brave. You're sweating. It's sticking.",
+    "kebab": "Meat on a stick. A perfect idea.",
+    "pizza": "You bought a stone. You used it once.",
+    "ice cream": "It's gone. It was gone before you finished typing.",
+    "soup": "Through the GRATES?",
+    "homework": "I also considered it.",
+    "lobster": "Oh, we're at THAT kind of house.",
+    "halloumi": "Squeaky! You know about squeaky cheese!",
+    "watermelon": "Weird. Fine. Actually good."
+   },
+   "fact": {
+    "text": "Halloumi is a cheese that holds its shape when grilled instead of melting.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You need the good tongs for that.",
+     "The neighbors just looked over the fence."
+    ],
+    "basic": [
+     "It comes in a pack of eight."
+    ],
+    "unsure": [
+     "Is that going to fall through the grates?",
+     "I'll move the burgers over. Just in case."
+    ]
+   }
+  },
+  {
+   "lead": "Sure. And what goes on it?",
+   "ask": "Name something people put on a burger.",
+   "safe": [
+    "caramelized onions",
+    "a fried egg",
+    "blue cheese"
+   ],
+   "niche": [
+    "caramelized onions | grilled onions | onion rings | crispy onions | fried onions | red onion",
+    "fried egg | egg",
+    "blue cheese | swiss | provolone | pepper jack | gouda | brie | american cheese | cheddar | goat cheese | feta",
+    "avocado | guacamole | guac",
+    "aioli | garlic aioli | chipotle mayo | sriracha | sriracha mayo | hot sauce | ranch | thousand island | special sauce | secret sauce | a1 | steak sauce | worcestershire | horseradish | relish",
+    "jalapenos | jalapeno | peppers | roasted peppers | pickled onions | kimchi | coleslaw | slaw | sauerkraut | sprouts | arugula | spinach | kale",
+    "mushrooms | truffle | truffle oil | truffle mayo",
+    "peanut butter | jam | bacon jam | onion jam | chutney | pineapple",
+    "chili | pulled pork | pastrami | spam | another patty | second patty | potato chips | chips | fries | french fries",
+    "salt | pepper | salt and pepper | seasoning",
+    "honey | honey mustard | dijon | dijon mustard",
+    "beetroot | beet | butter"
+   ],
+   "basic": [
+    "ketchup | catsup",
+    "mustard | yellow mustard",
+    "cheese",
+    "lettuce",
+    "tomato | tomatoes",
+    "onion | onions",
+    "pickle | pickles",
+    "mayo | mayonnaise",
+    "bacon",
+    "bun | buns | bread",
+    "barbecue sauce | bbq sauce | bbq | sauce"
+   ],
+   "wrong": [
+    "toothpaste | sunscreen | bug spray",
+    "whipped cream | sprinkles | frosting",
+    "lighter fluid | charcoal | gasoline",
+    "cereal | milk",
+    "glue | glitter",
+    "a hat"
+   ],
+   "lines": {
+    "ketchup | catsup": "You drew a smiley face with it.",
+    "mustard": "On your shirt, mostly.",
+    "cheese": "You put it on too late. It's not melting. It's just sitting there.",
+    "lettuce": "For health.",
+    "tomato": "It slides out. Every time. Every single time.",
+    "onion": "Nobody's kissing you.",
+    "pickle": "You take everyone else's.",
+    "mayo | mayonnaise": "Quietly controversial.",
+    "bacon": "Now it's two meats. Now it's a party.",
+    "bun": "The burger's jacket.",
+    "barbecue sauce": "It's RIGHT there in the name of the party.",
+    "sprinkles": "Whose birthday is it?",
+    "lighter fluid": "THAT'S FOR THE COALS.",
+    "sunscreen": "On YOU. Put it on YOU.",
+    "fried egg": "You've been to a brunch place with one light bulb.",
+    "avocado | guacamole | guac": "That's four more dollars.",
+    "blue cheese": "You're either forty or French.",
+    "caramelized onions": "Forty-five minutes. The recipe lied and said ten.",
+    "peanut butter": "I hate that I believe you.",
+    "jalapenos": "You said \"it's not even hot\" while crying.",
+    "pineapple": "Somebody in this yard is going to fight you.",
+    "truffle": "In a backyard. In cargo shorts.",
+    "chips": "The crunch! You're a genius!",
+    "relish": "For a burger? Bold. Allowed."
+   },
+   "fact": {
+    "text": "Properly caramelizing onions usually takes 45 minutes or more.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You're going to need both hands. And a nap.",
+     "That's how you find out who's a serious person."
+    ],
+    "basic": [
+     "It's already on the picnic table."
+    ],
+    "unsure": [
+     "Is that going ON the burger? On purpose?",
+     "I'll put it on the side. Way on the side."
+    ]
+   }
+  },
+  {
+   "lead": "What'd you tell the butcher?",
+   "ask": "Name a cut of meat.",
+   "safe": [
+    "flank",
+    "tri-tip",
+    "pork shoulder"
+   ],
+   "niche": [
+    "flank | flank steak",
+    "tri tip",
+    "pork shoulder | pork butt | boston butt | picnic shoulder",
+    "skirt | skirt steak | hanger | hanger steak | flat iron | denver steak | denver | bavette | picanha | sirloin cap | coulotte",
+    "chuck | chuck roast | chuck eye | short rib | short ribs | plate ribs",
+    "strip steak | new york strip | strip | ny strip | kansas city strip | porterhouse | t bone | tomahawk | cowboy steak | prime rib | rib roast | rump roast | eye of round | top round | bottom round | london broil | round | rump | shank | osso buco | cross cut shank | oxtail | cheek | beef cheek | tongue",
+    "tenderloin | pork tenderloin | chateaubriand | loin | pork loin | top loin | top sirloin",
+    "pork belly | belly | jowl | guanciale | ham hock | hock | trotter | st louis ribs | spare ribs | baby back ribs | back ribs | country style ribs",
+    "rack of lamb | lamb shank | leg of lamb | lamb shoulder | lamb chop | lamb chops",
+    "thigh | chicken thigh | drumstick | leg quarter | airline breast | spatchcock",
+    "ground chuck | flap | flap meat | plate | point | flat | deckle | burnt ends"
+   ],
+   "basic": [
+    "ribeye",
+    "sirloin",
+    "filet mignon | filet | fillet",
+    "brisket",
+    "ribs | rib",
+    "steak | steaks",
+    "pork chop | pork chops | chop | chops",
+    "chicken breast | breast | chicken wing | wing | wings | leg | drumsticks",
+    "roast | roast beef",
+    "ground beef | hamburger | mince",
+    "bacon | ham"
+   ],
+   "wrong": [
+    "tofu | seitan | veggie burger",
+    "bowl cut | buzz cut | crew cut | haircut | mullet",
+    "paper cut | short cut | jump cut | final cut",
+    "hot dog | nugget | chicken nugget | spam",
+    "hoof | tail feather | beak",
+    "cantaloupe | potato | carrot",
+    "tax cut | pay cut"
+   ],
+   "lines": {
+    "ribeye": "The answer of a man with one answer.",
+    "sirloin": "Sensible. You have a sensible car.",
+    "filet mignon": "Small. Expensive. Needed a sauce.",
+    "brisket": "You said it slowly, like a prayer.",
+    "ribs": "You need a bib.",
+    "steak": "That's... all of them.",
+    "pork chop": "Tuesday. That's a Tuesday.",
+    "chicken breast": "You're meal prepping at a PARTY.",
+    "ground beef": "It's been cut a LOT.",
+    "bacon": "Technically, a belly. You don't care.",
+    "buzz cut": "For the summer. No.",
+    "hot dog": "That's not a cut. That's a mystery.",
+    "nugget": "Which part of the chicken is the nugget?",
+    "tax cut": "Every dad here just nodded. Still no.",
+    "tofu": "The tenderest part of the bean.",
+    "tri tip": "Are you from California? You sound like you're from California.",
+    "flank": "Against the grain, right? RIGHT?",
+    "picanha": "You went to one of the places with the little red and green card.",
+    "skirt": "Fajitas. You're thinking of fajitas. Me too.",
+    "pork shoulder | pork butt | boston butt": "Low, slow, and you'll talk about it for a year.",
+    "tomahawk": "You bought it for the photo.",
+    "oxtail": "Somebody's grandmother taught you that.",
+    "new york strip": "You said it like a waiter.",
+    "hanger": "The butcher's secret. He's furious.",
+    "short ribs": "It snowed and you had red wine."
+   },
+   "fact": {
+    "text": "The hanger steak is sometimes called the butcher's steak, since butchers are said to have kept it for themselves.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You're on a first-name basis with the butcher.",
+     "You pointed at your own back when you said that."
+    ],
+    "basic": [
+     "That's the first thing behind the glass."
+    ],
+    "unsure": [
+     "Where on the animal is that? Use me as the cow.",
+     "The butcher's going to need you to repeat that."
+    ]
+   }
+  },
+  {
+   "lead": "You smell that? Tell me what it is.",
+   "ask": "Name a type of wood used for smoking meat.",
+   "safe": [
+    "post oak",
+    "applewood",
+    "pecan"
+   ],
+   "niche": [
+    "post oak | oak | white oak | red oak | live oak",
+    "applewood | apple",
+    "cherry | cherrywood",
+    "pecan | pecan wood",
+    "maple | maple wood | sugar maple",
+    "alder | alderwood",
+    "peach | peach wood | pear | plum | apricot | orange | orange wood | citrus | lemon | nectarine",
+    "whiskey barrel | bourbon barrel | barrel oak | wine barrel | oak barrel",
+    "almond | walnut | black walnut | chestnut",
+    "olive | olive wood | grapevine | grape | vine",
+    "ash | birch | beech | beechwood | hackberry | mulberry | acacia | kiawe | guava | pimento | pimento wood | binchotan | persimmon"
+   ],
+   "basic": [
+    "hickory",
+    "mesquite",
+    "cedar",
+    "wood chips | chips | charcoal | pellets | firewood | logs",
+    "wood | tree | sticks | hardwood | branches"
+   ],
+   "wrong": [
+    "christmas tree",
+    "plywood | ikea | particle board | a two by four | mdf | drywall",
+    "elijah wood | tiger woods | clint eastwood | natalie wood | reese witherspoon | evan rachel wood",
+    "pressure treated | the fence | the deck",
+    "hollywood",
+    "balsa | popsicle stick",
+    "balsa wood"
+   ],
+   "lines": {
+    "hickory": "Dickory. Dock. Yes.",
+    "mesquite": "Too much of that and everything tastes like a campfire's ghost.",
+    "cedar": "For a plank. For a closet. Fine.",
+    "charcoal": "It USED to be wood.",
+    "wood chips": "From what? The playground?",
+    "tree": "You looked over there and named that.",
+    "elijah wood": "He carried the ring. He's been through enough.",
+    "tiger woods": "He's more of a driver.",
+    "ikea": "It came with a little wrench.",
+    "christmas tree": "You ruined Christmas AND the ribs.",
+    "the deck": "Do not burn the deck.",
+    "applewood": "You read a bacon package. A good one.",
+    "cherry": "It turns everything a gorgeous color. You KNOW.",
+    "oak": "Texas just tipped its hat.",
+    "post oak": "You waited in line for three hours in Austin.",
+    "pecan": "Sweet. Subtle. Nothing like you.",
+    "maple": "Like breakfast, but it's dinner.",
+    "peach": "You're from Georgia or you're lying.",
+    "alder": "Salmon people. Quiet. Capable.",
+    "whiskey barrel": "You paid twenty dollars for that bag of sticks.",
+    "olive": "Did you just get back from Europe?",
+    "hollywood": "That's just hot air."
+   },
+   "fact": {
+    "text": "Softwoods such as pine are avoided for smoking because their resin makes food taste bitter.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You've got an opinion about chunks versus chips.",
+     "I can smell your sweatshirt from here."
+    ],
+    "basic": [
+     "It's on the bag at the hardware store."
+    ],
+    "unsure": [
+     "Are you sure that's not a shelf?",
+     "I'd check with somebody before I breathe that."
+    ]
+   }
+  },
+  {
+   "lead": "Last one, pitmaster.",
+   "ask": "Name a term a serious barbecue person would use.",
+   "safe": [
+    "the stall",
+    "bark",
+    "smoke ring"
+   ],
+   "niche": [
+    "stall | plateau",
+    "bark | crust | pellicle",
+    "smoke ring | ring",
+    "burnt ends | burnt end",
+    "texas crutch | crutch | wrap | wrapped | wrapping | foil boat",
+    "point | flat | deckle | fat cap | trim | trimming | silver skin | membrane",
+    "probe tender | bend test | toothpick test | pull test | thumb test | fall off the bone | bite through | jiggle",
+    "thin blue smoke | blue smoke | dirty smoke | white smoke | clean smoke",
+    "offset | offset smoker | kamado | big green egg | kettle | weber kettle | drum smoker | ugly drum | ugly drum smoker | pellet grill | stick burner | vertical smoker | bullet smoker | pit | firebox | cook chamber",
+    "two zone | two zone fire | indirect | indirect heat | direct heat | reverse sear | snake method | minion method | 3 2 1 | 3 2 1 ribs | three two one | hot and fast | low and slow",
+    "spritz | spritzing | mop | mopping | baste | basting | binder | slather | injection | injecting | brine | brining | dry brine | marinade | marinate | dry rub | rub",
+    "render | rendering | rendered | carryover | carryover cooking | resting | rest | faux cambro | tallow | beef tallow | wagyu | prime grade | choice grade | maillard | maillard reaction",
+    "chopped | sliced | moist | lean | whole hog | competition style | turn in box | flare up | flare ups"
+   ],
+   "basic": [
+    "smoker | smoke | smoked | smoking",
+    "pitmaster | grill master",
+    "juicy | tender | crispy | seasoning | sauce | sauced",
+    "medium rare | rare | well done | medium | medium well",
+    "sear | searing | char | charred | grill marks | marinated",
+    "brisket | ribs | pulled pork",
+    "slow cooked | slow and low | slow",
+    "flip | flipping"
+   ],
+   "wrong": [
+    "al dente | souffle | julienne | sushi grade | deconstructed",
+    "touchdown | home run | birdie",
+    "gluten free | low fat | microwave safe",
+    "defrost button | popcorn button",
+    "ollie | kickflip",
+    "namaste",
+    "shaken not stirred"
+   ],
+   "lines": {
+    "medium rare": "That's how you order it. Not how you talk about it.",
+    "sear": "You love the noise. Everyone loves the noise.",
+    "juicy": "Descriptive. Moist, even.",
+    "pitmaster": "You named yourself.",
+    "grill master": "It's on the apron. You bought the apron.",
+    "tender": "Like your feelings right now.",
+    "smoke": "It follows you around the yard. Every time.",
+    "al dente": "That's noodles.",
+    "popcorn button": "You've never cooked anything, have you?",
+    "kickflip": "You used to be cool.",
+    "namaste": "The brisket in me honors the brisket in you. No.",
+    "bark | crust": "Woof. Yes. The good crunchy part.",
+    "stall | plateau": "Six hours at one sixty-five. You stared at it. You nearly cried.",
+    "smoke ring": "Pink and proud. You showed it to strangers.",
+    "burnt ends": "You ate them before anyone knew they existed.",
+    "texas crutch": "You wrapped it. No shame. A little shame.",
+    "probe tender": "Like butter. You've SAID \"like butter.\"",
+    "thin blue smoke": "You can tell the good smoke. You're one of the old ones.",
+    "reverse sear": "You explain this to people who didn't ask.",
+    "spritz": "Apple juice in a spray bottle. Every hour. Like a plant.",
+    "tallow": "You got that from the internet and it WORKS.",
+    "low and slow": "You just became everyone's uncle.",
+    "fat cap": "Up or down? Don't answer. Not here.",
+    "3 2 1": "You count your ribs. Beautiful."
+   },
+   "fact": {
+    "text": "\"The stall\" is when a large cut stops rising in temperature for hours because moisture evaporating from the surface cools it.",
+    "status": "needs review"
+   },
+   "says": {
+    "niche": [
+     "You just rested a brisket in your mind.",
+     "You've said that at two in the morning, holding a flashlight."
+    ],
+    "basic": [
+     "They say that on the commercial."
+    ],
+    "unsure": [
+     "Is that a barbecue word or a back injury?",
+     "I just nodded and closed the lid."
+    ]
+   }
+  }
+ ]
+}
