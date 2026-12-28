@@ -4,7 +4,7 @@ a daily browser game about trying on different shticks, aka pretending to be som
  
 you've told everyone at the party you're, say, a Formula 1 superfan. marcus actually knows his stuff, and he has questions. prove it... or just don't get caught.
  
-play the beta version on github pages!
+**[play the beta version on github pages!](https://jolie-png.github.io/shtick/)**
 
 ## how to play
  
