@@ -650,7 +650,7 @@
   $('picclose').addEventListener('click', closePicture);
   $('pic').addEventListener('keydown', e => { if (e.key === 'Escape') closePicture(); });
   $('picshare').addEventListener('click', async () => {
-    try { await navigator.share({ files: [picFile], text: shareText() }); } catch (e) { if (e.name !== 'AbortError') $('picshare').classList.add('hidden'); }
+    try { await navigator.share({ files: [picFile], text: shareText() }); } catch (e) { const b = $('picshare'); if (e.name === 'AbortError' || e.name === 'InvalidStateError') return; b.textContent = 'couldn’t share, save it instead'; say(b.textContent); clearTimeout(b.timer); b.timer = setTimeout(() => { b.textContent = 'share picture'; }, 3000); }
   });
   $('playtest').addEventListener('submit', e => { e.preventDefault(); copy($('report'), report()); });
   $('start').addEventListener('click', () => fromHome ? fromHome() : begin(false));
