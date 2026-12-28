@@ -1,0 +1,286 @@
+/* Only the letters in Marcus's line, a touch lighter than 600. Changing the line means making this file again. */
+@font-face { font-family: "Bricolage Line"; font-weight: 600; font-display: swap; src: url(../fonts/bricolage-grotesque-558.woff2) format("woff2"); }
+@font-face { font-family: Bricolage; font-weight: 400; font-display: swap; src: url(../fonts/bricolage-grotesque-400.woff2) format("woff2"); }
+@font-face { font-family: Bricolage; font-weight: 600; font-display: swap; src: url(../fonts/bricolage-grotesque-600.woff2) format("woff2"); }
+@font-face { font-family: Bricolage; font-weight: 700; font-display: swap; src: url(../fonts/bricolage-grotesque-700.woff2) format("woff2"); }
+@font-face { font-family: Bricolage; font-weight: 800; font-display: swap; src: url(../fonts/bricolage-grotesque-800.woff2) format("woff2"); }
+@font-face { font-family: Shantell; font-weight: 500; font-display: swap; src: url(../fonts/shantell-sans-500.woff2) format("woff2"); }
+@font-face { font-family: Shantell; font-weight: 700; font-display: swap; src: url(../fonts/shantell-sans-700.woff2) format("woff2"); }
+
+:root { --ink: #1f1a14; --quiet: #6b655d; --empty: #e8e8e8; --believed: #ffc93c; --suspicious: #ff9238; --exposed: #f4604a; --paper: #fff; color-scheme: light; }
+.dark { --ink: #f4eee4; --quiet: #aaa196; --empty: #3b3630; --paper: #1a1714; color-scheme: dark; }
+.dark :is(.sticker, .label, .peel) { --ink: #1f1a14; color: var(--ink); } /* name tags are paper, whatever the light */
+
+* { box-sizing: border-box; }
+html { background: var(--paper); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; overflow-x: clip; color: var(--ink); font: 400 18px/1.45 Bricolage, system-ui, sans-serif; -webkit-tap-highlight-color: transparent; }
+main {
+  max-width: 480px; min-height: 100vh; min-height: min(100dvh, 860px); margin: auto; display: flex; flex-direction: column;
+  padding: max(22px, env(safe-area-inset-top)) max(24px, env(safe-area-inset-right)) max(28px, env(safe-area-inset-bottom)) max(24px, env(safe-area-inset-left));
+}
+header { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; font-size: 16px; }
+header b { font-weight: 800; font-size: 24px; line-height: 1.3; letter-spacing: -.5px; }
+#logo { margin: -10px -8px; padding: 10px 8px; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; cursor: pointer; }
+#edition { color: var(--quiet); }
+/* Every screen fills the page, so the main button can sit at the bottom. */
+section, #after, #doubt, #close, .uhoh { flex: 1 0 auto; display: flex; flex-direction: column; }
+p { margin: 0; }
+h1, .big { margin: 0; font-weight: 800; font-size: clamp(27px, 8.7vw, 34px); line-height: 1.12; letter-spacing: -.7px; text-wrap: balance; overflow-wrap: anywhere; }
+.big { font-weight: 700; font-size: clamp(26px, calc(8.7vw - 1px), 33px); } /* questions and comebacks */
+h1:focus, .big:focus { outline: 0; }
+
+/* Handwriting is only for name tags and for what the player says. */
+.hand { font-family: Shantell, cursive; font-weight: 700; letter-spacing: 0; overflow-wrap: anywhere; }
+
+/* Back to the start page, from anywhere. The negative margin gives it a big tap area without making the header taller. */
+.top { display: flex; align-items: baseline; gap: 14px; }
+.top .link { min-height: 44px; margin: -12px 0; padding: 0 6px; font-size: 16px; line-height: 1.3; }
+#gear { margin-right: -6px !important; }
+/* The round so far: one pill per question. */
+#pills { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; margin-top: 12px; }
+#pills i { height: 6px; border-radius: 3px; background: var(--empty); transition: background-color .3s ease; }
+#pills .now { background: var(--quiet); }
+#pills .believed { background: var(--believed); }
+#pills .suspicious { background: var(--suspicious); }
+#pills .exposed { background: var(--exposed); }
+
+/* Settings: a tick for believed, a question mark for suspicious, a cross for exposed. */
+.shapes #pills i { height: 18px; border-radius: 9px; display: grid; place-items: center; font: 800 14px/1 Bricolage, sans-serif; color: #1f1a14; }
+.shapes #pills .believed::after { content: ""; width: 5px; height: 9px; margin-top: -3px; border: solid; border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
+.shapes #pills .suspicious::after { content: "?"; }
+.shapes #pills .exposed::after { content: ""; width: 11px; height: 11px; background: linear-gradient(currentColor, currentColor) center / 100% 2.5px no-repeat, linear-gradient(currentColor, currentColor) center / 2.5px 100% no-repeat; transform: rotate(45deg); }
+
+.face { display: block; flex: none; overflow: visible; }
+.face * { fill: none; stroke: var(--ink); stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
+.face .dot { fill: var(--ink); stroke: none; }
+
+/* The big name tag, with Marcus peeking over it: the start, and a win. */
+.badge { width: 100%; max-width: 342px; margin: 0 auto; }
+/* Marcus leans in from the edge of the screen, so nobody thinks the tag is his. On a wide screen he stops beside it. */
+.side { position: relative; width: 54%; aspect-ratio: 1.06; min-height: 0; margin-left: calc(50% + min(50vw, 250px) - 38%); }
+@media (max-width: 480px) { #intro, #result { margin-inline: -24px; padding-inline: 24px; overflow-x: clip; } } /* cut off by the screen, without letting the page scroll sideways */
+.side .face { width: 100%; height: auto; transform: rotate(-16deg); }
+.sticker { position: relative; container-type: inline-size; width: 96.5%; margin: 0 auto; border: 3px solid var(--ink); border-radius: 24px; background: var(--believed); overflow: hidden; text-align: center; transform: rotate(-4deg); }
+.sticker .hello { padding: 14px 12px 0; font-weight: 800; font-size: 38px; line-height: 1; letter-spacing: 1px; }
+.sticker .sub { padding: 5px 12px 13px; font-weight: 600; font-size: 17px; line-height: 1.2; }
+.sticker .name { min-height: 106px; display: flex; align-items: center; justify-content: center; padding: 14px 8px 18px; border: solid var(--ink); border-width: 3px 0; background: #fff; font-size: 34px; font-size: clamp(18px, calc(158cqi / var(--n, 13)), 42px); line-height: 1.12; text-wrap: balance; }
+.sticker::after { content: ""; display: block; height: 22px; }
+
+/* The first time you ever play, Marcus gets introduced. After that he just says his line. */
+.badge { position: relative; }
+:is(#meet, #quip) { position: absolute; right: 86%; top: 24%; width: 107px; white-space: nowrap; font-size: 15px; line-height: 1.25; opacity: 0; transform: translateY(5px); transition: opacity .3s ease, transform .3s ease; pointer-events: none; }
+:is(#meet, #quip) b { display: block; font-weight: 700; }
+#meet svg { display: block; width: 34px; height: 30px; margin: 3px 6px 0 auto; overflow: visible; transform: scaleX(-1); }
+:is(#meet, #quip) path { fill: none; stroke: var(--ink); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+:is(#meet, #quip).on { opacity: 1; transform: none; }
+#quip b { font-family: "Bricolage Line", Bricolage, sans-serif; font-weight: 600; }
+#quip { width: max-content; }
+#quip svg { display: block; width: 20px; height: 16px; margin: 5px -4px 0 auto; transform: scaleX(-1); }
+@media (max-width: 340px) { :is(#meet, #quip) { top: 8%; font-size: 14px; } #meet { width: 98px; } }
+
+#intro { padding-top: clamp(12px, 5.5vh, 48px); }
+.uhoh { padding-top: clamp(40px, 7.5vh, 64px); }
+#intro .uhoh { text-align: center; }
+#setup { text-wrap: balance; }
+#fake { margin-top: 14px; font-weight: 800; }
+.how { margin-top: 10px; }
+/* The tag settles, then the story, and only then Marcus. */
+.revealing :is(.uhoh, .side) { visibility: hidden; }
+.revealing #shown { opacity: .5; white-space: nowrap; transition: opacity .18s ease; }
+.revealing.blank #shown { opacity: 0; } /* "yourself..." fades before the real one is written in */
+.land .sticker { animation: thump .5s ease-out; }
+.land #shown { animation: written .42s cubic-bezier(.2, 1.4, .4, 1); }
+.land .badge .face { animation: peek .55s 1.2s cubic-bezier(.2, 1.35, .4, 1) backwards; }
+.land .uhoh { animation: rise .4s .5s ease-out backwards; }
+@keyframes thump { 0% { transform: rotate(-4deg); } 40% { transform: rotate(-5.2deg) scale(1.035); } 100% { transform: rotate(-4deg); } }
+@keyframes written { from { opacity: 0; transform: scale(.86); } 60% { opacity: 1; } }
+@keyframes slap { from { transform: scale(1.18) rotate(5deg); } }
+@keyframes peek { from { transform: translateX(100%) rotate(4deg); opacity: 0; } 25% { opacity: 1; } }
+@keyframes glide { from { transform: translateX(32%) rotate(-4deg); opacity: 0; } 60% { opacity: 1; } }
+@media (min-width: 481px) { .land .badge .face { animation-name: glide; } } /* no edge to come from on a wide screen */
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+
+/* Marcus, eyeing the tag you wear while playing. It peels, tilts and warms up as he gets suspicious. */
+.who { display: flex; align-items: center; justify-content: space-between; width: 100%; max-width: 342px; margin: clamp(26px, 4.8vh, 42px) 0 0; }
+.who #face { flex: none; width: 45.6%; margin-left: -6.9%; }
+.who .face { width: 100%; height: auto; }
+#tag { position: relative; container-type: inline-size; flex: none; width: 51.5%; transform: rotate(2deg); transition: transform .35s cubic-bezier(.2, 1.6, .4, 1); --peel: 0px; --color: var(--believed); }
+.label { border: 3px solid var(--ink); border-radius: 16px; background: var(--color); overflow: hidden; text-align: center; transition: background-color .3s ease; clip-path: polygon(var(--peel) 0, 100% 0, 100% 100%, 0 100%, 0 var(--peel)); }
+.label .hello { padding: 6px 0 5px; font-weight: 800; font-size: 17px; font-size: clamp(11px, 10cqi, 17px); line-height: 1; letter-spacing: .5px; }
+#wearing { padding: 8cqi 2px 9cqi; border: solid var(--ink); border-width: 3px 0; background: #fff; font-size: 20px; font-size: clamp(12px, calc(147cqi / var(--n, 13)), 22px); line-height: 1.12; text-wrap: balance; }
+.label::after { content: ""; display: block; height: 11px; }
+.peel { display: none; position: absolute; left: 0; top: 0; width: calc(var(--peel) * 1.087); height: auto; overflow: visible; }
+.peel path { fill: #fff; stroke: var(--ink); stroke-width: 3; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+:is(.slip, .slipping, .off) .peel { display: block; }
+:is(.slip, .slipping, .off) .hello { padding-left: 19cqi; }
+#tag.slip { transform: rotate(13deg); --color: var(--suspicious); }
+#tag.slipping { transform: rotate(18deg) translateY(4px); --color: var(--suspicious); }
+#tag.off { transform: rotate(24deg) translateY(10px); --color: var(--exposed); }
+:is(.slip, .slipping, .off) :is(.label, .peel) { --peel: 26cqi; }
+#tag.stuck { animation: stick .35s cubic-bezier(.2, 1.6, .4, 1); }
+@keyframes stick { from { transform: scale(1.08) rotate(-8deg); opacity: 0; } }
+
+.lead { margin: 38px 0 6px; font-size: 17.5px; color: var(--quiet); line-height: 1.4; overflow-wrap: anywhere; }
+.lead .hand { font-size: 20px; color: var(--ink); }
+#note, :is(#doubt, #close) .hint { margin-top: 18px; }
+/* The one real bluff: stand by an answer he's never heard of. */
+#heard { margin-top: 2px; }
+#heard b { color: var(--ink); font-weight: 700; }
+:is(#doubt, #close) .link { align-self: center; margin-top: 8px; }
+#doubt.staring :is(.hint, button) { visibility: hidden; }
+
+button { font: inherit; color: inherit; cursor: pointer; touch-action: manipulation; }
+.go { display: block; width: 100%; min-height: 56px; padding: 12px 20px; border: 0; border-radius: 14px; background: var(--ink); color: var(--paper); font-weight: 600; font-size: 18px; }
+.go:active { transform: translateY(1px); }
+.gap { flex: 1 0 28px; }
+.link { background: none; border: 0; padding: 11px 4px; min-height: 44px; text-decoration: underline; text-underline-offset: 4px; }
+a { color: inherit; text-underline-offset: 4px; }
+.row { display: flex; flex-wrap: wrap; align-items: center; column-gap: 10px; }
+.row .go { width: auto; min-height: 48px; }
+
+#form { margin-top: clamp(16px, 5vh, 44px); }
+.line { display: flex; align-items: baseline; gap: 8px; }
+input {
+  flex: 1; min-width: 0; height: 47px; font: 500 24px/1.45 Shantell, cursive; color: inherit; background: none;
+  border: 0; border-radius: 0; padding: 0; outline: 0; caret-color: var(--ink); appearance: none;
+}
+input::placeholder { color: var(--quiet); opacity: 1; }
+.line { padding-bottom: 8px; align-items: center; }
+#say { flex: none; min-height: 44px; padding: 6px 16px; border: 2px solid var(--ink); border-radius: 12px; background: var(--ink); color: var(--paper); font-size: 17px; font-weight: 600; text-decoration: none; white-space: nowrap; transition: background-color .15s, color .15s, border-color .15s; }
+#answer:placeholder-shown + #say { border-color: var(--empty); background: none; color: var(--quiet); } /* nothing to say yet */
+/* The underline is the timer. */
+.fuse { height: 5px; border-radius: 5px; background: var(--empty); overflow: hidden; }
+.fuse i { display: block; height: 100%; border-radius: 5px; background: var(--ink); transform-origin: left; }
+.under { display: flex; justify-content: space-between; gap: 16px; }
+/* An answer that can't be used: the box shakes and empties. */
+.shake .line, .shake .fuse { animation: shake .4s ease-in-out; }
+@keyframes shake { 15%, 55% { transform: translateX(-9px); } 35%, 75% { transform: translateX(9px); } 90% { transform: translateX(-3px); } }
+#huh { display: block; margin-top: 10px; font-size: 16px; min-height: 46px; }
+/* The last five seconds. */
+#count { flex: none; margin-top: 6px; font-weight: 700; font-size: 22px; line-height: 1.3; font-variant-numeric: tabular-nums; color: var(--exposed); }
+#count.beat { animation: beat .35s ease-out; }
+@keyframes beat { from { transform: scale(1.35); } }
+.fuse i { transition: background-color .2s ease; }
+.hurry .fuse i { background: var(--exposed); }
+
+/* Caught: the tag falls off, and someone has corrected it. */
+.fallen { position: relative; width: 100%; max-width: 342px; margin: 0 auto; padding: 0 0 22px; }
+.fallen .side { width: 47%; aspect-ratio: 1.36; margin-left: calc(50% + min(50vw, 250px) - 33%); }
+.fallen .sticker { width: 77%; margin: 0 0 0 6%; border-radius: 19px; background: var(--exposed); transform: rotate(-9deg); }
+.fallen .hello { padding: 8px 0 7px; font-size: 22px; letter-spacing: .6px; }
+.fallen .name { display: block; min-height: 0; padding: 12px 8px 14px; font-size: 44px; line-height: 1.1; }
+.was { position: relative; display: inline-block; margin-bottom: 2px; font-size: 18px; font-size: clamp(15px, calc(150cqi / var(--n, 13)), 26px); line-height: 1.2; }
+.was svg { position: absolute; left: -4%; top: 8%; width: 108%; height: 84%; overflow: visible; }
+.was path { fill: none; stroke: var(--ink); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.fresh .fallen .sticker { animation: drop .5s cubic-bezier(.3, 1.4, .5, 1); }
+.fresh .badge .sticker { animation: slap .45s cubic-bezier(.2, 1.6, .4, 1); }
+@keyframes drop { from { transform: translateY(-46px) rotate(6deg); } }
+
+#result { padding-top: clamp(14px, 6vh, 52px); }
+#ending { margin-top: 32px; text-align: center; }
+#endtag:has(.fallen) + #ending { font-weight: 700; } /* "Exposed." is a touch lighter than a win */
+#detail { margin-top: 10px; text-align: center; text-wrap: balance; }
+#detail .hand { overflow-wrap: anywhere; }
+#result > .gap { min-height: 24px; }
+.after { margin-top: 10px; font-size: 16px; text-align: center; color: var(--quiet); }
+#countdown { display: inline-block; padding: 11px 0; }
+.after .link, .after a { color: var(--ink); }
+.after a { display: inline-block; padding: 10px 8px; }
+
+details { font-size: 16px; }
+summary { width: fit-content; min-height: 44px; padding: 10px 4px; cursor: pointer; list-style: none; text-decoration: underline; text-underline-offset: 4px; }
+summary::-webkit-details-marker { display: none; }
+.how summary { margin: 0 auto; }
+.how p { padding-bottom: 20px; text-wrap: balance; }
+#more summary { margin: 0 auto; }
+#more > div { padding: 18px 0 24px; display: grid; gap: 22px; text-align: center; text-wrap: balance; }
+#more h2 { margin: 0 0 4px; font-size: 18px; font-weight: 700; }
+#more summary::after { content: ""; display: inline-block; width: 8px; height: 8px; margin: 0 4px 3px 11px; border: solid var(--ink); border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform .2s ease; }
+#more[open] > summary::after { transform: translateY(4px) rotate(-135deg); }
+#recap { list-style: none; padding: 0; margin: 0; }
+#recap li { margin-top: 30px; overflow-wrap: anywhere; }
+#recap b { display: block; font-weight: 700; font-size: 18px; }
+#recap p { margin-top: 8px; }
+#recap .link { font-size: 16px; line-height: 1.45; padding: 10px 6px; margin: -10px 0; min-height: 0; }
+.kind { display: table; margin: 14px auto 4px; padding: 1px 10px; border-radius: 9px; font-size: 15px; font-weight: 600; color: #1f1a14; background: var(--believed); }
+.kind.meh { background: var(--suspicious); }
+#scene p { overflow-wrap: anywhere; }
+#shim { font-weight: 600; font-size: 18px; }
+/* Opens under the share button. */
+#sharing { margin-top: 12px; padding: 8px 14px; border: 2px solid var(--empty); border-radius: 14px; font-size: 16px; text-align: center; }
+#sharing .row { justify-content: center; column-gap: 18px; }
+.posts { line-height: 2.4; text-wrap: balance; }
+.posts a { padding: 10px 0; }
+a.link { display: inline-block; }
+#pic { margin-top: 2px; }
+#picclose { display: grid; place-items: center; width: 44px; height: 44px; margin: 0 -8px 0 auto; padding: 0; border: 0; background: none; }
+#picclose svg { width: 16px; height: 16px; fill: none; stroke: var(--ink); stroke-width: 2.2; stroke-linecap: round; }
+#pic img { display: block; width: min(100%, 300px); border-radius: 14px; border: 2px solid var(--ink); margin: 0 auto 12px; }
+#pic .row { margin-top: 10px; }
+#playtest { display: grid; gap: 12px; }
+select, textarea { font: inherit; color: inherit; background: none; border: 2px solid var(--ink); border-radius: 10px; width: 100%; padding: 10px; }
+/* The settings page covers whatever screen you were on, and leaves it exactly as it was. */
+.setting main > :not(header, #settings, #help, .sr), .setting :is(#home, #edition, #susp) { display: none; }
+#settings { padding-top: 28px; }
+#help { padding-top: 36px; }
+#help p { margin-top: 16px; }
+#ask-how { display: grid; place-items: center; position: relative; min-width: 44px; padding: 0 !important; line-height: 1 !important; font-weight: 700; font-size: 18px !important; text-decoration: none; }
+.top:has(#ask-how) { align-items: center; gap: 4px; }
+.set { display: flex; justify-content: space-between; align-items: center; gap: 20px; min-height: 64px; padding: 14px 0; border-bottom: 2px solid var(--empty); cursor: pointer; }
+.set small { display: block; font-size: 15px; line-height: 1.35; color: var(--quiet); }
+.set input { flex: none; position: relative; width: 48px; height: 28px; margin: 0; border-radius: 14px; background: var(--quiet); cursor: pointer; transition: background-color .15s; }
+.set input::after { content: ""; position: absolute; left: 4px; top: 4px; width: 20px; height: 20px; border-radius: 50%; background: var(--paper); transition: transform .15s; }
+.set input:checked { background: var(--ink); }
+.set input:checked::after { transform: translateX(20px); }
+#settings .how { margin: 0; border-bottom: 2px solid var(--empty); font-size: 18px; }
+#settings .how summary { display: flex; align-items: center; width: 100%; min-height: 64px; margin: 0; padding: 0; }
+#settings .how p { padding-bottom: 18px; font-size: 16px; text-wrap: wrap; }
+
+#message { padding-top: clamp(20px, 8vh, 72px); }
+#message .face { width: 104px; height: 104px; margin: 0 0 14px -20px; }
+#mtext { margin-top: 12px; }
+
+/* While a phone keyboard is open, make room for the question and the answer. */
+.typing main { padding-top: max(10px, env(safe-area-inset-top)); }
+.typing #pills { margin-top: 6px; }
+.typing .who { max-width: 236px; margin: 12px 0 0; }
+.typing .label .hello { padding-block: 3px 2px; }
+.typing .label::after { height: 6px; }
+.typing .lead { margin: 16px 0 2px; font-size: 15.5px; }
+.typing .big { font-size: clamp(20px, calc(6.4vw - 1px), 24px); }
+.typing #form { margin-top: 6px; }
+.typing input { height: 44px; }
+.typing #huh { margin-top: 6px; }
+.tight main { padding-top: max(6px, env(safe-area-inset-top)); }
+.tight #pills { margin-top: 2px; }
+.tight .who { max-width: 200px; margin-top: 6px; }
+.tight .lead { margin-top: 8px; }
+.tight #form { margin-top: 2px; }
+.tiny .who, .bare header { display: none; }
+#answer { -webkit-appearance: none; appearance: none; }
+#answer::-webkit-search-cancel-button, #answer::-webkit-search-decoration { display: none; }
+/* Phones with the browser's bars showing: everything a bit smaller, so the main button is always on screen. */
+@media (max-height: 740px) {
+  main { padding-bottom: max(16px, env(safe-area-inset-bottom)); }
+  .badge { max-width: 256px; } .side { aspect-ratio: 1.42; }
+  .badge .hello { padding-top: 10px; font-size: 30px; }
+  .badge .sub { padding: 3px 8px 9px; font-size: 14px; }
+  .badge .name { min-height: 78px; padding: 8px 8px 12px; }
+  .badge .sticker::after { height: 14px; }
+  .fallen { max-width: 326px; padding: 0 0 14px; } .fallen .hello { padding: 6px 0 5px; font-size: 20px; } .fallen .name { padding: 8px 8px 10px; font-size: 38px; } .fallen .was { font-size: clamp(14px, calc(130cqi / var(--n, 13)), 22px); } .fallen .sticker::after { height: 14px; }
+  .uhoh { padding-top: 40px; } #setup, #fake { font-size: 17px; } .how { margin-top: 2px; } .gap { flex-basis: 12px; }
+  #result { padding-top: 14px; } #ending { margin-top: 18px; } #detail { margin-top: 6px; } .after { margin-top: 2px; }
+  .who { max-width: 280px; margin-top: 28px; } .lead { margin-top: 32px; }
+}
+@media (max-height: 600px) { .badge { max-width: 200px; } .badge .hello { font-size: 24px; } .badge .sub { font-size: 12px; } .badge .name { min-height: 58px; } .uhoh { padding-top: 24px; } #setup, #fake { font-size: 16px; line-height: 1.35; } #fake { margin-top: 8px; } .fallen { max-width: 264px; } .fallen .name { padding: 5px 8px 7px; font-size: 30px; } .fallen .hello { font-size: 17px; } .fallen .sticker::after { height: 11px; } }
+@media (max-height: 520px) and (orientation: landscape) { .who { max-width: 200px; margin-top: 4px; } #form { margin-top: 8px; } }
+
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.hidden { display: none !important; }
+:is(button, summary, a, select, textarea, .set input):focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 12px; }
+
+@keyframes nod { 35% { transform: translateY(-7px) rotate(-3deg); } 70% { transform: translateY(2px); } }
+@keyframes no { 20% { transform: translateX(-6px); } 45% { transform: translateX(6px); } 70% { transform: translateX(-3px); } }
+.nod { animation: nod .4s ease-out; }
+.no { animation: no .4s ease-out; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

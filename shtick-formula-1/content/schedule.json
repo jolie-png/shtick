@@ -1,0 +1,15 @@
+{
+  "siteUrl": "",
+  "feedbackUrl": "",
+  "statsUrl": "",
+  "previewFrom": "",
+  "days": [
+    {
+      "date": "2027-01-11",
+      "puzzle": "formula-1-superfan",
+      "tease": "Tomorrow, be quick."
+    }
+  ],
+  "replay": true,
+  "pinned": "formula-1-superfan"
+}

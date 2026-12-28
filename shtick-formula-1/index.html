@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Shtick</title>
+<meta name="description" content="Prove it. Or just don't get caught. A daily game about pretending to be someone you're not.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shtick">
+<meta property="og:description" content="Prove it. Or just don't get caught.">
+<!-- After you know your address, make this a full URL (https://...) so link previews show the picture. -->
+<meta property="og:image" content="icons/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="preload" href="fonts/bricolage-grotesque-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/shantell-sans-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>/* Dark mode goes on before anything is drawn, so the page never flashes white. */
+try { if (JSON.parse(localStorage.getItem("shtick:settings")).dark) document.documentElement.classList.add("dark"); } catch (e) { /* nothing saved yet */ }</script>
+</head>
+<body>
+<main>
+<header><b>shtick</b><span class="top"><button class="link hidden" id="home">replay</button><span id="edition"></span><button class="link" id="ask-how" aria-label="how to play" aria-expanded="false">?</button><button class="link" id="gear" aria-expanded="false">settings</button></span></header>
+<div id="pills" class="hidden" role="img"></div>
+<noscript><p style="margin-top:40px">This game needs JavaScript. Marcus insists.</p></noscript>
+
+<section id="intro" class="hidden">
+  <div class="badge">
+    <div class="side">
+      <div id="lurk" data-face="lean"></div>
+      <p id="quip"><b>Oh yeah?<br>Name five.</b><svg viewBox="0 0 20 16" aria-hidden="true"><path d="M16 1C14 8 9 13 1 15"/></svg></p>
+      <p id="meet" aria-hidden="true"><b>this is Marcus.</b>he knows things.<svg viewBox="0 0 34 30"><path d="M27 2C27 15 19 22 4 22M11 15L4 22L12 28"/></svg></p>
+    </div>
+    <div class="sticker">
+      <p class="hello" aria-hidden="true">HELLO</p>
+      <p class="sub" aria-hidden="true">tonight I'm pretending to be</p>
+      <h1 id="role" tabindex="-1" class="name hand"><span id="shown" aria-hidden="true"></span><span id="really" class="sr"></span></h1>
+    </div>
+  </div>
+  <div class="uhoh">
+    <p id="setup"></p>
+    <p id="fake">Prove it. Or just don't get caught.</p>
+      <div class="gap"></div>
+    <button class="go" id="start">shtick it on</button>
+  </div>
+</section>
+
+<section id="game" class="hidden">
+  <div class="who">
+    <div id="face"></div>
+    <div id="tag" role="img">
+      <div class="label"><p class="hello">HELLO</p><p id="wearing" class="hand"></p></div>
+      <svg class="peel" viewBox="0 0 50 50" aria-hidden="true"><path d="M46 1.5L1.5 46L33 43C40 42 42 40 43 33z"/></svg>
+    </div>
+  </div>
+  <div id="asking">
+    <p class="lead" id="said"></p>
+    <p class="big" id="ask" role="heading" aria-level="1"></p>
+    <form id="form" autocomplete="off">
+      <div class="line">
+        <input id="answer" name="search" type="search" maxlength="60" aria-labelledby="said ask" aria-describedby="huh" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" placeholder="uh...">
+        <button class="link" id="say">say it</button>
+      </div>
+      <div class="fuse" aria-hidden="true"><i id="time"></i></div>
+      <div class="under"><span id="huh" role="status"></span><span id="count" aria-hidden="true"></span></div><span id="clock" class="sr" aria-hidden="true"></span>
+    </form>
+  </div>
+  <div id="close" class="hidden">
+    <p class="lead" id="typed"></p>
+    <p class="big" id="guess" role="heading" aria-level="1"></p>
+    <p class="hint">It's loud in here. Is that what you said?</p>
+    <div class="gap"></div>
+    <button class="go" id="yeah">yeah</button>
+    <button class="link" id="nope">no</button>
+  </div>
+  <div id="doubt" class="hidden">
+    <p class="lead" id="claim"></p>
+    <p class="big" id="what" role="heading" aria-level="1"></p>
+    <p class="hint">He's not so sure about that. Are you?</p>
+    <div class="gap"></div>
+    <button class="go" id="stand">stand by it</button>
+    <button class="link" id="change">change it, save your bluff</button>
+  </div>
+  <div id="after" class="hidden">
+    <p class="lead" id="yours"></p>
+    <p class="lead hidden" id="heard"></p>
+    <p class="big" id="react" role="heading" aria-level="1"></p>
+    <p id="note"></p>
+    <div class="gap"></div>
+    <button class="go" id="next"></button>
+  </div>
+</section>
+
+<section id="result" class="hidden">
+  <div id="endtag"></div>
+  <h1 id="ending" tabindex="-1"></h1>
+  <p id="detail"></p>
+  <div class="gap"></div>
+  <button class="go" id="share"></button>
+  <div id="sharing" class="hidden">
+    <div class="row"><button class="link" id="picture">make a picture</button><button class="link" id="joke">copy w/ the joke</button></div>
+    <div id="pic" class="hidden"><button id="picclose" aria-label="Close the picture"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14"/></svg></button><img id="picimg" alt=""><p>For Instagram and TikTok, save this and post it. On a phone, you can also press and hold it.</p><div class="row"><button class="go" id="picshare">share picture</button><a class="link" id="picsave" download="shtick.png">save picture</a></div></div>
+    <p class="posts">Post it on <span id="posts"></span></p>
+  </div>
+  <p class="after"><span id="countdown"></span> <button class="link" id="again">replay</button></p>
+  <details id="more"><summary id="extras">streaks and answers</summary><div>
+    <div>
+      <h2 id="streaks"></h2>
+      <p id="line"></p>
+      <p id="crowd" class="hidden"></p>
+      <p id="saving" class="hidden">Your browser isn't saving anything, so this streak won't stick.</p>
+    </div>
+    <div id="scene" class="hidden"><p id="sme"></p><p id="shim"></p></div>
+    <ul id="recap"></ul>
+  </div></details>
+  <form id="playtest" class="hidden">
+    <p><b>You're a playtester. Thank you.</b></p>
+    <p><label for="known">How well did you know this topic?</label><br><select id="known" required><option value="">Pick one</option><option value="1">Barely</option><option value="2">A little</option><option value="3">Really well</option></select></p>
+    <p><label for="unfair">Was any answer graded unfairly?</label><br><textarea id="unfair" rows="2" maxlength="300"></textarea></p>
+    <button class="go" id="report">Copy my report</button>
+  </form>
+</section>
+
+<section id="settings" class="hidden">
+  <h1 class="sr">Settings</h1>
+  <label class="set"><span>dark mode</span><input type="checkbox" role="switch" id="dark"></label>
+  <label class="set"><span>more time<small>+20 seconds (40 seconds total). Starts with your next round.</small></span><input type="checkbox" role="switch" id="slow"></label>
+  <label class="set"><span>add shapes to the colors<small>So you don't have to tell them apart by color.</small></span><input type="checkbox" role="switch" id="shapes"></label>
+</section>
+
+<section id="help" class="hidden">
+  <h1 id="helptitle" tabindex="-1">how to play</h1>
+  <p>Five questions. Name one thing for each. You get <span class="secs">20</span> seconds. Don't worry about spelling.</p>
+  <p><b>Be right, but not too obvious.</b> Obvious or slow answers make Marcus suspicious. Question 1 is a warm-up, so obvious is fine there.</p>
+  <p>If he doesn't know your answer, you can stand by it. That only works once.</p>
+  <p>Two suspicions or one wrong answer, and you're exposed.</p>
+</section>
+
+<section id="message" class="hidden">
+  <div data-face="sus"></div>
+  <h1 id="mtitle"></h1>
+  <p id="mtext"></p>
+  <div class="gap"></div>
+  <button class="go hidden" id="mbutton"></button>
+</section>
+
+<span class="sr" id="live" aria-live="polite"></span>
+<span class="sr" id="susp"></span>
+</main>
+<script src="js/words.js"></script>
+<script src="js/grading.js"></script>
+<script src="js/blocked.js"></script>
+<script src="js/rubric.js"></script>
+<script src="js/dialogue.js"></script>
+<script src="js/progress.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
