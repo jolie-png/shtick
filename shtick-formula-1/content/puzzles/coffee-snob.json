@@ -105,7 +105,42 @@
     "bumblebee | bumble coffee",
     "coconut coffee",
     "salt coffee",
-    "cascara"
+    "cascara",
+    "latte macchiato",
+    "cafe miel | cafe con miel",
+    "moccaccino | mochaccino",
+    "espressino",
+    "cafe borgia",
+    "melya",
+    "caffe pedrocchi | pedrocchi",
+    "caffe medici | medici",
+    "dead eye",
+    "kopi susu panas",
+    "kopi santan | kopi santen",
+    "kopi luwak | civet coffee",
+    "kopi tubruk",
+    "kopi joss",
+    "double double",
+    "triple triple",
+    "coffee milk",
+    "canned coffee",
+    "liqueur coffee | mexican coffee | spanish coffee",
+    "dirty coffee | quick and dirty coffee",
+    "dirty chai",
+    "spanish latte",
+    "wiener melange | melange",
+    "cafe noisette | noisette",
+    "cafe allonge | allonge",
+    "arabic coffee | qahwa | gahwa | saudi coffee",
+    "bulletproof coffee | butter coffee",
+    "white coffee | ipoh white coffee",
+    "yazdi coffee",
+    "cafe misto | misto",
+    "barraquito",
+    "leche manchada",
+    "madras filter coffee",
+    "ca phe trung",
+    "indian beaten coffee"
    ],
    "basic": [
     "latte | iced latte | cafe latte",
@@ -180,7 +215,8 @@
      "I've never seen that on a menu. And I've seen some embarrassing menus.",
      "Is that a drink or a haircut?"
     ]
-   }
+   },
+   "deep": 61
   },
   {
    "lead": "Okay, but do you know where it's from?",
@@ -265,7 +301,9 @@
     "japan",
     "argentina",
     "oman",
-    "spain | canary islands"
+    "spain | canary islands",
+    "st lucia | saint lucia",
+    "cook islands"
    ],
    "basic": [
     "brazil",
@@ -332,7 +370,8 @@
    },
    "fact": {
     "text": "Brazil is the world's largest coffee producer.",
-    "status": "needs review"
+    "status": "checked",
+    "source": "https://en.wikipedia.org/wiki/List_of_countries_by_coffee_production"
    },
    "says": {
     "niche": [
@@ -346,7 +385,8 @@
      "I've never seen that on a bag. I've read a lot of bags.",
      "I'd need to see the coffee before I believe in the place."
     ]
-   }
+   },
+   "deep": 75
   },
   {
    "lead": "And you make it yourself, right?",
@@ -361,11 +401,11 @@
     "v60 | hario v60 | hario",
     "chemex",
     "moka pot | moka | bialetti | stovetop espresso",
-    "siphon | syphon | vacuum pot | vacuum brewer | siphon brewer",
+    "siphon | syphon | vacuum pot | vacuum brewer | siphon brewer | vac pot",
     "kalita | kalita wave",
     "clever dripper | clever",
     "origami | origami dripper",
-    "cezve | ibrik | turkish | turkish coffee | turkish pot",
+    "cezve | ibrik | turkish | turkish coffee | turkish pot | briki | rakwe",
     "phin | vietnamese phin | vietnamese filter | phin filter",
     "cold drip | kyoto | kyoto drip | slow drip",
     "flash brew | japanese iced coffee | iced pour over",
@@ -401,7 +441,14 @@
     "decent espresso",
     "toddy",
     "delter",
-    "nextlevel pulsar | pulsar"
+    "nextlevel pulsar | pulsar",
+    "dallah",
+    "la pavoni | pavoni",
+    "rok | rok espresso",
+    "9barista",
+    "karlsbad | karlsbader | bohemian coffee pot",
+    "drip bag | pour over bag",
+    "steeped bag | coffee bag"
    ],
    "basic": [
     "french press | cafetiere | press pot | plunger",
@@ -462,7 +509,8 @@
      "Are you making coffee or assembling furniture?",
      "I own four kettles and none of them know what that is."
     ]
-   }
+   },
+   "deep": 45
   },
   {
    "lead": "Oh, so you can taste the notes?",
@@ -585,7 +633,33 @@
     "dragon fruit",
     "tea like",
     "sesame",
-    "savory | umami"
+    "savory | umami",
+    "hay",
+    "grain | toasted grain | cereal",
+    "olive oil",
+    "brown spice",
+    "gingerbread",
+    "granola | oat | oatmeal",
+    "custard | creme brulee | flan",
+    "fudge | brownie",
+    "marshmallow",
+    "pie crust | apple pie | cherry pie",
+    "root beer | sarsaparilla",
+    "pistachio",
+    "chestnut",
+    "pine | pine nut",
+    "sandalwood",
+    "cognac | port | sherry | amaretto",
+    "yogurt | lactic | lactic acid",
+    "candy | hard candy | gummy bears | jolly rancher",
+    "rooibos",
+    "soursop",
+    "loquat",
+    "nectar",
+    "acetic acid",
+    "pastry | croissant",
+    "tonic",
+    "bell pepper"
    ],
    "basic": [
     "chocolate | chocolatey | cocoa",
@@ -664,7 +738,8 @@
      "If my coffee tasted like that, I'd call somebody.",
      "I'm sipping. I'm looking for it. I'm not finding it."
     ]
-   }
+   },
+   "deep": 113
   },
   {
    "lead": "Okay, coffee expert. Last one.",
@@ -748,7 +823,63 @@
     "cr95 | costa rica 95",
     "casiopea",
     "evaluna",
-    "peaberry"
+    "kona",
+    "harar",
+    "sidamo | sidama",
+    "yirgacheffe",
+    "arusha",
+    "santos",
+    "french mission",
+    "bergendal",
+    "charrier | charrieriana | coffea charrieriana",
+    "bonifieur",
+    "mayaguez | bourbon mayaguez",
+    "catigua | catigua mg2",
+    "catisic",
+    "cuscatleco",
+    "harar rwanda",
+    "iapar 59",
+    "ipr 103",
+    "ipr 107",
+    "kartika | kartika 1",
+    "limani",
+    "fronton",
+    "monte claro",
+    "mundo maya",
+    "mundomex",
+    "nayarita",
+    "nemaya",
+    "nyasaland",
+    "oro azteca",
+    "paraiso",
+    "pop3303",
+    "rab c15",
+    "selection 9 | sln 9",
+    "sln 5b",
+    "sln 6",
+    "t5175",
+    "t5296",
+    "t8667",
+    "venecia",
+    "h3",
+    "s4808",
+    "bpl10",
+    "kp423",
+    "arabusta",
+    "cauvery",
+    "criollo",
+    "pluma hidalgo",
+    "tafarikela",
+    "sagada",
+    "benguet",
+    "bugishu",
+    "garundang",
+    "san bernardo",
+    "barako | kapeng barako",
+    "sidikalang",
+    "tanganyika drought resistant",
+    "pache colis",
+    "pache comum"
    ],
    "basic": [
     "arabica | coffea arabica | arabica beans",
@@ -764,7 +895,8 @@
     "decaf",
     "folgers | maxwell house | starbucks | dunkin | lavazza",
     "breakfast blend | house blend | blend",
-    "indica | sativa"
+    "indica | sativa",
+    "peaberry"
    ],
    "lines": {
     "arabica": "That's the species. That's like saying 'dog.'",
@@ -775,7 +907,7 @@
     "folgers": "The best part of waking up is you leaving.",
     "eugenioides": "Are YOU Marcus?",
     "wush wush": "Nobody fakes Wush Wush. You're one of us.",
-    "peaberry": "More of a mutation, but I'm impressed you went there.",
+    "peaberry": "That's a bean shape. Not a variety. You were SO close.",
     "light roast": "You described the lamp.",
     "medium roast": "Goldilocks is here.",
     "french roast": "Ooh la no.",
@@ -804,7 +936,8 @@
      "That sounds like a password. I'm looking it up later.",
      "Is that a coffee plant or a perfume?"
     ]
-   }
+   },
+   "deep": 73
   }
  ]
 }

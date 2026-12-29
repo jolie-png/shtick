@@ -63,7 +63,32 @@
     "bacon | ham | spam | bologna",
     "potato | potatoes | sweet potato | baked potato",
     "tri tip | flank steak | skirt steak | ribeye | t bone | filet mignon",
-    "smores | marshmallows | marshmallow"
+    "smores | marshmallows | marshmallow",
+    "carne asada",
+    "kofta | kefta",
+    "bulgogi | galbi | kalbi | korean short ribs",
+    "crab | crab legs",
+    "mussels",
+    "sardines | mackerel",
+    "hot links | linguica | boudin",
+    "new york strip | strip steak | porterhouse | sirloin | picanha | hanger steak",
+    "okra",
+    "carrots",
+    "artichokes | artichoke",
+    "brussels sprouts",
+    "green beans | green onions | scallions | leeks",
+    "avocado",
+    "mango",
+    "figs",
+    "lemons | lemon",
+    "plantains | plantain",
+    "quail",
+    "elote",
+    "jerk chicken",
+    "chicken breast skewers",
+    "pita",
+    "meatballs | meatloaf",
+    "sliders"
    ],
    "basic": [
     "burger | burgers | hamburger | hamburgers | cheeseburger | cheeseburgers | patties",
@@ -124,7 +149,8 @@
      "Is that going to fall through the grates?",
      "I'll move the burgers over. Just in case."
     ]
-   }
+   },
+   "deep": 19
   },
   {
    "lead": "Sure. And what goes on it?",
@@ -146,7 +172,24 @@
     "chili | pulled pork | pastrami | spam | another patty | second patty | potato chips | chips | fries | french fries",
     "salt | pepper | salt and pepper | seasoning",
     "honey | honey mustard | dijon | dijon mustard",
-    "beetroot | beet | butter"
+    "beetroot | beet | butter",
+    "mozzarella | havarti | muenster | monterey jack | gruyere | parmesan | burrata | cream cheese | queso",
+    "tartar sauce",
+    "pesto",
+    "gochujang",
+    "burger sauce | fry sauce | animal sauce | big mac sauce",
+    "gravy | au jus",
+    "cucumber | radish | corn",
+    "prosciutto | pancetta | ham",
+    "banana peppers | pepperoncini | giardiniera",
+    "hash brown | hash browns",
+    "mac and cheese",
+    "caesar dressing | blue cheese dressing | vinaigrette",
+    "tzatziki | hummus",
+    "teriyaki | teriyaki sauce | soy sauce",
+    "cilantro | basil",
+    "marinara",
+    "crispy shallots | shallots"
    ],
    "basic": [
     "ketchup | catsup",
@@ -211,7 +254,8 @@
      "Is that going ON the burger? On purpose?",
      "I'll put it on the side. Way on the side."
     ]
-   }
+   },
+   "deep": 12
   },
   {
    "lead": "What'd you tell the butcher?",
@@ -231,8 +275,31 @@
     "tenderloin | pork tenderloin | chateaubriand | loin | pork loin | top loin | top sirloin",
     "pork belly | belly | jowl | guanciale | ham hock | hock | trotter | st louis ribs | spare ribs | baby back ribs | back ribs | country style ribs",
     "rack of lamb | lamb shank | leg of lamb | lamb shoulder | lamb chop | lamb chops",
-    "thigh | chicken thigh | drumstick | leg quarter | airline breast | spatchcock",
-    "ground chuck | flap | flap meat | plate | point | flat | deckle | burnt ends"
+    "thigh | chicken thigh | drumstick | leg quarter | airline breast",
+    "ground chuck | flap | flap meat | plate | point | flat | deckle",
+    "silverside",
+    "topside",
+    "blade | blade steak | feather blade | top blade | oyster blade",
+    "shin",
+    "neck | clod | neck and clod",
+    "thick flank",
+    "entrecote | cote de boeuf | delmonico | scotch fillet",
+    "tournedos",
+    "mock tender | teres major | petite tender | shoulder tender",
+    "merlot | merlot steak",
+    "foreshank",
+    "onglet",
+    "fatback",
+    "rack | hotel rack | crown roast",
+    "saddle",
+    "chuckeye | cross rib",
+    "shoulder clod",
+    "asado de tira | flanken",
+    "secreto | presa | pluma",
+    "pork cheek",
+    "hanging tender",
+    "lamb neck",
+    "ribeye cap | spinalis"
    ],
    "basic": [
     "ribeye",
@@ -299,7 +366,8 @@
      "Where on the animal is that? Use me as the cow.",
      "The butcher's going to need you to repeat that."
     ]
-   }
+   },
+   "deep": 11
   },
   {
    "lead": "You smell that? Tell me what it is.",
@@ -320,7 +388,19 @@
     "whiskey barrel | bourbon barrel | barrel oak | wine barrel | oak barrel",
     "almond | walnut | black walnut | chestnut",
     "olive | olive wood | grapevine | grape | vine",
-    "ash | birch | beech | beechwood | hackberry | mulberry | acacia | kiawe | guava | pimento | pimento wood | binchotan | persimmon"
+    "ash | birch | beech | beechwood | hackberry | mulberry | acacia | kiawe | guava | pimento | pimento wood | binchotan | persimmon",
+    "crabapple",
+    "grapefruit",
+    "lilac",
+    "fig",
+    "bay | bay laurel",
+    "butternut",
+    "cottonwood",
+    "madrone",
+    "manzanita",
+    "sassafras",
+    "willow",
+    "manuka"
    ],
    "basic": [
     "hickory",
@@ -364,7 +444,8 @@
    },
    "fact": {
     "text": "Softwoods such as pine are avoided for smoking because their resin makes food taste bitter.",
-    "status": "needs review"
+    "status": "checked",
+    "source": "https://en.wikipedia.org/wiki/Smoking_(cooking)"
    },
    "says": {
     "niche": [
@@ -378,7 +459,8 @@
      "Are you sure that's not a shelf?",
      "I'd check with somebody before I breathe that."
     ]
-   }
+   },
+   "deep": 11
   },
   {
    "lead": "Last one, pitmaster.",
@@ -401,7 +483,28 @@
     "two zone | two zone fire | indirect | indirect heat | direct heat | reverse sear | snake method | minion method | 3 2 1 | 3 2 1 ribs | three two one | hot and fast | low and slow",
     "spritz | spritzing | mop | mopping | baste | basting | binder | slather | injection | injecting | brine | brining | dry brine | marinade | marinate | dry rub | rub",
     "render | rendering | rendered | carryover | carryover cooking | resting | rest | faux cambro | tallow | beef tallow | wagyu | prime grade | choice grade | maillard | maillard reaction",
-    "chopped | sliced | moist | lean | whole hog | competition style | turn in box | flare up | flare ups"
+    "chopped | sliced | moist | lean | whole hog | competition style | turn in box | flare up | flare ups",
+    "butcher paper | pink butcher paper | peach paper",
+    "money muscle",
+    "bear claws",
+    "burn barrel",
+    "chimney | chimney starter",
+    "lump | lump charcoal",
+    "water pan",
+    "glaze | glazing",
+    "holy trinity | texas trinity",
+    "collagen | connective tissue | intramuscular fat | marbling",
+    "spg | dalmatian rub",
+    "hold | holding | hot hold",
+    "texas style | central texas | carolina style | kansas city style | memphis style | santa maria style",
+    "alabama white sauce",
+    "clean fire | clean burn",
+    "smoke point",
+    "airflow | intake | vent | vents | damper",
+    "temp probe | meat probe | instant read",
+    "dry aged | dry aging",
+    "hash | brisket hash",
+    "tacky | set the sauce"
    ],
    "basic": [
     "smoker | smoke | smoked | smoking",
@@ -464,7 +567,8 @@
      "Is that a barbecue word or a back injury?",
      "I just nodded and closed the lid."
     ]
-   }
+   },
+   "deep": 13
   }
  ]
 }
